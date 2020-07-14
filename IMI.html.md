@@ -1,23 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<style>
-table {
-  font-family: arial, sans-serif;
-  border-collapse: collapse;
-  width: 100%;
-}
 
-td, th {
-  border: 1px solid #E6F4EF;
-  text-align: left;
-  padding: 8px;
-}
-
-tr:nth-child(even) {
-;
-}
-</style>
 </head>
 <body>
 <table style="width:100%">
@@ -345,7 +329,9 @@ tr:nth-child(even) {
 	  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>N/A</dd>
 	  <dd><ins><font color="brown">Notes: </font></ins>
 		<ul>
-			<li>N/A</li>
+			<li>Free text : RDA 19.2</li>
+			<li>Personal name: LastName, FirstName MiddleName (or Initial)</li>
+			<li>for multiple authors, separate with sinsicolon with no space trailing</li>
 			</ul>
 		</dd>
 	  <dd><font color="blue"><i>Field Changes: </i></font>This field will be removed after migrating to Islandora 8.</dd>
