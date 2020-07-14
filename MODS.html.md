@@ -2,7 +2,33 @@
 <html>
 
 <body>
+<style>
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
 
+td, th {
+  border: 1px solid #E6F4EF;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+;
+}
+</style>
+</head>
+<body>
+<table style="width:100%">
+  <tr>
+    <th><a href="index.html">Main page</a></th>
+	<th>IMI Columns</th>
+    <th><a href="MODS.html">MODS Fields</a></th>
+    <th><a href="#">RDF Fields</a></th>
+  </tr>
+</table>
 <table style="width:100%">
   <tr>
     <th><a href="index.html">Main page</a></th>
@@ -11,7 +37,9 @@
     <th><a href="#">RDF Fields</a></th>
   </tr>
 </table>
-<p><id="top">ARMINDA guidelines for IMI Metadata.</id></p>
+
+<h1>IMI Columns</h1
+<p><id="top">MODS Rules</id></p>
 <table>
     <tr>
         <th><a href="#abstract">abstract</a></th>
@@ -78,6 +106,9 @@
 	</tr>
 </table>
 <p><a href="#top">top</a></p>
+
+
+
 
 </body>
 </html>
