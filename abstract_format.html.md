@@ -11,26 +11,6 @@
   </tr>
 </table>
 
-
-
-
-<style>
-table {
-  font-family: arial, sans-serif;
-  border-collapse: collapse;
-  width: 100%;
-}
-
-td, th {
-  border: 1px solid #dddddd;
-  text-align: left;
-  padding: 8px;
-}
-
-tr:nth-child(even) {
-  background-color: #dddddd;
-  
-}
 </style>
 <h1>abstract_format</h1>
 <dl>
@@ -39,10 +19,9 @@ tr:nth-child(even) {
   <dd><ins><font color="brown">Obligation:</font></ins> N/A</dd>
   <dd><ins><font color="brown">Repeatable:</font></ins> N/A</dd>
   <dd><ins><font color="brown">Public Field:</font></ins>N/A</dd>
-  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
+  <dd><ins><font color="brown">Syntax/Formatting: </font></ins>
 	<ul>
 		<li>N/A</li>
-
 	</ul>
   </dd>
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>N/A</dd>
@@ -54,7 +33,7 @@ tr:nth-child(even) {
   <dd><font color="blue"><i>Field Changes: </i></font>This field will be removed after migrating to Islandora 8.</dd>
 </dl>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>6/4/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>6/14/2020</p>
 </dl>
 
 </body>
