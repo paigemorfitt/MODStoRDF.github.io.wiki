@@ -173,5 +173,8 @@ tr:nth-child(even) {
   </tr>
 </table>
 <p>*Column to be renamed ; ** New column</p>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>7/7/2020</p>
+</dl>
 </body>
 </html>
