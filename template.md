@@ -37,7 +37,7 @@
 		<dd> <ins><font color="brown">RDF XPath: </font></ins>[here]</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/7/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>[#]/[#]/2020</p>
 </dl
 </body>
 </html>
