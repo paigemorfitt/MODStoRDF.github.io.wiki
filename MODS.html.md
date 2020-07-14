@@ -2,38 +2,14 @@
 <html>
 
 <body>
-<style>
-table {
-  font-family: arial, sans-serif;
-  border-collapse: collapse;
-  width: 100%;
-}
 
-td, th {
-  border: 1px solid #E6F4EF;
-  text-align: left;
-  padding: 8px;
-}
-
-tr:nth-child(even) {
-;
-}
-</style>
 </head>
 <body>
 <table style="width:100%">
   <tr>
     <th><a href="index.html">Main page</a></th>
-	<th>IMI Columns</th>
-    <th><a href="MODS.html">MODS Fields</a></th>
-    <th><a href="#">RDF Fields</a></th>
-  </tr>
-</table>
-<table style="width:100%">
-  <tr>
-    <th><a href="index.html">Main page</a></th>
 	<th><a href="IMI.html">IMI Columns</a></th>
-    <th>MODS Fields</th>
+    <th><a href="MODS.html">MODS Fields</a></th>
     <th><a href="#">RDF Fields</a></th>
   </tr>
 </table>
