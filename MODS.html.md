@@ -45,7 +45,7 @@
 		<th>typeOfResource</th>
 	</tr>
 
-
+</table>
 <table style="width:100%">
 <h1><id="abstract">abstract</id></h1>
 	<tr>
@@ -97,6 +97,6 @@
 
 
 
-
+<p>Updated:7/14/2020</p>
 </body>
 </html>
