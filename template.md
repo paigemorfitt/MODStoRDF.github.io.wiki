@@ -38,6 +38,6 @@
 </dl>
 </dl>
 	<p><font color="red"><i>Last Updated: </i></font>[#]/[#]/2020</p>
-</dl
+</dl>
 </body>
 </html>
