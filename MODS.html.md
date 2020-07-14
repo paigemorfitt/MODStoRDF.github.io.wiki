@@ -80,6 +80,19 @@
             <ul>
         </th>
 	</tr>
+		<tr>
+		<th>IMI Colum</th>
+		<th>
+            <ul>
+				<li>abstract[abstract]</li>
+                <li>abstract[description]</li>
+                <li>image_captain</li>
+				<li>production_info</li>
+				<li>
+            <ul>
+        </th>
+	</tr>
+	
 </table>
 <p><a href="#top">top</a></p>
 
