@@ -16,7 +16,7 @@
 <p>ARMINDA guidelines for IMI Metadata.</p>
 <table>
     <tr>
-        <th a href=#abstract">abstract</th>
+        <th><a href=#abstract">abstract</a></th>
         <th>accessCondition</th>
         <th>genre</th>
         <th>identifier</th>
@@ -79,7 +79,7 @@
 </table>
 
 <table style="width:100%">
-<h1 id="#abstract">abstract</h1>
+<h1><id="#abstract">abstract<.id></h1>
 	<tr>
 		<th>Definition</th>
 		<th>A summary of the content of the resource</th>
