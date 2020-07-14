@@ -3,7 +3,6 @@
 
 <body>
 
-</style>
 </head>
 <body>
 <table style="width:100%">
@@ -16,7 +15,7 @@
 </table>
 
 <h1>RDF Rules</h1>
-<p><id="top">Dubln Core</id></p>
+<h2><id="top">Dubln Core</id></h2>
 <table>
     <tr>
         <th><a href="#abstract">abstract</a></th>
@@ -37,7 +36,7 @@
 		<th>type</th>
    </tr>
 </table>
-<p><id="top">RDAU Core</id></p>
+<h2><id="top">RDAU Core</id></h2>
 <table>
     <tr>
         <th><a href="#">rdau:P60101</a></th>
@@ -46,7 +45,7 @@
         <th>rdau:P60526</th>
    </tr>
 </table>
-<p><id="top">Library of Congress Relator</id></p>
+<h2><id="top">Library of Congress Relator</id></h2>
 <table>
     <tr>
         <th><a href="#">relators: aut</a></th>
@@ -55,7 +54,7 @@
         <th>relators:ths</th>
    </tr>
 </table>
-<p><id="top">Schema</id></p>
+<h2><id="top">Schema</id></h2>
 <table>
     <tr>
         <th><a href="#">schema:availabilityStarts</a></th>
@@ -68,38 +67,30 @@
 
 
 <table style="width:100%">
-<h1><id="abstract">abstract</id></h1>
+<h1><id="abstract">[field]</id></h1>
 	<tr>
 		<th>Definition</th>
-		<th>A summary of the content of the resource</th>
+		<th>[here]</th>
 	</tr>
 	<tr>
-		<th>Attributes</th>
-		<th> type; displayLabel; shareable; altRepGroup; altFormat; contentType; xlink; lang; xml:lang; script; transliteration</th>
+		<th>Domain</th>
+		<th>[here]</th>
 	</tr>
 	<tr>
-		<th>Subelements</th>
-		<th>N/A</th>
+		<th>Range</th>
+		<th>[here]</th>
 	</tr>
 	<tr>
 		<th>XPath</th>
 		<th>
              <ul>
-                <li>/mods/abstract/@displayLabel="Abstract"</li>
-                <li>/mods/abstract/@displayLabel="Description"</li>
-                <li>/mods/abstract</li>
+                <li>[here]</li>
             </ul>
 		</th>
 	</tr>
 	<tr>
-		<th>SOLR</th>
-		<th>
-            <ul>
-				<li>mods_abstract_ms</li>
-                <li>mods_abstract_displayLabel_ms</li>
-                <li>mods_abstract_html_displayLabel_ms</li>
-            <ul>
-        </th>
+		<th>IMI Column</th>
+		<th>[here]</th>
 	</tr>
 </table>
 <p><a href="#top">top</a></p>
