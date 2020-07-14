@@ -323,7 +323,6 @@
 	  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
 		<ul>
 			<li>N/A</li>
-
 		</ul>
 	  </dd>
 	  <dd><ins><font>Recommended Controlled Vocabulary:</font></ins>N/A</dd>
@@ -363,7 +362,6 @@
 		</ul>
 		</dd>
 	  <dd><font color="blue"><i>Field Changes: </i></font>Renamed field. - Renamed from advisor1 to advisor </dd>
-
 	</dl>
 	<dl>
     <dt><b>XPath</b></dt>
@@ -468,7 +466,6 @@
 		</ul>
 	</dd>
 	  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>See collection guidelines for creation protocols</dd>
-	  
 	  <dd><ins><font color="brown">Notes: </font></ins>
 		<ul>
 			<li>N/A</li>
@@ -497,7 +494,6 @@
 		</ul>
 	</dd>
 	  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>LCNAF, VIAF, my.whitman</dd>
-	  
 	  <dd><ins><font color="brown">Notes: </font></ins>
 		<ul>
 			<li>Particular roles to be elaborated in parentheses after the name (copy from creator(s) card)</li>
@@ -699,9 +695,7 @@
 	  <dd><ins><font color="brown">Public Field:</font></ins> No</dd>
 	  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>EDTF according to Date Formatting Guidelines ARMINDA</dd>
 	  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>N/A</dd>
-	  
 	  <dd><ins><font color="brown">Notes: </font></ins>EDTF according to Date Formatting Guidelines ARMINDA</dd>
-	  
 	  <dd><font color="blue"><i>Field Changes: </i></font> Renamed from oai_harvester_date to date_encoded </dd>
 	</dl>
 	<dl>
@@ -808,7 +802,6 @@
 	  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
 		<ul>
 			<li>Free text</li>
-
 		</ul>
 	  </dd>
 	  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>[here]</dd>
@@ -868,7 +861,6 @@
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
 	<ul>
 		<li>Free-text</li>
-
 	</ul>
   </dd>
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>RightsStatement.org; CreativeCommons.org</dd>
