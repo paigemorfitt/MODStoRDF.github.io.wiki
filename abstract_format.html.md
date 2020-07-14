@@ -11,7 +11,7 @@
   </tr>
 </table>
 
-</style>
+
 <h1>abstract_format</h1>
 <dl>
   <dt><b>Description</b></dt>
