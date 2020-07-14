@@ -11,7 +11,7 @@
     <th><a href="#">RDF Fields</a></th>
   </tr>
 </table>
-
+<p><id="top">ARMINDA guidelines for IMI Metadata.</id></p>
 <table>
     <tr>
         <th><a href="#abstract">abstract</a></th>
@@ -77,7 +77,7 @@
         </th>
 	</tr>
 </table>
-
+<p><a href="#top">top</a></p>
 
 </body>
 </html>
