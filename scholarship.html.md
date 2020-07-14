@@ -25,7 +25,7 @@ tr:nth-child(even) {
 
 <table style="width:100%">
   <tr>
-    <th><a href="index.html">Main page</a></th>
+    <th><a href="https://github.com/paigemorfitt/MODStoRDF.github.io/wiki">Main page</a></th>
 	<th><a href="IMI.html">IMI Columns</a></th>
     <th><a href="MODS.html">MODS Fields</a></th>
     <th><a href="#">RDF Fields</a></th>
