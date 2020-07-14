@@ -88,7 +88,6 @@
                 <li>abstract[description]</li>
                 <li>image_captain</li>
 				<li>production_info</li>
-				<li>
             <ul>
         </th>
 	</tr>
