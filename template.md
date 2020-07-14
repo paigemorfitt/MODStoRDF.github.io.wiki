@@ -29,7 +29,7 @@
 		<li>[here]</li>
 		</ul>
 	</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>[here]</dd>
+  <dd><font><ins>Field Changes:</ins> </font>[here]</dd>
 </dl>
 <dl>
     <dt><b>XPath</b></dt>
