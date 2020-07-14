@@ -326,15 +326,15 @@
 
 		</ul>
 	  </dd>
-	  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>N/A</dd>
-	  <dd><ins><font color="brown">Notes: </font></ins>
+	  <dd><ins><font>Recommended Controlled Vocabulary:</font></ins>N/A</dd>
+	  <dd><ins><font>Notes: </font></ins>
 		<ul>
 			<li>Free text : RDA 19.2</li>
 			<li>Personal name: LastName, FirstName MiddleName (or Initial)</li>
 			<li>for multiple authors, separate with sinsicolon with no space trailing</li>
-			</ul>
-		</dd>
-	  <dd><font color="blue"><i>Field Changes: </i></font>This field will be removed after migrating to Islandora 8.</dd>
+		</ul>
+	  </dd>
+	  <dd><font><i>Field Changes: </i></font>This field will be removed after migrating to Islandora 8.</dd>
 	</dl>
 <p><a href="#top">top</a></p>
 <h1 id="advisor1">advisor1</h1>  
