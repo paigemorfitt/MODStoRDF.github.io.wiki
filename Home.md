@@ -1,23 +1,6 @@
 <!DOCTYPE html>
 <html>
 <head>
-<style>
-table {
-  font-family: arial, sans-serif;
-  border-collapse: collapse;
-  width: 100%;
-}
-
-td, th {
-  border: 1px solid #E6F4EF;
-  text-align: left;
-  padding: 8px;
-}
-
-tr:nth-child(even) {
-;
-}
-</style>
 </head>
 <body>
 <table style="width:100%">
