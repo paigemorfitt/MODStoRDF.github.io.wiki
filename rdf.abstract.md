@@ -28,7 +28,6 @@
 	</dd>
 </dl>
 <dl>
-
 	<p><font color="red"><i>Last Updated: </i></font>7/17/2020</p>
 </dl>
 
