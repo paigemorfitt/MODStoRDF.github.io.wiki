@@ -50,12 +50,12 @@
   </tr>
    <tr>
     <td><a href="IMI.advisor.html">advisor1*</a></td>
-    <td>name/namePart</td>
+    <td><a href="mods.name.html">name/namePart</a></td>
     <td>relators:ths</td>
   </tr>
      <tr>
     <td><a href="authors.html">authors*</a></td>
-    <td>name/namePart</td>
+    <td><a href="mods.name.html">name/namePart</a></td>
     <td>relators:aut</td>
   </tr>
   <tr>
@@ -70,12 +70,12 @@
   </tr>
   <tr>
     <td><a href="contributors.html">contributor</a></td>
-    <td>name/namePart</td>
+    <td><a href="mods.name.html">name/namePart</a></td>
     <td>relators:ctb</td>
   </tr>
   <tr>
     <td><a href="department.html">department</a></td>
-    <td>name/namePart</td>
+    <td><a href="mods.name.html">name/namePart</a></td>
     <td>relators:ctb</td>
   </tr>
   <tr>
