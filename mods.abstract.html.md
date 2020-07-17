@@ -11,7 +11,7 @@
   </tr>
 </table>
 
-<h1>[here]</h1>
+<h1>MODS/abstract</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">Definition</font></ins>A summary of the content of the resource</dd>
