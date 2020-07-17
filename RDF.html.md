@@ -10,7 +10,7 @@
     <th><a href="index.html">Main page</a></th>
 	<th><a href="IMI.html">IMI Columns</a></th>
     <th><a href="MODS.html">MODS Fields</a></th>
-    <th>RDF Fields</th>
+    <th><a href="RDF.html">RDF Fields</a></th>
   </tr>
 </table>
 
@@ -19,7 +19,7 @@
 <table>
     <tr>
         <th><a href="#abstract">abstract</a></th>
-        <th>accessRights</th>
+        <th><a href="#accessRights">accessRights</a></th>
         <th>alternative</th>
         <th>created</th>
    </tr>
@@ -90,8 +90,31 @@
 </table>
 <p><a href="#top">top</a></p>
 
+<table style="width:100%">
+<h1 id="accessRIghts">dc:accessRights</h1>
+	<tr>
+		<th>Definition</th>
+		<th>Information about who can access the resource or an indication of its security status.</th>
+	</tr>
+	<tr>
+		<th>Domain</th>
+		<th>N/A</th>
+	</tr>
+	<tr>
+		<th>Range</th>
+		<th>RightsStatement</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>/rdf:RDF/rdf:Description/dc:accessRights</th>
+	</tr>
+	<tr>
+		<th>IMI Column</th>
+		<th>access_condition</th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
 
-
-<p>Updated:7/14/2020</p>
+<p>Updated:7/17/2020</p>
 </body>
 </html>
