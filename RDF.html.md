@@ -54,7 +54,7 @@
         <th>relators:ths</th>
    </tr>
 </table>
-<h2><id="top">Schema</id></h2>
+<h2><id="top">Schema.org</id></h2>
 <table>
     <tr>
         <th><a href="#">schema:availabilityStarts</a></th>
@@ -65,32 +65,27 @@
 </table>
 
 
-
 <table style="width:100%">
-<h1><id="abstract">[field]</id></h1>
+<h1 id="abstract">dc:abstract</h1>
 	<tr>
 		<th>Definition</th>
-		<th>[here]</th>
+		<th>A summary of the resource</th>
 	</tr>
 	<tr>
 		<th>Domain</th>
-		<th>[here]</th>
+		<th>N/A</th>
 	</tr>
 	<tr>
 		<th>Range</th>
-		<th>[here]</th>
+		<th>Literal</th>
 	</tr>
 	<tr>
 		<th>XPath</th>
-		<th>
-             <ul>
-                <li>[here]</li>
-            </ul>
-		</th>
+		<th>/rdf:RDF/rdf:Description/dc:abstract</th>
 	</tr>
 	<tr>
-		<th>IMI Column</th>
-		<th>[here]</th>
+		<th>abstract[abstract]</th>
+		<th>abstract[description]</th>
 	</tr>
 </table>
 <p><a href="#top">top</a></p>
