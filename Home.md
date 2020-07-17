@@ -45,8 +45,8 @@
    </tr>
    <tr>
     <td><a href="access_condition.html">access_condition</a></td>
-    <td>accessCondition</td>
-    <td>dc:accessRights</td>
+    <td><a href="mods.access_condition.html">accessCondition</a></td>
+    <td><a href="rdf.accessRights.html">dc:accessRights</a></td>
   </tr>
    <tr>
     <td><a href="IMI.advisor.html">advisor1*</a></td>
