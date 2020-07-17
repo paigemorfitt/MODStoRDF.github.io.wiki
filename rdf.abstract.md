@@ -22,8 +22,6 @@
 	<ul>
 		<li>abstract[abstract]</li>
 		<li>abstract[description]</li>
-		<li>image_captain</li>
-		<li>production_info</li>
 		</ul>
 	</dd>
 </dl>
