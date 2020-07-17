@@ -84,8 +84,8 @@
 		<th>/rdf:RDF/rdf:Description/dc:abstract</th>
 	</tr>
 	<tr>
-		<th>abstract[abstract]</th>
-		<th>abstract[description]</th>
+		<th>IMI Column</th>
+		<th>abstract[description] ; abstract[abstract]</th>
 	</tr>
 </table>
 <p><a href="#top">top</a></p>
