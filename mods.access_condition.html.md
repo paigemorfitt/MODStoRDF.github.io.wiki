@@ -19,7 +19,7 @@
   <dd><ins><font color="brown">Attributes</font></ins> type; displayLabel; altRepGroup; altFormat; contentType; xlink; lang; xml:lang; script; transliteration</dd>
   <dd><ins><font color="brown">Subelements:</font></ins> N/A</dd>
   <dd><ins><font color="brown">XPath</font></ins></dd>
-		<li>mods/accessCondition/@type="Access Statement"<li>
+		<li>mods/accessCondition/@type="Access Statement"</li>
 		<li>/mods/accessCondition</li>
 	</ul>
   </dd>
