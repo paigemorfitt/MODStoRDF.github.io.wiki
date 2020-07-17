@@ -20,7 +20,7 @@
   <dd><ins><font color="brown">XPath:</font></ins>/rdf:RDF/rdf:Description/dc:accessRights</dd>
   <dd><ins><font color="brown">IMI Columns</font></ins>
 	<ul>
-		<li>access_condition<li>
+		<li>access_condition</li>
 		</ul>
 	</dd>
 </dl>
