@@ -11,7 +11,7 @@
   </tr>
 </table>
 
-<h1>abstract</h1>
+<h1>IMI/abstract</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins>[here]</dd>
@@ -37,7 +37,7 @@
 		<dd> <ins><font color="brown">RDF XPath: </font></ins>[here]</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>[#]/[#]/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>7/17/2020</p>
 </dl>
 </body>
 </html>
