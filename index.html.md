@@ -56,7 +56,7 @@
      <tr>
     <td><a href="authors.html">authors*</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td>relators:aut</td>
+    <td><a href="rdf.relators-aut.html">relators:aut</a></td>
   </tr>
   <tr>
     <td><a href="conference_year.html">conference_year*</a></td>
