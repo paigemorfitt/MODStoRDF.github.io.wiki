@@ -14,7 +14,7 @@
 <h1>relators:ths</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">A person under whose supervision a degree candidate develops and presents a thesis, mémoire, or text of a dissertation</dd>
+  <dd><font color="brown">A person under whose supervision a degree candidate develops and presents a thesis, mémoire, or text of a dissertation</dd>
   <dd><ins><font color="brown">Label:</font></ins>Thesis advisor</dd>
   <dd><ins><font color="brown">Domain:</font></ins>N/A</dd>
   <dd><ins><font color="brown">XPath:</font></ins>/rdf:RDF/rdf:Description/madsrdf:ths</dd>
