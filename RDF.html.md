@@ -51,7 +51,7 @@
         <th><a href="#">relators: aut</a></th>
         <th>realtors:csp</th>
         <th>relators:ctb</th>
-        <th>relators:ths</th>
+        <th><a href="ths">relators:ths</a></th>
    </tr>
 </table>
 <h2><id="top">Schema.org</id></h2>
@@ -116,5 +116,28 @@
 <p><a href="#top">top</a></p>
 
 <p>Updated:7/17/2020</p>
+
+<table style="width:100%">
+<h1 id="ths">relators:ths</h1>
+	<tr>
+		<th>Definition</th>
+		<th>A person under whose supervision a degree candidate develops and presents a thesis, mémoire, or text of a dissertation</th>
+	</tr>
+	<tr>
+		<th>Label</th>
+		<th>Theses Advisor</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>/rdf:RDF/rdf:Description/madsrdf:ths</th>
+	</tr>
+	<tr>
+		<th>IMI Column</th>
+		<th>advisor1</th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+
+<p>Updated:7/23/2020</p>
 </body>
 </html>
