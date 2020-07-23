@@ -118,7 +118,7 @@
 <p>Updated:7/17/2020</p>
 
 <table style="width:100%">
-<h1 id="ths">relators:aut</h1>
+<h1 id="aut">relators:aut</h1>
 	<tr>
 		<th>Definition</th>
 		<th>A person, family, or organization responsible for creating a work that is primarily textual in content, regardless of media type (e.g., printed text, spoken word, electronic text, tactile text) or genre (e.g., poems, novels, screenplays, blogs). Use also for persons, etc., creating a new work by paraphrasing, rewriting, or adapting works by another creator such that the modification has substantially changed the nature and content of the original or changed the medium of expression</th>
