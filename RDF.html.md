@@ -51,7 +51,7 @@
         <th><a href="#">relators: aut</a></th>
         <th>realtors:csp</th>
         <th>relators:ctb</th>
-        <th><a href="ths">relators:ths</a></th>
+        <th><a href="#ths">relators:ths</a></th>
    </tr>
 </table>
 <h2><id="top">Schema.org</id></h2>
