@@ -51,7 +51,7 @@
    <tr>
     <td><a href="IMI.advisor.html">advisor1*</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td>relators:ths</td>
+    <td><a href="rdf.relators.html">relators:ths</a></td>
   </tr>
      <tr>
     <td><a href="authors.html">authors*</a></td>
