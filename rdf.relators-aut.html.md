@@ -2,9 +2,6 @@
 <html>
 
 <body>
-
-</head>
-<body>
 <table style="width:100%">
   <tr>
     <th><a href="index.html">Main page</a></th>
@@ -14,153 +11,24 @@
   </tr>
 </table>
 
-<h1>RDF Rules</h1>
-<h2><id="top">Dubln Core</id></h2>
-<table>
-    <tr>
-        <th><a href="#abstract">abstract</a></th>
-        <th><a href="#accessRights">accessRights</a></th>
-        <th>alternative</th>
-        <th>created</th>
-   </tr>
-   <tr>
-		<th>date</th>
-		<th>extent</th>
-		<th>identifier</th>
-		<th>isPartOf</th>
-   </tr>
-   <tr>
-		<th>language</th>
-		<th>subject</th>
-		<th>title</th>
-		<th>type</th>
-   </tr>
-</table>
-<h2><id="top">RDAU Core</id></h2>
-<table>
-    <tr>
-        <th><a href="#">rdau:P60101</a></th>
-        <th>rdau:P60324</th>
-        <th>rdau:P60514</th>
-        <th>rdau:P60526</th>
-   </tr>
-</table>
-<h2><id="top">Library of Congress Relator</id></h2>
-<table>
-    <tr>
-        <th><a href="#aut">relators: aut</a></th>
-        <th>realtors:csp</th>
-        <th>relators:ctb</th>
-        <th><a href="#ths">relators:ths</a></th>
-   </tr>
-</table>
-<h2><id="top">Schema.org</id></h2>
-<table>
-    <tr>
-        <th><a href="#">schema:availabilityStarts</a></th>
-        <th>schema:genre</th>
-        <th>relators:ctb</th>
-        <th>schema:license</th>
-   </tr>
-</table>
+<h1>relators:aut</h1>
+<dl>
+  <dt><b>Description</b></dt>
+  <dd><font color="brown">A person, family, or organization responsible for creating a work that is primarily textual in content, regardless of media type (e.g., printed text, spoken word, electronic text, tactile text) or genre (e.g., poems, novels, screenplays, blogs). Use also for persons, etc., creating a new work by paraphrasing, rewriting, or adapting works by another creator such that the modification has substantially changed the nature and content of the original or changed the medium of expression</dd>
+  <dd><ins><font color="brown">Label:</font></ins>Author</dd>
+  <dd><ins><font color="brown">XPath:</font></ins>/rdf:RDF/rdf:Description/madsrdf:aut</dd>
+  <dd><ins><font color="brown">IMI Columns</font></ins>
+	<ul>
+		<li>authors</li>
+	</ul>
+	</dd>
+</dl>
+<dl>
+	<p><font color="red"><i>Last Updated: </i></font>7/23/2020</p>
+</dl>
 
 
-<table style="width:100%">
-<h1 id="abstract">dc:abstract</h1>
-	<tr>
-		<th>Definition</th>
-		<th>A summary of the resource</th>
-	</tr>
-	<tr>
-		<th>Domain</th>
-		<th>N/A</th>
-	</tr>
-	<tr>
-		<th>Range</th>
-		<th>Literal</th>
-	</tr>
-	<tr>
-		<th>XPath</th>
-		<th>/rdf:RDF/rdf:Description/dc:abstract</th>
-	</tr>
-	<tr>
-		<th>IMI Column</th>
-		<th>abstract[description] ; abstract[abstract]</th>
-	</tr>
-</table>
-<p><a href="#top">top</a></p>
 
-<table style="width:100%">
-<h1 id="accessRIghts">dc:accessRights</h1>
-	<tr>
-		<th>Definition</th>
-		<th>Information about who can access the resource or an indication of its security status.</th>
-	</tr>
-	<tr>
-		<th>Domain</th>
-		<th>N/A</th>
-	</tr>
-	<tr>
-		<th>Range</th>
-		<th>RightsStatement</th>
-	</tr>
-	<tr>
-		<th>XPath</th>
-		<th>/rdf:RDF/rdf:Description/dc:accessRights</th>
-	</tr>
-	<tr>
-		<th>IMI Column</th>
-		<th>access_condition</th>
-	</tr>
-</table>
-<p><a href="#top">top</a></p>
 
-<p>Updated:7/17/2020</p>
-
-<table style="width:100%">
-<h1 id="aut">relators:aut</h1>
-	<tr>
-		<th>Definition</th>
-		<th>A person, family, or organization responsible for creating a work that is primarily textual in content, regardless of media type (e.g., printed text, spoken word, electronic text, tactile text) or genre (e.g., poems, novels, screenplays, blogs). Use also for persons, etc., creating a new work by paraphrasing, rewriting, or adapting works by another creator such that the modification has substantially changed the nature and content of the original or changed the medium of expression</th>
-	</tr>
-	<tr>
-		<th>Label</th>
-		<th>Author</th>
-	</tr>
-	<tr>
-		<th>XPath</th>
-		<th>/rdf:RDF/rdf:Description/madsrdf:aut</th>
-	</tr>
-	<tr>
-		<th>IMI Column</th>
-		<th>authors</th>
-	</tr>
-</table>
-<p><a href="#top">top</a></p>
-
-<p>Updated:7/23/2020</p>
-</body>
-<table style="width:100%">
-<h1 id="ths">relators:ths</h1>
-	<tr>
-		<th>Definition</th>
-		<th>A person under whose supervision a degree candidate develops and presents a thesis, mémoire, or text of a dissertation</th>
-	</tr>
-	<tr>
-		<th>Label</th>
-		<th>Theses Advisor</th>
-	</tr>
-	<tr>
-		<th>XPath</th>
-		<th>/rdf:RDF/rdf:Description/madsrdf:ths</th>
-	</tr>
-	<tr>
-		<th>IMI Column</th>
-		<th>advisor1</th>
-	</tr>
-</table>
-<p><a href="#top">top</a></p>
-
-<p>Updated:7/23/2020</p>
 </body>
 </html>
