@@ -50,17 +50,17 @@
   </tr>
    <tr>
     <td><a href="IMI.advisor.html">advisor1*</a></td>
-    <td>name/namePart</td>
-    <td>relators:ths</td>
+    <td><a href="mods.name.html">name/namePart</a></td>
+    <td><a href="rdf.relators-ths.html">relators:ths</a></td>
   </tr>
      <tr>
     <td><a href="authors.html">authors*</a></td>
-    <td>name/namePart</td>
-    <td>relators:aut</td>
+    <td><a href="mods.name.html">name/namePart</a></td>
+    <td><a href="rdf.relators-aut.html">relators:aut</a></td>
   </tr>
   <tr>
     <td><a href="conference_year.html">conference_year*</a></td>
-    <td>originInfo/dateOther</td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
     <td>rdau:P60526</td>
   </tr>
      <tr>
@@ -70,12 +70,12 @@
   </tr>
   <tr>
     <td><a href="contributors.html">contributor</a></td>
-    <td>name/namePart</td>
+    <td><a href="mods.name.html">name/namePart</a></td>
     <td>relators:ctb</td>
   </tr>
   <tr>
     <td><a href="department.html">department</a></td>
-    <td>name/namePart</td>
+    <td><a href="mods.name.html">name/namePart</a></td>
     <td>relators:ctb</td>
   </tr>
   <tr>
@@ -90,7 +90,7 @@
   </tr>
   <tr>
     <td><a href="graduation_year.html">graduation_year*</a></td>
-    <td>originInfo/dateOther</td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
     <td>rdau:P60514</td>
   </tr>
     <tr>
@@ -120,7 +120,7 @@
   </tr>
     <tr>
     <td><a href="mods_display_date.html">mods_display_date*</a></td>
-    <td>originInfo/dateOther</td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
     <td>dc:date</td>
   </tr>
     <tr>
@@ -130,7 +130,7 @@
   </tr>
     <tr>
     <td><a href="oai_harvester_date.html">oai_harvester_date*</a></td>
-    <td>originInfo/dateOther</td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
     <td>rdau:P60324</td>
   </tr>
    <tr>
@@ -155,5 +155,8 @@
   </tr>
 </table>
 <p>*Column to be renamed ; ** New column</p>
+<dl>
+	<p><font color="red"><i>Last Updated: </i></font>7/24/2020</p>
+</dl>
 </body>
 </html>
