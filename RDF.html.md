@@ -48,7 +48,7 @@
 <h2><id="top">Library of Congress Relator</id></h2>
 <table>
     <tr>
-        <th><a href="#">relators: aut</a></th>
+        <th><a href="#aut">relators: aut</a></th>
         <th>realtors:csp</th>
         <th>relators:ctb</th>
         <th><a href="#ths">relators:ths</a></th>
@@ -117,6 +117,29 @@
 
 <p>Updated:7/17/2020</p>
 
+<table style="width:100%">
+<h1 id="aut">relators:aut</h1>
+	<tr>
+		<th>Definition</th>
+		<th>A person, family, or organization responsible for creating a work that is primarily textual in content, regardless of media type (e.g., printed text, spoken word, electronic text, tactile text) or genre (e.g., poems, novels, screenplays, blogs). Use also for persons, etc., creating a new work by paraphrasing, rewriting, or adapting works by another creator such that the modification has substantially changed the nature and content of the original or changed the medium of expression</th>
+	</tr>
+	<tr>
+		<th>Label</th>
+		<th>Author</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>/rdf:RDF/rdf:Description/madsrdf:aut</th>
+	</tr>
+	<tr>
+		<th>IMI Column</th>
+		<th>authors</th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+
+<p>Updated:7/23/2020</p>
+</body>
 <table style="width:100%">
 <h1 id="ths">relators:ths</h1>
 	<tr>
