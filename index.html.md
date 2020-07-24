@@ -60,7 +60,7 @@
   </tr>
   <tr>
     <td><a href="conference_year.html">conference_year*</a></td>
-    <td>originInfo/dateOther</td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
     <td>rdau:P60526</td>
   </tr>
      <tr>
