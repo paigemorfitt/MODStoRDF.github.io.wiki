@@ -37,12 +37,11 @@
   <dd><ins><font color="brown">Attributes</font></ins>encoding;point;keyDate;qualifier;calendar;lang;xml:lang;script;transliteration;type</dd>
   <dd><ins><font color="brown">Subelements:</font></ins>N/A</dd>
   <dd><ins><font color="brown">XPath</font></ins></dd>
-		<li>/mods/originInfo/dateOther</li>
-		<li>/mods/originInfo/@displayLabel="Display Date";
+		<li>/mods/originInfo/dateOther
+/mods/originInfo/@displayLabel="Display Date";
 /mods/originInfo/@displayLabel="OAI Harvester Date";
 /mods/originInfo/@displayLabel="Graduation Year";
 /mods/originInfo/dateOther/@type="conference_year";
-/mods/originInfo/@displayLabel="Broad Date";
 /mods/originInfo/@displayLabel="Broad Date";
 /mods/originInfo/@displayLabel="Date Created (circa)";
 /mods/originInfo/dateOther/@type="publication_date";
