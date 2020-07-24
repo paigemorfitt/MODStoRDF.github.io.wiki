@@ -90,7 +90,7 @@
   </tr>
   <tr>
     <td><a href="graduation_year.html">graduation_year*</a></td>
-    <td>originInfo/dateOther</td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
     <td>rdau:P60514</td>
   </tr>
     <tr>
@@ -120,7 +120,7 @@
   </tr>
     <tr>
     <td><a href="mods_display_date.html">mods_display_date*</a></td>
-    <td>originInfo/dateOther</td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
     <td>dc:date</td>
   </tr>
     <tr>
@@ -156,7 +156,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/17/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>7/24/2020</p>
 </dl>
 </body>
 </html>
