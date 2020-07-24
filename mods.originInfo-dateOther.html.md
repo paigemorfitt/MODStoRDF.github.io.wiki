@@ -45,6 +45,14 @@
 <li>/mods/originInfo/@displayLabel="Date Created (circa)";</li>
 <li>/mods/originInfo/dateOther/@type="publication_date";</li>
 <li>/mods/originInfo/@displayLabel="Broad Date"</li>
+<li>mods_originInfo_encoding_edtf_type_conference_year_dateOther_dt: mods_originInfo_encoding_edtf_type_conference_year_dateOther_dt(date)
+mods_originInfo_encoding_edtf_type_conference_year_dateOther_mdt: mods_originInfo_encoding_edtf_type_conference_year_dateOther_mdt(date)
+mods_originInfo_encoding_edtf_type_conference_year_dateOther_mlt: mods_originInfo_encoding_edtf_type_conference_year_dateOther_mlt(mappedLowerText)
+mods_originInfo_encoding_edtf_type_conference_year_dateOther_ms: mods_originInfo_encoding_edtf_type_conference_year_dateOther_ms(string)
+mods_originInfo_encoding_edtf_type_conference_year_dateOther_mt: mods_originInfo_encoding_edtf_type_conference_year_dateOther_mt(text)
+mods_originInfo_encoding_edtf_type_conference_year_dateOther_s: mods_originInfo_encoding_edtf_type_conference_year_dateOther_s(string)
+mods_originInfo_encoding_edtf_type_conference_year_dateOther_ss: mods_originInfo_encoding_edtf_type_conference_year_dateOther_ss(moreSortableString)
+mods_originInfo_encoding_edtf_type_conference_year_dateOther_t: mods_originInfo_encoding_edtf_type_conference_year_dateOther_t(text)</li>
 	</ul>
   </dd>
   <dd><ins><font color="brown">SOLR</font></ins>
