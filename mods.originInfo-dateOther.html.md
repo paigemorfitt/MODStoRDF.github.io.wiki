@@ -29,7 +29,7 @@
   </dd>
   
   
-<h1 id="dateOther">MODS/originInfo/dateOther</h1>
+<h2 id="dateOther">MODS/originInfo/dateOther</h2>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">Definition</font></ins>A date that does not fall into another category but is important to record.
