@@ -72,7 +72,7 @@
 <li>mods_originInfo_qualifier_approximate_type_date_created_dateOther_ms</li>
 <li>mods_originInfo_qualifier_edtf_type_oai_harvester_date_dateOther_ms</li>
 <li>mods_originInfo_type_oai_harvester_date_dateOther_ms</li>
-<li>mods_originInfo_encoding_edtf_type_conference_year_dateOther_ms: mods_originInfo_encoding_edtf_type_conference_year_dateOther_ms(string)</ul>
+<li>mods_originInfo_encoding_edtf_type_conference_year_dateOther_ms</ul>
   </dd> 
   <dd><ins><font color="brown">IMI Columns</font></ins>
 	<ul>
