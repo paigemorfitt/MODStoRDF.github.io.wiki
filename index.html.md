@@ -130,7 +130,7 @@
   </tr>
     <tr>
     <td><a href="oai_harvester_date.html">oai_harvester_date*</a></td>
-    <td>originInfo/dateOther</td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
     <td>rdau:P60324</td>
   </tr>
    <tr>
