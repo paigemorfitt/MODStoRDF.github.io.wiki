@@ -18,7 +18,7 @@
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">Definition: </font></ins>Contains a unique standard number or code that distinctively identifies a resource.
 </dd>
-  <dd><ins><font color="brown">Attributes: </font></ins>lang; xml:lang;script;transliteration;altRepGroup;displayLabel;typeURI;type;invalid</dd>
+  <dd><ins><font color="brown">Attributes: </font></ins>lang; xml:lang; script; transliteration; altRepGroup; displayLabel; typeURI; type; invalid</dd>
   <dd><ins><font color="brown">Subelements: </font></ins>N/A</dd>
   <dd><ins><font color="brown">XPath:</font></ins>
 	<ul>
