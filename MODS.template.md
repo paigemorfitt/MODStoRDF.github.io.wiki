@@ -22,13 +22,11 @@
   <dd><ins><font color="brown">XPath:</font></ins>
 	<ul>
 		<li>[here]</li>
-
 	</ul>
   </dd>
   <dd><ins><font color="brown">SOLR:</font></ins>
 	<ul>
 		<li>[here]</li>
-
 	</ul>
   </dd>
   <dd><ins><font color="brown">IMI Columns: </font></ins>
