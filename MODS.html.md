@@ -21,7 +21,7 @@
         <th><a href="#abstract">abstract</a></th>
         <th><a href="#accessCondition">accessCondition</a></th>
         <th>genre</th>
-        <th>identifier</th>
+        <th><a href="#identifier">identifier</a></th>
    </tr>
    <tr>
 		<th>language</th>
@@ -30,7 +30,7 @@
 		<th>note</th>
    </tr>
    <tr>
-		<th>originInfo</th>
+		<th><a href="#originInfo">originInfo</a></th>
 		<th>part</th>
 		<th>place</th>
 		<th>physicalDescription</th>
@@ -80,7 +80,7 @@
             </ul>
         </th>
 	</tr>
-		<tr>
+	<tr>
 		<th>IMI Colum</th>
 		<th>
             <ul>
@@ -91,7 +91,6 @@
             </ul>
         </th>
 	</tr>
-	
 </table>
 <p><a href="#top">top</a></p>
 
@@ -128,7 +127,7 @@
             </ul>
         </th>
 	</tr>
-		<tr>
+	<tr>
 		<th>IMI Colum</th>
 		<th>
             <ul>
@@ -144,10 +143,64 @@
             </ul>
         </th>
 	</tr>
-	
 </table>
 <p><a href="#top">top</a></p>
-
 <p>Updated:7/14/2020</p>
+<table style="width:100%">
+<h1><id="identifier">identifier</id></h1>
+	<tr>
+		<th>Definition</th>
+		<th>Contains a unique standard number or code that distinctively identifies a resource.
+	<tr>
+		<th>Attributes</th>
+		<th>lang; xml:lang;script; transliteration; altRepGroup; displayLabel; typeURI; type; invalid</th>
+	</tr>
+	<tr>
+		<th>Subelements</th>
+		<th>N/A</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>
+			<ul>
+				<li>/mods/identifier/@displayLabel="Accession Number"</li>
+				<li>/mods/identifier/@displayLabel="Local Handle"</li>
+				<li>/mods/identifier/@displayLabel="Maxey Catalog Number"</li>
+				<li>/mods/identifier/@displayLabel="Old Catalog Number"</li>
+				<li>/mods/identifier/@displayLabel="Permanent URL"</li>
+				<li>/mods/identifier/@displayLabel="Recommended Citation"</li>
+			</ul>
+		</th>
+	</tr>
+	<tr>
+		<th>SOLR</th>
+		<th>
+			<ul>
+				<li>mods_identifier_uri_displayLabel_ms</li>
+				<li>mods_identifier_uri_ms</li>
+				<li>mods_identifier_local_ms</li>
+				<li>mods_identifier_local_displayLabel_ms</li>
+				<li>mods_identifier_uri_ms</li>
+				<li>mods_identifier_uri_displayLabel_ms</li>
+			</ul>
+        </th>
+	</tr>
+	<tr>
+		<th>IMI Colum</th>
+		<th>
+			<ul>
+				<li>accession_number</li>
+				<li>local_handel</li>
+				<li>catalog_id</li>
+				<li>old_cat_id</li>
+				<li>permanent_url</li>
+				<li>custom_citation</li>
+				<li>recommended_citation</li>
+			</ul>
+        </th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+<p>Updated:7/28/2020</p>
 </body>
 </html>
