@@ -39,7 +39,7 @@
 <h2><id="top">RDAU Core</id></h2>
 <table>
     <tr>
-        <th><a href="#">rdau:P60101</a></th>
+        <th><a href="#P60526">rdau:P60101</a></th>
         <th>rdau:P60324</th>
         <th>rdau:P60514</th>
         <th>rdau:P60526</th>
@@ -139,8 +139,32 @@
 <p><a href="#top">top</a></p>
 
 <p>Updated:7/23/2020</p>
-</body>
 <table style="width:100%">
+
+<h1 id="P60526">rdau:P60526</h1>
+	<tr>
+		<th>Definition</th>
+		<th>"Relates a resource to a date or range of dates on which a conference, congress, meeting, exhibition, fair, festival, etc., was held."</th>
+	</tr>
+	<tr>
+		<th>Label: </th>
+		<th>has date of conference </th>
+	</tr>
+	<tr>
+		<th>XPath: </th>
+		<th>/rdf:RDF/rdf:Description/reg:p60526</th>
+	</tr>
+	<tr>
+		<th>IMI Column</th>
+		<th>conference_year</th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+<p>Updated:7/28/2020</p>
+
+
+<table style="width:100%">
+
 <h1 id="ths">relators:ths</h1>
 	<tr>
 		<th>Definition</th>
