@@ -16,8 +16,8 @@
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">Definition</font></ins>Information about the origin of the resource, including place of origin or publication, publisher/originator, and dates associated with the resource.
 </dd>
-  <dd><ins><font color="brown">Attributes</font></ins>lang; xml:lang; script; transliteration;altrepGroup;displayLabel;eventType</dd>
-  <dd><ins><font color="brown">Subelements:</font></ins> place;publisher;dateIssued;dateCreated;dateCaptured;dateValid;dateModified;copyrightDate;<a href="#dateOther">dateOther</a>;edition;issuance;frequency</dd>
+  <dd><ins><font color="brown">Attributes</font></ins>lang; xml:lang; script; transliteration; altrepGroup;displayLabel; eventType</dd>
+  <dd><ins><font color="brown">Subelements:</font></ins> place; publisher; dateIssued; dateCreated; dateCaptured; dateValid; dateModified; copyrightDate; dateOther; edition; issuance; frequency</dd>
   <dd><ins><font color="brown">XPath</font></ins></dd>
 		<li>/mods/originInfo</li>
 	</ul>
@@ -33,46 +33,48 @@
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">Definition</font></ins>A date that does not fall into another category but is important to record.
 </dd>
-  <dd><ins><font color="brown">Attributes</font></ins>encoding;point;keyDate;qualifier;calendar;lang;xml:lang;script;transliteration;type</dd>
+  <dd><ins><font color="brown">Attributes</font></ins>encoding; point; keyDate; qualifier; calendar; lang; xml:lang; script; transliteration; type</dd>
   <dd><ins><font color="brown">Subelements:</font></ins>N/A</dd>
   <dd><ins><font color="brown">XPath</font></ins></dd>
-<li>/mods/originInfo/dateOther</li>
-<li>/mods/originInfo/@displayLabel="Display Date";</li>
-<li>/mods/originInfo/@displayLabel="OAI Harvester Date";</li>
-<li>/mods/originInfo/@displayLabel="Graduation Year";</li>
-<li>/mods/originInfo/dateOther/@type="conference_year";</li>
-<li>/mods/originInfo/@displayLabel="Broad Date";</li>
-<li>/mods/originInfo/@displayLabel="Date Created (circa)";</li>
-<li>/mods/originInfo/dateOther/@type="publication_date";</li>
-<li>/mods/originInfo/@displayLabel="Broad Date"</li>
-<li>
+	<ul>
+		<li>/mods/originInfo/dateOther</li>
+		<li>/mods/originInfo/@displayLabel="Display Date";</li>
+		<li>/mods/originInfo/@displayLabel="OAI Harvester Date";</li>
+		<li>/mods/originInfo/@displayLabel="Graduation Year";</li>
+		<li>/mods/originInfo/dateOther/@type="conference_year";</li>
+		<li>/mods/originInfo/@displayLabel="Broad Date";</li>
+		<li>/mods/originInfo/@displayLabel="Date Created (circa)";</li>
+		<li>/mods/originInfo/dateOther/@type="publication_date";</li>
+		<li>/mods/originInfo/@displayLabel="Broad Date"</li>
+		<li>
 	</ul>
   </dd>
   <dd><ins><font color="brown">SOLR</font></ins>
 		<ul>
-<li>mods_originInfo_type_mods_display_date_dateOther_ms</li>
-<li>mods_originInfo_encoding_edtf_type_graduation_year_dateOther_ms</li>
-<li>mods_originInfo_encoding_edtf_type_oai_harvester_date_dateOther_ms</li>
-<li>mods_originInfo_encoding_marc_point_end_qualifier_approximate_type_broad_date_dateOther_ms</li>
-<li>mods_originInfo_encoding_marc_point_start_qualifier_approximate_type_broad_date_dateOther_ms</li>
-<li>mods_originInfo_encoding_marc_point_start_qualifier_questionable_type_broad_date_dateOther_ms</li>
-<li>mods_originInfo_encoding_marc_qualifier_approximate_type_broad_date_dateOther_ms</li>
-<li>mods_originInfo_encoding_marc_qualifier_approximate_type_date_created_dateOther_ms</li>
-<li>mods_originInfo_encoding_marc_qualifier_questionable_type_broad_date_dateOther_ms</li>
-<li>mods_originInfo_encoding_marc_type_graduation_year_dateOther_ms</li>
-<li>mods_originInfo_point_end_qualifier_approximate_type_broad_date_dateOther_ms</li>
-<li>mods_originInfo_point_end_qualifier_approximate_type_date_created_dateOther_ms</li>
-<li>mods_originInfo_point_end_type_broad_date_dateOther_ms</li>
-<li>mods_originInfo_point_end_type_date_created_dateOther_ms</li>
-<li>mods_originInfo_point_start_qualifier_approximate_type_broad_date_dateOther_ms</li>
-<li>mods_originInfo_point_start_qualifier_approximate_type_date_created_dateOther_ms</li>
-<li>mods_originInfo_point_start_type_broad_date_dateOther_ms</li>
-<li>mods_originInfo_point_start_type_date_created_dateOther_ms</li>
-<li>mods_originInfo_qualifier_approximate_type_broad_date_dateOther_ms</li>
-<li>mods_originInfo_qualifier_approximate_type_date_created_dateOther_ms</li>
-<li>mods_originInfo_qualifier_edtf_type_oai_harvester_date_dateOther_ms</li>
-<li>mods_originInfo_type_oai_harvester_date_dateOther_ms</li>
-<li>mods_originInfo_encoding_edtf_type_conference_year_dateOther_ms</ul>
+			<li>mods_originInfo_type_mods_display_date_dateOther_ms</li>
+			<li>mods_originInfo_encoding_edtf_type_graduation_year_dateOther_ms</li>
+			<li>mods_originInfo_encoding_edtf_type_oai_harvester_date_dateOther_ms</li>
+			<li>mods_originInfo_encoding_marc_point_end_qualifier_approximate_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_encoding_marc_point_start_qualifier_approximate_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_encoding_marc_point_start_qualifier_questionable_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_encoding_marc_qualifier_approximate_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_encoding_marc_qualifier_approximate_type_date_created_dateOther_ms</li>
+			<li>mods_originInfo_encoding_marc_qualifier_questionable_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_encoding_marc_type_graduation_year_dateOther_ms</li>
+			<li>mods_originInfo_point_end_qualifier_approximate_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_point_end_qualifier_approximate_type_date_created_dateOther_ms</li>
+			<li>mods_originInfo_point_end_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_point_end_type_date_created_dateOther_ms</li>
+			<li>mods_originInfo_point_start_qualifier_approximate_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_point_start_qualifier_approximate_type_date_created_dateOther_ms</li>
+			<li>mods_originInfo_point_start_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_point_start_type_date_created_dateOther_ms</li>
+			<li>mods_originInfo_qualifier_approximate_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_qualifier_approximate_type_date_created_dateOther_ms</li>
+			<li>mods_originInfo_qualifier_edtf_type_oai_harvester_date_dateOther_ms</li>
+			<li>mods_originInfo_type_oai_harvester_date_dateOther_ms</li>
+			<li>mods_originInfo_encoding_edtf_type_conference_year_dateOther_ms</li>
+		</ul>
   </dd> 
   <dd><ins><font color="brown">IMI Columns</font></ins>
 	<ul>
