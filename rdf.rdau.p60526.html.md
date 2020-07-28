@@ -158,9 +158,9 @@
 		<th>IMI Column</th>
 		<th>conference_year</th>
 	</tr>
-	<p>Updated:7/28/2020</p>
 </table>
 <p><a href="#top">top</a></p>
+<p>Updated:7/28/2020</p>
 
 
 <table style="width:100%">
