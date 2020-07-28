@@ -150,8 +150,7 @@
 <h1><id="identifier">identifier</id></h1>
 	<tr>
 		<th>Definition</th>
-		<th>Contains a unique standard number or code that distinctively identifies a resource.
-	<tr>
+		<th>Contains a unique standard number or code that distinctively identifies a resource.</th>
 		<th>Attributes</th>
 		<th>lang; xml:lang;script; transliteration; altRepGroup; displayLabel; typeURI; type; invalid</th>
 	</tr>
@@ -196,6 +195,112 @@
 				<li>permanent_url</li>
 				<li>custom_citation</li>
 				<li>recommended_citation</li>
+			</ul>
+        </th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+<p>Updated:7/28/2020</p>
+
+<table style="width:100%">
+<h1><id="originInfo">originInfo</id></h1>
+	<tr>
+		<th>Definition: </th>
+		<th>Information about the origin of the resource, including place of origin or publication, publisher/originator, and dates associated with the resource.</th>
+		<th>Attributes: </th>
+		<th>lang; xml:lang; script; transliteration; altrepGroup;displayLabel; eventType</th>
+	</tr>
+	<tr>
+		<th>Subelements</th>
+		<th>place; publisher; dateIssued; dateCreated; dateCaptured; dateValid; dateModified; copyrightDate;<a href="#dateOther">dateOther</a>; edition; issuance; frequency</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>
+			<ul>
+				<li>/mods/originInfo</li>
+			<ul>
+		</th>
+	</tr>
+	<tr>
+		<th>SOLR</th>
+		<th>
+			<ul>
+				<li>N/A</li>
+			</ul>
+        </th>
+	</tr>
+<h2><id="dateOther">dateOther</id></h2>
+	<tr>
+		<th>Definition: </th>
+		<th>A date that does not fall into another category but is important to record.</th>
+		<th>Attributes: </th>
+		<th>encoding; point; keyDate; qualifier; calendar; lang; xml:lang; script; transliteration; type</th>
+	</tr>
+	<tr>
+		<th>Subelements</th>
+		<th>N/A</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>
+			<ul>
+				<li>/mods/originInfo/dateOther</li>
+				<li>/mods/originInfo/@displayLabel="Display Date";</li>
+				<li>/mods/originInfo/@displayLabel="OAI Harvester Date";</li>
+				<li>/mods/originInfo/@displayLabel="Graduation Year";</li>
+				<li>/mods/originInfo/dateOther/@type="conference_year";</li>
+				<li>/mods/originInfo/@displayLabel="Broad Date";</li>
+				<li>/mods/originInfo/@displayLabel="Date Created (circa)";</li>
+				<li>/mods/originInfo/dateOther/@type="publication_date";</li>
+				<li>/mods/originInfo/@displayLabel="Broad Date"</li>
+				<li>
+			</ul>
+		</th>
+	</tr>
+	<tr>
+		<th>SOLR</th>
+		<th>
+		<ul>
+			<li>mods_originInfo_type_mods_display_date_dateOther_ms</li>
+			<li>mods_originInfo_encoding_edtf_type_graduation_year_dateOther_ms</li>
+			<li>mods_originInfo_encoding_edtf_type_oai_harvester_date_dateOther_ms</li>
+			<li>mods_originInfo_encoding_marc_point_end_qualifier_approximate_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_encoding_marc_point_start_qualifier_approximate_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_encoding_marc_point_start_qualifier_questionable_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_encoding_marc_qualifier_approximate_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_encoding_marc_qualifier_approximate_type_date_created_dateOther_ms</li>
+			<li>mods_originInfo_encoding_marc_qualifier_questionable_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_encoding_marc_type_graduation_year_dateOther_ms</li>
+			<li>mods_originInfo_point_end_qualifier_approximate_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_point_end_qualifier_approximate_type_date_created_dateOther_ms</li>
+			<li>mods_originInfo_point_end_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_point_end_type_date_created_dateOther_ms</li>
+			<li>mods_originInfo_point_start_qualifier_approximate_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_point_start_qualifier_approximate_type_date_created_dateOther_ms</li>
+			<li>mods_originInfo_point_start_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_point_start_type_date_created_dateOther_ms</li>
+			<li>mods_originInfo_qualifier_approximate_type_broad_date_dateOther_ms</li>
+			<li>mods_originInfo_qualifier_approximate_type_date_created_dateOther_ms</li>
+			<li>mods_originInfo_qualifier_edtf_type_oai_harvester_date_dateOther_ms</li>
+			<li>mods_originInfo_type_oai_harvester_date_dateOther_ms</li>
+			<li>mods_originInfo_encoding_edtf_type_conference_year_dateOther_ms</li>
+		</ul>
+        </th>
+	</tr>
+	<tr>
+		<th>IMI Colum</th>
+		<th>
+			<ul>
+				<li>mods_display_date</li>
+				<li>oai_harvester_date</li>
+				<li>graduation_year</li>
+				<li>conference_year</li>
+				<li>broad_date</li>
+				<li>broad_creation_date</li>
+				<li>date_created</li>
+				<li>publication_date</li>
+				<li>broad_date</li>
 			</ul>
         </th>
 	</tr>
