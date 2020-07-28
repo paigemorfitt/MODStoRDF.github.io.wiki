@@ -151,6 +151,8 @@
 	<tr>
 		<th>Definition</th>
 		<th>Contains a unique standard number or code that distinctively identifies a resource.</th>
+	</tr>
+	<tr>
 		<th>Attributes</th>
 		<th>lang; xml:lang;script; transliteration; altRepGroup; displayLabel; typeURI; type; invalid</th>
 	</tr>
@@ -230,10 +232,14 @@
 			</ul>
         </th>
 	</tr>
+</table>
+<table>
 <h2><id="dateOther">dateOther</id></h2>
 	<tr>
 		<th>Definition: </th>
 		<th>A date that does not fall into another category but is important to record.</th>
+	</tr>
+	<tr>
 		<th>Attributes: </th>
 		<th>encoding; point; keyDate; qualifier; calendar; lang; xml:lang; script; transliteration; type</th>
 	</tr>
