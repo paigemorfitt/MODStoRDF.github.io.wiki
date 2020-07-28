@@ -13,7 +13,7 @@
 
 
 
-<h1>[here]</h1>
+<h1>MODS/identifier</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">Definition: </font></ins>Contains a unique standard number or code that distinctively identifies a resource.
