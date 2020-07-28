@@ -36,6 +36,7 @@
     <dt><b>XPath</b></dt>
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/identifier/@type="context key"</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dc:identifier</dd>
+		<p>Updated:7/28/2020</p>
 </dl>
 
 </body>
