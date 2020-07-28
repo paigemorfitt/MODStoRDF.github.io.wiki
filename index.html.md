@@ -65,7 +65,7 @@
   </tr>
      <tr>
     <td><a href="context_key.html">context_key*</a></td>
-    <td>identifier</td>
+    <td><a href="MODS.identifier.html">identifier</a></td>
     <td>dc:identifier</td>
   </tr>
   <tr>
