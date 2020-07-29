@@ -1,33 +1,162 @@
 <!DOCTYPE html>
 <html>
+<head>
 
+</head>
 <body>
+
 <table style="width:100%">
   <tr>
-    <th><a href="index.html">Main page</a></th>
+    <th>Main page</th>
 	<th><a href="IMI.html">IMI Columns</a></th>
     <th><a href="MODS.html">MODS Fields</a></th>
     <th><a href="RDF.html">RDF Fields</a></th>
   </tr>
+<table>
+ <h1>Arminda MODS information page</h1> 
+  
+<p>Collections in Arminda.</p>
+   <tr>
+    <th><a href="Archives.html">Archives</a></th>
+	<th><a href="Theses.html">Theses</a></th>
+    <th><a href="Scholarship.html">Scholarship</a></th>
+    <th><a href="#">Offices & Programs</a></th>
+	<th><a href="#">Newspapers</a></th>
+  </tr>
+ </table>
+  
 </table>
-
-<h1>dc:abstract</h1>
+<p>This is an explination of metadata that is in Arminda; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF. For more detailed information, select the format.</p>
+<table>
+  <tr>
+    <th>IMI Column</th>
+    <th>MODS field</th>
+    <th>RDF field</th>
+  </tr>
+  <tr>
+    <td><a href="abstract.html">abstract</a> (not finished)</td>
+    <td> <a href="mods.abstract.html">abstract</a></td>
+    <td><a href="rdf.abstract">dc:abstract </a>(under review)</td>
+  </tr>
+  <tr>
+    <td><a href="abstract_format.html">abstract_format</a></td>
+    <td>abstract</td>
+    <td>N/A</td>
+   </tr>
+   <tr>
+    <td><a href="access_condition.html">access_condition</a></td>
+    <td><a href="mods.access_condition.html">accessCondition</a></td>
+    <td><a href="rdf.accessRights.html">dc:accessRights </a>(under review)</td>
+  </tr>
+   <tr>
+    <td><a href="IMI.advisor.html">advisor1*</a></td>
+    <td><a href="mods.name.html">name/namePart</a></td>
+    <td><a href="rdf.relators-ths.html">relators:ths</a></td>
+  </tr>
+     <tr>
+    <td><a href="authors.html">authors*</a></td>
+    <td><a href="mods.name.html">name/namePart</a></td>
+    <td><a href="rdf.relators-aut.html">relators:aut</a></td>
+  </tr>
+  <tr>
+    <td><a href="conference_year.html">conference_year*</a></td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="rdf.rdau.p60526.html">rdau:P60526</a></td>
+  </tr>
+     <tr>
+    <td><a href="context_key.html">context_key*</a></td>
+    <td><a href="MODS.identifier.html">identifier</a></td>
+    <td><a href="RDF.identifier.html">dc:identifier</a></td>
+  </tr>
+  <tr>
+    <td><a href="contributors.html">contributor</a></td>
+    <td><a href="mods.name.html">name/namePart</a></td>
+    <td>relators:ctb</td>
+  </tr>
+  <tr>
+    <td><a href="department.html">department</a></td>
+    <td><a href="mods.name.html">name/namePart</a></td>
+    <td>relators:ctb</td>
+  </tr>
+  <tr>
+    <td><a href="extent.html">extent**</a></td>
+    <td>physicalDescription/extent</td>
+    <td>dc:extent</td>
+  </tr>
+  <tr>
+    <td><a href="genre.html">genre**</a></td>
+    <td>genre</td>
+    <td>schema:genre</td>
+  </tr>
+  <tr>
+    <td><a href="graduation_year.html">graduation_year*</a></td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td>rdau:P60514</td>
+  </tr>
+    <tr>
+    <td>license_file</td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>issue</td>
+    <td>relatedItem/note</td>
+    <td>dc:isPartOf</td>
+  </tr>
+    <tr>
+    <td><a href="keywords.html">keywords</a></td>
+    <td>subject/topic</td>
+    <td>dc:subject</td>
+  </tr>
+    <tr>
+    <td><a href="language.html">language</a></td>
+    <td>language/languageTerm</td>
+    <td>dc:language</td>
+  </tr>
+  <tr>
+    <td><a href="mods_date_created_keydate.html">mods_date_created_keydate*</a></td>
+    <td>originInfo/dateCreated</td>
+    <td>dc:created</td>
+  </tr>
+    <tr>
+    <td><a href="mods_display_date.html">mods_display_date*</a></td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td>dc:date</td>
+  </tr>
+    <tr>
+    <td><a href="nonenglish_title.html">nonenglish_title*</a></td>
+    <td>titleInfo/title</td>
+    <td>dc:alternative</td>
+  </tr>
+    <tr>
+    <td><a href="oai_harvester_date.html">oai_harvester_date*</a></td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td>rdau:P60324</td>
+  </tr>
+   <tr>
+    <td><a href="rights.html">rights*</a></td>
+    <td>accessCondition</td>
+    <td>dc:rights</td>
+  </tr>
+   <tr>
+    <td><a href="rights_statement.html">rights_statement</a></td>
+    <td>accessCondition</td>
+    <td>schema:license</td>
+  </tr>
+  <tr>
+    <td><a href="title.html">title</a></td>
+    <td>titleInfo/title</td>
+    <td>dc:title</td>
+  </tr>
+  <tr>
+    <td><a href="work_type.html">work_type</a></td>
+    <td>typeOfResource</td>
+    <td>dc:type</td>
+  </tr>
+</table>
+<p>*Column to be renamed ; ** New column</p>
 <dl>
-  <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">Definition:</font></ins>A summary of the resource</dd>
-  <dd><ins><font color="brown">Domain:</font></ins>N/A</dd>
-  <dd><ins><font color="brown">Range:</font></ins>Literal</dd>
-  <dd><ins><font color="brown">XPath:</font></ins>/rdf:RDF/rdf:Description/dc:abstract</dd>
-  <dd><ins><font color="brown">IMI Columns</font></ins>
-	<ul>
-		<li>abstract[abstract]</li>
-		<li>abstract[description]</li>
-		</ul>
-	</dd>
+	<p><font color="red"><i>Last Updated: </i></font>7/29/2020</p>
 </dl>
-<dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/17/2020</p>
-</dl>
-
 </body>
 </html>
