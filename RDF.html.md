@@ -58,8 +58,8 @@
 <table>
     <tr>
         <th><a href="#">schema:availabilityStarts</a></th>
+        <th><a href="#department">schema:department</a></th>
         <th>schema:genre</th>
-        <th>relators:ctb</th>
         <th>schema:license</th>
    </tr>
 </table>
@@ -238,5 +238,28 @@
 <p><a href="#top">top</a></p>
 
 <p>Updated:7/23/2020</p>
+<table style="width:100%">
+
+<h1 id="department">schema:department</h1>
+	<tr>
+		<th>Definition</th>
+		<th>A relationship between an organization and a department of that organization, also described as an organization (allowing different urls, logos, opening hours). For example: a store with a pharmacy, or a bakery with a cafe.</th>
+	</tr>
+	<tr>
+		<th>Label</th>
+		<th>Department</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>/rdf:RDF/rdf:Description/schema:department</th>
+	</tr>
+	<tr>
+		<th>IMI Column</th>
+		<th>department</th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+
+<p>Updated:7/29/2020</p>
 </body>
 </html>
