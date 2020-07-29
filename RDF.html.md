@@ -50,7 +50,7 @@
     <tr>
         <th><a href="#aut">relators: aut</a></th>
         <th>realtors:csp</th>
-        <th><a href="ctb">relators:ctb</a></th>
+        <th><a href="#ctb">relators:ctb</a></th>
         <th><a href="#ths">relators:ths</a></th>
    </tr>
 </table>
