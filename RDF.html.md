@@ -50,7 +50,7 @@
     <tr>
         <th><a href="#aut">relators: aut</a></th>
         <th>realtors:csp</th>
-        <th>relators:ctb</th>
+        <th><a href="">relators:ctb</a></th>
         <th><a href="#ths">relators:ths</a></th>
    </tr>
 </table>
@@ -88,6 +88,7 @@
 		<th>abstract[description] ; abstract[abstract]</th>
 	</tr>
 </table>
+
 <p><a href="#top">top</a></p>
 
 <table style="width:100%">
@@ -129,18 +130,18 @@
 	</tr>
 	<tr>
 		<th>Range</th>
-		<th>Literal/th>
+		<th>Literal</th>
 	</tr>
 	<tr>
 		<th>XPath</th>
-		<th>/rdf:RDF/rdf:Description/dc:identifier
-</th>
+		<th>/rdf:RDF/rdf:Description/dc:identifier</th>
 	</tr>
 	<tr>
 		<th>IMI Column</th>
 		<th>context_key</th>
 	</tr>
 </table>
+
 <p><a href="#top">top</a></p>
 
 <p>Updated:7/29/2020</p>
@@ -190,6 +191,29 @@
 <p><a href="#top">top</a></p>
 <p>Updated:7/28/2020</p>
 
+<table style="width:100%">
+
+<h1 id="ctb">relators:ctb</h1>
+	<tr>
+		<th>Definition: </th>
+		<th>A person, family or organization responsible for making contributions to the resource. This includes those whose work has been contributed to a larger work, such as an anthology, serial publication, or other compilation of individual works. If a more specific role is available, prefer that, e.g. editor, compiler, illustrator </th>
+	</tr>
+	<tr>
+		<th>Label: </th>
+		<th>Contributor</th>
+	</tr>
+	<tr>
+		<th>XPath: </th>
+		<th>/rdf:RDF/rdf:Description/madsrdf:ctb</th>
+	</tr>
+	<tr>
+		<th>IMI Column: </th>
+		<th>contributor</th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+
+<p>Updated:7/29/2020</p>
 
 <table style="width:100%">
 
