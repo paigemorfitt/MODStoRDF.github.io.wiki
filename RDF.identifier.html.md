@@ -2,38 +2,217 @@
 <html>
 
 <body>
+
+</head>
+<body>
 <table style="width:100%">
   <tr>
     <th><a href="index.html">Main page</a></th>
-	<th>IMI Columns</th>
+	<th><a href="IMI.html">IMI Columns</a></th>
     <th><a href="MODS.html">MODS Fields</a></th>
-    <th><a href="#">RDF Fields</a></th>
+    <th><a href="RDF.html">RDF Fields</a></th>
   </tr>
 </table>
 
+<h1>RDF Rules</h1>
+<h2><id="top">Dubln Core</id></h2>
+<table>
+    <tr>
+        <th><a href="#abstract">abstract</a></th>
+        <th><a href="#accessRights">accessRights</a></th>
+        <th>alternative</th>
+        <th>created</th>
+   </tr>
+   <tr>
+		<th>date</th>
+		<th>extent</th>
+		<th><a href="#identifier">identifier</a></th>
+		<th>isPartOf</th>
+   </tr>
+   <tr>
+		<th>language</th>
+		<th>subject</th>
+		<th>title</th>
+		<th>type</th>
+   </tr>
+</table>
+<h2><id="top">RDAU Core</id></h2>
+<table>
+    <tr>
+        <th><a href="#P60526">rdau:P60101</a></th>
+        <th>rdau:P60324</th>
+        <th>rdau:P60514</th>
+        <th>rdau:P60526</th>
+   </tr>
+</table>
+<h2><id="top">Library of Congress Relator</id></h2>
+<table>
+    <tr>
+        <th><a href="#aut">relators: aut</a></th>
+        <th>realtors:csp</th>
+        <th>relators:ctb</th>
+        <th><a href="#ths">relators:ths</a></th>
+   </tr>
+</table>
+<h2><id="top">Schema.org</id></h2>
+<table>
+    <tr>
+        <th><a href="#">schema:availabilityStarts</a></th>
+        <th>schema:genre</th>
+        <th>relators:ctb</th>
+        <th>schema:license</th>
+   </tr>
+</table>
 
 
-<h1>dc:identifier</h1>
-<dl>
-  <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">Definition: </font></ins>An unambiguous reference to the resource within a given context.
- <a href="http://purl.org/dc/terms/identifier
-"> (resource) </a></dd>
-  <dd><ins><font color="brown">Label: </font></ins> Identifier</dd>
-  <dd><ins><font color="brown">Domain: </font></ins>N/A</dd>
-  <dd><ins><font color="brown">Range: </font></ins>Literal</dd>
-  <dd><ins><font color="brown">XPath:</font></ins>
-	<ul>
-		<li>/rdf:RDF/rdf:Description/dc:identifier</li>
-	</ul>
-  </dd>
-  <dd><ins><font color="brown">IMI Columns: </font></ins>
-	<ul>
-		<li>context_key</li>
-		</ul>
-	</dd>
-	<p><font color="red"><i>Last Updated: </i></font>7/29/2020</p>
-</dl>
+<table style="width:100%">
+<h1 id="abstract">dc:abstract</h1>
+	<tr>
+		<th>Definition</th>
+		<th>A summary of the resource</th>
+	</tr>
+	<tr>
+		<th>Domain</th>
+		<th>N/A</th>
+	</tr>
+	<tr>
+		<th>Range</th>
+		<th>Literal</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>/rdf:RDF/rdf:Description/dc:abstract</th>
+	</tr>
+	<tr>
+		<th>IMI Column</th>
+		<th>abstract[description] ; abstract[abstract]</th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
 
+<table style="width:100%">
+<h1 id="accessRIghts">dc:accessRights</h1>
+	<tr>
+		<th>Definition</th>
+		<th>Information about who can access the resource or an indication of its security status.</th>
+	</tr>
+	<tr>
+		<th>Domain</th>
+		<th>N/A</th>
+	</tr>
+	<tr>
+		<th>Range</th>
+		<th>RightsStatement</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>/rdf:RDF/rdf:Description/dc:accessRights</th>
+	</tr>
+	<tr>
+		<th>IMI Column</th>
+		<th>access_condition</th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+
+<p>Updated:7/17/2020</p>
+
+<table style="width:100%">
+<h1 id="identifier">dc:identifier</h1>
+	<tr>
+		<th>Definition</th>
+		<th>An unambiguous reference to the resource within a given context.</th>
+	</tr>
+	<tr>
+		<th>Domain</th>
+		<th>N/A</th>
+	</tr>
+	<tr>
+		<th>Range</th>
+		<th>Literal/th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>/rdf:RDF/rdf:Description/dc:identifier
+</th>
+	</tr>
+	<tr>
+		<th>IMI Column</th>
+		<th>context_key</th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+
+<p>Updated:7/29/2020</p>
+
+<table style="width:100%">
+<h1 id="aut">relators:aut</h1>
+	<tr>
+		<th>Definition</th>
+		<th>A person, family, or organization responsible for creating a work that is primarily textual in content, regardless of media type (e.g., printed text, spoken word, electronic text, tactile text) or genre (e.g., poems, novels, screenplays, blogs). Use also for persons, etc., creating a new work by paraphrasing, rewriting, or adapting works by another creator such that the modification has substantially changed the nature and content of the original or changed the medium of expression</th>
+	</tr>
+	<tr>
+		<th>Label</th>
+		<th>Author</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>/rdf:RDF/rdf:Description/madsrdf:aut</th>
+	</tr>
+	<tr>
+		<th>IMI Column</th>
+		<th>authors</th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+
+<p>Updated:7/23/2020</p>
+<table style="width:100%">
+
+<h1 id="P60526">rdau:P60526</h1>
+	<tr>
+		<th>Definition</th>
+		<th>"Relates a resource to a date or range of dates on which a conference, congress, meeting, exhibition, fair, festival, etc., was held."</th>
+	</tr>
+	<tr>
+		<th>Label: </th>
+		<th>has date of conference </th>
+	</tr>
+	<tr>
+		<th>XPath: </th>
+		<th>/rdf:RDF/rdf:Description/reg:p60526</th>
+	</tr>
+	<tr>
+		<th>IMI Column</th>
+		<th>conference_year</th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+<p>Updated:7/28/2020</p>
+
+
+<table style="width:100%">
+
+<h1 id="ths">relators:ths</h1>
+	<tr>
+		<th>Definition</th>
+		<th>A person under whose supervision a degree candidate develops and presents a thesis, mémoire, or text of a dissertation</th>
+	</tr>
+	<tr>
+		<th>Label</th>
+		<th>Theses Advisor</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>/rdf:RDF/rdf:Description/madsrdf:ths</th>
+	</tr>
+	<tr>
+		<th>IMI Column</th>
+		<th>advisor1</th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+
+<p>Updated:7/23/2020</p>
 </body>
 </html>
