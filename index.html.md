@@ -36,7 +36,7 @@
   <tr>
     <td><a href="abstract.html">abstract</a> (not finished)</td>
     <td> <a href="mods.abstract.html">abstract</a></td>
-    <td><a href="rdf.abstract">dc:abstract</a></td>
+    <td><a href="rdf.abstract">dc:abstract</a>(under review)</td>
   </tr>
   <tr>
     <td><a href="abstract_format.html">abstract_format</a></td>
@@ -156,7 +156,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/24/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>7/29/2020</p>
 </dl>
 </body>
 </html>
