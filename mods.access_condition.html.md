@@ -14,10 +14,10 @@
 <h1>MODS/accessCondition</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">Definition</font></ins>Information about restrictions imposed on access to a resource.
+  <dd><ins><font color="brown">Definition: </font></ins>Information about restrictions imposed on access to a resource.<a href="https://www.loc.gov/standards/mods/userguide/accesscondition.html"> (resource) </a>
 </dd>
-  <dd><ins><font color="brown">Attributes</font></ins> type; displayLabel; altRepGroup; altFormat; contentType; xlink; lang; xml:lang; script; transliteration</dd>
-  <dd><ins><font color="brown">Subelements:</font></ins> N/A</dd>
+  <dd><ins><font color="brown">Attributes: </font></ins> type; displayLabel; altRepGroup; altFormat; contentType; xlink; lang; xml:lang; script; transliteration</dd>
+  <dd><ins><font color="brown">Subelements: </font></ins> N/A</dd>
   <dd><ins><font color="brown">XPath</font></ins></dd>
 		<li>mods/accessCondition/@type="Access Statement"</li>
 		<li>/mods/accessCondition</li>
@@ -45,7 +45,7 @@
 	</dd>
 </dl>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/17/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>7/29/2020</p>
 </dl>
 
 </body>
