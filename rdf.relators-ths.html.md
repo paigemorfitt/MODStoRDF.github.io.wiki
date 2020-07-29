@@ -18,8 +18,8 @@
   <dd><ins><font color="brown">Label:</font></ins>Thesis advisor</dd>
   <dd><ins><font color="brown">Domain: </font></ins>N/A</dd>
   <dd><ins><font color="brown">Range: </font></ins>N/A</dd>
-  <dd><ins><font color="brown">Reference:</font></ins>http://id.loc.gov/vocabulary/relators/ths.html</dd>
-  <dd><ins><font color="brown">XPath:</font></ins>/rdf:RDF/rdf:Description/madsrdf:ths</dd>
+  <dd><ins><font color="brown">Reference: </font></ins><a href="http://id.loc.gov/vocabulary/relators/ths.html">http://id.loc.gov/vocabulary/relators/ths.html</a></dd>
+  <dd><ins><font color="brown">XPath: </font></ins>/rdf:RDF/rdf:Description/madsrdf:ths</dd>
   <dd><ins><font color="brown">IMI Columns</font></ins>
 	<ul>
 		<li>advisor1</li>
