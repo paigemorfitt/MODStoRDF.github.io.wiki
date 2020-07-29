@@ -14,7 +14,7 @@
 <h1>MODS/name</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">Definition</font></ins>The name of a person, organization, or event (conference, meeting, etc.) associated in some way with the resource <a href=""> (resources)<a/></dd>
+  <dd><ins><font color="brown">Definition</font></ins>The name of a person, organization, or event (conference, meeting, etc.) associated in some way with the resource <a href="https://www.loc.gov/standards/mods/userguide/name.html"> (resources)<a/></dd>
   <dd><ins><font color="brown">Attributes</font></ins> type; authority; authorityURI; valueURI; usage; displayLabel; nameTitleGroup; altRepGroup; xlink; ID; lang; xml:lang; script; transliteration; etal</dd>
   <dd><ins><font color="brown">Subelements:</font></ins>
 		<li>namePart</li>
