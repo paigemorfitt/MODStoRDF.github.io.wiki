@@ -13,6 +13,7 @@
     <th><a href="RDF.html">RDF Fields</a></th>
   </tr>
 <table>
+
  <h1>Arminda MODS information page</h1> 
   
 <p>Collections in Arminda.</p>
@@ -80,7 +81,7 @@
   </tr>
   <tr>
     <td><a href="extent.html">extent**</a></td>
-    <td>physicalDescription/extent</td>
+    <td><a href="mods.physicalDescription-extent.html">physicalDescription/extent</a></td>
     <td>dc:extent</td>
   </tr>
   <tr>
