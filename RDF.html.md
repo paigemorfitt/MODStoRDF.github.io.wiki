@@ -26,7 +26,7 @@
    <tr>
 		<th>date</th>
 		<th>extent</th>
-		<th>identifier</th>
+		<th><a href="#identifier">identifier</a></th>
 		<th>isPartOf</th>
    </tr>
    <tr>
@@ -116,6 +116,34 @@
 <p><a href="#top">top</a></p>
 
 <p>Updated:7/17/2020</p>
+
+<table style="width:100%">
+<h1 id="identifier">dc:identifier</h1>
+	<tr>
+		<th>Definition</th>
+		<th>An unambiguous reference to the resource within a given context.</th>
+	</tr>
+	<tr>
+		<th>Domain</th>
+		<th>N/A</th>
+	</tr>
+	<tr>
+		<th>Range</th>
+		<th>Literal/th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>/rdf:RDF/rdf:Description/dc:identifier
+</th>
+	</tr>
+	<tr>
+		<th>IMI Column</th>
+		<th>context_key</th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+
+<p>Updated:7/29/2020</p>
 
 <table style="width:100%">
 <h1 id="aut">relators:aut</h1>
