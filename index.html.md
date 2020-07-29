@@ -75,7 +75,8 @@
   </tr>
   <tr>
     <td><a href="department.html">department</a></td>
-    <td><a href="">schema:department</a></td>
+    <td><a href="mods.name.html">name/namePart</a></td>
+    <td><a href="RDF.department.html">schema:department</a></td>
   </tr>
   <tr>
     <td><a href="extent.html">extent**</a></td>
