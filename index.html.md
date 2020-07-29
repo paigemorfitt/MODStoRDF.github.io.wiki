@@ -71,7 +71,7 @@
   <tr>
     <td><a href="contributors.html">contributor</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td>relators:ctb</td>
+    <td><a href="rdf.relators-ctb.html">relators:ctb</a></td>
   </tr>
   <tr>
     <td><a href="department.html">department</a></td>
