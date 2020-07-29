@@ -135,12 +135,12 @@
   </tr>
    <tr>
     <td><a href="rights.html">rights*</a></td>
-    <td>accessCondition</td>
+    <td><a href="mods.access_condition.html">accessCondition</a></td>
     <td>dc:rights</td>
   </tr>
    <tr>
     <td><a href="rights_statement.html">rights_statement</a></td>
-    <td>accessCondition</td>
+    <td><a href="mods.access_condition.html">accessCondition</a></td>
     <td>schema:license</td>
   </tr>
   <tr>
