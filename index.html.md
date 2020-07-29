@@ -36,7 +36,7 @@
   <tr>
     <td><a href="abstract.html">abstract</a> (not finished)</td>
     <td> <a href="mods.abstract.html">abstract</a></td>
-    <td><a href="rdf.abstract">dc:abstract</a>(under review)</td>
+    <td><a href="rdf.abstract">dc:abstract </a>(under review)</td>
   </tr>
   <tr>
     <td><a href="abstract_format.html">abstract_format</a></td>
