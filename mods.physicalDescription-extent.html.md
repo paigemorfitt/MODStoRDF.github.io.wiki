@@ -29,12 +29,13 @@
 		</ul>
   </dd>
   
-<h2 id="dateOther">MODS/originInfo/dateOther</h2>
+<h2 id="dateOther">MODS/physicalDescription/extent</h2>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">Definition</font></ins>A date that does not fall into another category but is important to record. <a href="https://www.loc.gov/standards/mods/userguide/origininfo.html#dateother">(resource)</a>
+  <dd><ins><font color="brown">Definition</font></ins>A statement about the physical extent of the resource, in terms of units of measurement and material.
+ <a href="https://www.loc.gov/standards/mods/userguide/physicaldescription.html#extent">(resource)</a>
 </dd>
-  <dd><ins><font color="brown">Attributes</font></ins>encoding; point; keyDate; qualifier; calendar; lang; xml:lang; script; transliteration; type</dd>
+  <dd><ins><font color="brown">Attributes</font></ins>lang; xml:lang; script; transliteration; supplied; unit</dd>
   <dd><ins><font color="brown">Subelements:</font></ins>N/A</dd>
   <dd><ins><font color="brown">XPath</font></ins></dd>
 	<ul>
