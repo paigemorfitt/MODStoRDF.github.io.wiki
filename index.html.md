@@ -1,242 +1,161 @@
 <!DOCTYPE html>
 <html>
-
-<body>
+<head>
 
 </head>
 <body>
+
 <table style="width:100%">
   <tr>
-    <th><a href="index.html">Main page</a></th>
+    <th>Main page</th>
 	<th><a href="IMI.html">IMI Columns</a></th>
     <th><a href="MODS.html">MODS Fields</a></th>
     <th><a href="RDF.html">RDF Fields</a></th>
   </tr>
-</table>
-
-<h1>RDF Rules</h1>
-<h2><id="top">Dubln Core</id></h2>
 <table>
-    <tr>
-        <th><a href="#abstract">abstract</a></th>
-        <th><a href="#accessRights">accessRights</a></th>
-        <th>alternative</th>
-        <th>created</th>
+ <h1>Arminda MODS information page</h1> 
+  
+<p>Collections in Arminda.</p>
+   <tr>
+    <th><a href="Archives.html">Archives</a></th>
+	<th><a href="Theses.html">Theses</a></th>
+    <th><a href="Scholarship.html">Scholarship</a></th>
+    <th><a href="#">Offices & Programs</a></th>
+	<th><a href="#">Newspapers</a></th>
+  </tr>
+ </table>
+  
+</table>
+<p>This is an explination of metadata that is in Arminda; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF. For more detailed information, select the format.</p>
+<table>
+  <tr>
+    <th>IMI Column</th>
+    <th>MODS field</th>
+    <th>RDF field</th>
+  </tr>
+  <tr>
+    <td><a href="abstract.html">abstract</a> (not finished)</td>
+    <td> <a href="mods.abstract.html">abstract</a></td>
+    <td><a href="rdf.abstract">dc:abstract </a>(under review)</td>
+  </tr>
+  <tr>
+    <td><a href="abstract_format.html">abstract_format</a></td>
+    <td>abstract</td>
+    <td>N/A</td>
    </tr>
    <tr>
-		<th>date</th>
-		<th>extent</th>
-		<th><a href="#identifier">identifier</a></th>
-		<th>isPartOf</th>
-   </tr>
+    <td><a href="access_condition.html">access_condition</a></td>
+    <td><a href="mods.access_condition.html">accessCondition</a></td>
+    <td><a href="rdf.accessRights.html">dc:accessRights </a>(under review)</td>
+  </tr>
    <tr>
-		<th>language</th>
-		<th>subject</th>
-		<th>title</th>
-		<th>type</th>
-   </tr>
-</table>
-<h2><id="top">RDAU Core</id></h2>
-<table>
+    <td><a href="IMI.advisor.html">advisor1*</a></td>
+    <td><a href="mods.name.html">name/namePart</a></td>
+    <td><a href="rdf.relators-ths.html">relators:ths</a></td>
+  </tr>
+     <tr>
+    <td><a href="authors.html">authors*</a></td>
+    <td><a href="mods.name.html">name/namePart</a></td>
+    <td><a href="rdf.relators-aut.html">relators:aut</a></td>
+  </tr>
+  <tr>
+    <td><a href="conference_year.html">conference_year*</a></td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="rdf.rdau.p60526.html">rdau:P60526</a></td>
+  </tr>
+     <tr>
+    <td><a href="context_key.html">context_key*</a></td>
+    <td><a href="MODS.identifier.html">identifier</a></td>
+    <td><a href="RDF.identifier.html">dc:identifier</a></td>
+  </tr>
+  <tr>
+    <td><a href="contributors.html">contributor</a></td>
+    <td><a href="mods.name.html">name/namePart</a></td>
+    <td><a href="rdf.relators-ctb.html">relators:ctb</a></td>
+  </tr>
+  <tr>
+    <td><a href="department.html">department</a></td>
+    <td><a href="">schema:department</a></td>
+  </tr>
+  <tr>
+    <td><a href="extent.html">extent**</a></td>
+    <td>physicalDescription/extent</td>
+    <td>dc:extent</td>
+  </tr>
+  <tr>
+    <td><a href="genre.html">genre**</a></td>
+    <td>genre</td>
+    <td>schema:genre</td>
+  </tr>
+  <tr>
+    <td><a href="graduation_year.html">graduation_year*</a></td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td>rdau:P60514</td>
+  </tr>
     <tr>
-        <th><a href="#P60526">rdau:P60101</a></th>
-        <th>rdau:P60324</th>
-        <th>rdau:P60514</th>
-        <th>rdau:P60526</th>
-   </tr>
-</table>
-<h2><id="top">Library of Congress Relator</id></h2>
-<table>
+    <td>license_file</td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>issue</td>
+    <td>relatedItem/note</td>
+    <td>dc:isPartOf</td>
+  </tr>
     <tr>
-        <th><a href="#aut">relators: aut</a></th>
-        <th>realtors:csp</th>
-        <th><a href="#ctb">relators:ctb</a></th>
-        <th><a href="#ths">relators:ths</a></th>
-   </tr>
-</table>
-<h2><id="top">Schema.org</id></h2>
-<table>
+    <td><a href="keywords.html">keywords</a></td>
+    <td>subject/topic</td>
+    <td>dc:subject</td>
+  </tr>
     <tr>
-        <th><a href="#">schema:availabilityStarts</a></th>
-        <th>schema:genre</th>
-        <th>relators:ctb</th>
-        <th>schema:license</th>
-   </tr>
+    <td><a href="language.html">language</a></td>
+    <td>language/languageTerm</td>
+    <td>dc:language</td>
+  </tr>
+  <tr>
+    <td><a href="mods_date_created_keydate.html">mods_date_created_keydate*</a></td>
+    <td>originInfo/dateCreated</td>
+    <td>dc:created</td>
+  </tr>
+    <tr>
+    <td><a href="mods_display_date.html">mods_display_date*</a></td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td>dc:date</td>
+  </tr>
+    <tr>
+    <td><a href="nonenglish_title.html">nonenglish_title*</a></td>
+    <td>titleInfo/title</td>
+    <td>dc:alternative</td>
+  </tr>
+    <tr>
+    <td><a href="oai_harvester_date.html">oai_harvester_date*</a></td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td>rdau:P60324</td>
+  </tr>
+   <tr>
+    <td><a href="rights.html">rights*</a></td>
+    <td><a href="mods.access_condition.html">accessCondition</a></td>
+    <td>dc:rights</td>
+  </tr>
+   <tr>
+    <td><a href="rights_statement.html">rights_statement</a></td>
+    <td><a href="mods.access_condition.html">accessCondition</a></td>
+    <td>schema:license</td>
+  </tr>
+  <tr>
+    <td><a href="title.html">title</a></td>
+    <td>titleInfo/title</td>
+    <td>dc:title</td>
+  </tr>
+  <tr>
+    <td><a href="work_type.html">work_type</a></td>
+    <td>typeOfResource</td>
+    <td>dc:type</td>
+  </tr>
 </table>
-
-
-<table style="width:100%">
-<h1 id="abstract">dc:abstract</h1>
-	<tr>
-		<th>Definition</th>
-		<th>A summary of the resource</th>
-	</tr>
-	<tr>
-		<th>Domain</th>
-		<th>N/A</th>
-	</tr>
-	<tr>
-		<th>Range</th>
-		<th>Literal</th>
-	</tr>
-	<tr>
-		<th>XPath</th>
-		<th>/rdf:RDF/rdf:Description/dc:abstract</th>
-	</tr>
-	<tr>
-		<th>IMI Column</th>
-		<th>abstract[description] ; abstract[abstract]</th>
-	</tr>
-</table>
-
-<p><a href="#top">top</a></p>
-
-<table style="width:100%">
-<h1 id="accessRIghts">dc:accessRights</h1>
-	<tr>
-		<th>Definition</th>
-		<th>Information about who can access the resource or an indication of its security status.</th>
-	</tr>
-	<tr>
-		<th>Domain</th>
-		<th>N/A</th>
-	</tr>
-	<tr>
-		<th>Range</th>
-		<th>RightsStatement</th>
-	</tr>
-	<tr>
-		<th>XPath</th>
-		<th>/rdf:RDF/rdf:Description/dc:accessRights</th>
-	</tr>
-	<tr>
-		<th>IMI Column</th>
-		<th>access_condition</th>
-	</tr>
-</table>
-<p><a href="#top">top</a></p>
-
-<p>Updated:7/17/2020</p>
-
-<table style="width:100%">
-<h1 id="identifier">dc:identifier</h1>
-	<tr>
-		<th>Definition</th>
-		<th>An unambiguous reference to the resource within a given context.</th>
-	</tr>
-	<tr>
-		<th>Domain</th>
-		<th>N/A</th>
-	</tr>
-	<tr>
-		<th>Range</th>
-		<th>Literal</th>
-	</tr>
-	<tr>
-		<th>XPath</th>
-		<th>/rdf:RDF/rdf:Description/dc:identifier</th>
-	</tr>
-	<tr>
-		<th>IMI Column</th>
-		<th>context_key</th>
-	</tr>
-</table>
-
-<p><a href="#top">top</a></p>
-
-<p>Updated:7/29/2020</p>
-
-<table style="width:100%">
-<h1 id="aut">relators:aut</h1>
-	<tr>
-		<th>Definition</th>
-		<th>A person, family, or organization responsible for creating a work that is primarily textual in content, regardless of media type (e.g., printed text, spoken word, electronic text, tactile text) or genre (e.g., poems, novels, screenplays, blogs). Use also for persons, etc., creating a new work by paraphrasing, rewriting, or adapting works by another creator such that the modification has substantially changed the nature and content of the original or changed the medium of expression</th>
-	</tr>
-	<tr>
-		<th>Label</th>
-		<th>Author</th>
-	</tr>
-	<tr>
-		<th>XPath</th>
-		<th>/rdf:RDF/rdf:Description/madsrdf:aut</th>
-	</tr>
-	<tr>
-		<th>IMI Column</th>
-		<th>authors</th>
-	</tr>
-</table>
-<p><a href="#top">top</a></p>
-
-<p>Updated:7/23/2020</p>
-<table style="width:100%">
-
-<h1 id="P60526">rdau:P60526</h1>
-	<tr>
-		<th>Definition</th>
-		<th>"Relates a resource to a date or range of dates on which a conference, congress, meeting, exhibition, fair, festival, etc., was held."</th>
-	</tr>
-	<tr>
-		<th>Label: </th>
-		<th>has date of conference </th>
-	</tr>
-	<tr>
-		<th>XPath: </th>
-		<th>/rdf:RDF/rdf:Description/reg:p60526</th>
-	</tr>
-	<tr>
-		<th>IMI Column</th>
-		<th>conference_year</th>
-	</tr>
-</table>
-<p><a href="#top">top</a></p>
-<p>Updated:7/28/2020</p>
-
-<table style="width:100%">
-
-<h1 id="ctb">relators:ctb</h1>
-	<tr>
-		<th>Definition: </th>
-		<th>A person, family or organization responsible for making contributions to the resource. This includes those whose work has been contributed to a larger work, such as an anthology, serial publication, or other compilation of individual works. If a more specific role is available, prefer that, e.g. editor, compiler, illustrator </th>
-	</tr>
-	<tr>
-		<th>Label: </th>
-		<th>Contributor</th>
-	</tr>
-	<tr>
-		<th>XPath: </th>
-		<th>/rdf:RDF/rdf:Description/madsrdf:ctb</th>
-	</tr>
-	<tr>
-		<th>IMI Column: </th>
-		<th>contributor</th>
-	</tr>
-</table>
-<p><a href="#top">top</a></p>
-
-<p>Updated:7/29/2020</p>
-
-<table style="width:100%">
-
-<h1 id="ths">relators:ths</h1>
-	<tr>
-		<th>Definition</th>
-		<th>A person under whose supervision a degree candidate develops and presents a thesis, mémoire, or text of a dissertation</th>
-	</tr>
-	<tr>
-		<th>Label</th>
-		<th>Theses Advisor</th>
-	</tr>
-	<tr>
-		<th>XPath</th>
-		<th>/rdf:RDF/rdf:Description/madsrdf:ths</th>
-	</tr>
-	<tr>
-		<th>IMI Column</th>
-		<th>advisor1</th>
-	</tr>
-</table>
-<p><a href="#top">top</a></p>
-
-<p>Updated:7/23/2020</p>
+<p>*Column to be renamed ; ** New column</p>
+<dl>
+	<p><font color="red"><i>Last Updated: </i></font>7/29/2020</p>
+</dl>
 </body>
 </html>
