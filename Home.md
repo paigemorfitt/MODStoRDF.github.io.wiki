@@ -36,7 +36,7 @@
   <tr>
     <td><a href="abstract.html">abstract</a> (not finished)</td>
     <td> <a href="mods.abstract.html">abstract</a></td>
-    <td><a href="rdf.abstract">dc:abstract</a></td>
+    <td><a href="rdf.abstract">dc:abstract </a>(under review)</td>
   </tr>
   <tr>
     <td><a href="abstract_format.html">abstract_format</a></td>
@@ -46,7 +46,7 @@
    <tr>
     <td><a href="access_condition.html">access_condition</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
-    <td><a href="rdf.accessRights.html">dc:accessRights</a></td>
+    <td><a href="rdf.accessRights.html">dc:accessRights </a>(under review)</td>
   </tr>
    <tr>
     <td><a href="IMI.advisor.html">advisor1*</a></td>
@@ -61,17 +61,17 @@
   <tr>
     <td><a href="conference_year.html">conference_year*</a></td>
     <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
-    <td>rdau:P60526</td>
+    <td><a href="rdf.rdau.p60526.html">rdau:P60526</a></td>
   </tr>
      <tr>
     <td><a href="context_key.html">context_key*</a></td>
-    <td>identifier</td>
-    <td>dc:identifier</td>
+    <td><a href="MODS.identifier.html">identifier</a></td>
+    <td><a href="RDF.identifier.html">dc:identifier</a></td>
   </tr>
   <tr>
     <td><a href="contributors.html">contributor</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td>relators:ctb</td>
+    <td><a href="rdf.relators-ctb.html">relators:ctb</a></td>
   </tr>
   <tr>
     <td><a href="department.html">department</a></td>
@@ -135,12 +135,12 @@
   </tr>
    <tr>
     <td><a href="rights.html">rights*</a></td>
-    <td>accessCondition</td>
+    <td><a href="mods.access_condition.html">accessCondition</a></td>
     <td>dc:rights</td>
   </tr>
    <tr>
     <td><a href="rights_statement.html">rights_statement</a></td>
-    <td>accessCondition</td>
+    <td><a href="mods.access_condition.html">accessCondition</a></td>
     <td>schema:license</td>
   </tr>
   <tr>
@@ -156,7 +156,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/24/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>7/29/2020</p>
 </dl>
 </body>
 </html>
