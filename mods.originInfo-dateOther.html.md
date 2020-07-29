@@ -14,7 +14,7 @@
 <h1>MODS/originInfo</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">Definition: </font></ins>Information about the origin of the resource, including place of origin or publication, publisher/originator, and dates associated with the resource.
+  <dd><ins><font color="brown">Definition: </font></ins>Information about the origin of the resource, including place of origin or publication, publisher/originator, and dates associated with the resource. <a href="https://www.loc.gov/standards/mods/userguide/origininfo.html"> (resource)</a>
 </dd>
   <dd><ins><font color="brown">Attributes: </font></ins>lang; xml:lang; script; transliteration; altrepGroup;displayLabel; eventType</dd>
   <dd><ins><font color="brown">Subelements: </font></ins> place; publisher; dateIssued; dateCreated; dateCaptured; dateValid; dateModified; copyrightDate; dateOther; edition; issuance; frequency</dd>
@@ -32,7 +32,7 @@
 <h2 id="dateOther">MODS/originInfo/dateOther</h2>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">Definition</font></ins>A date that does not fall into another category but is important to record.
+  <dd><ins><font color="brown">Definition</font></ins>A date that does not fall into another category but is important to record. <a href="https://www.loc.gov/standards/mods/userguide/origininfo.html#dateother">(resource)</a>
 </dd>
   <dd><ins><font color="brown">Attributes</font></ins>encoding; point; keyDate; qualifier; calendar; lang; xml:lang; script; transliteration; type</dd>
   <dd><ins><font color="brown">Subelements:</font></ins>N/A</dd>
