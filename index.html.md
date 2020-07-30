@@ -21,8 +21,8 @@
     <th><a href="Archives.html">Archives</a></th>
 	<th><a href="Theses.html">Theses</a></th>
     <th><a href="Scholarship.html">Scholarship</a></th>
-    <th><a href="#">Offices & Programs</a></th>
-	<th><a href="#">Newspapers</a></th>
+    <th><a href="Offices&Programs.html">Offices & Programs</a></th>
+	<th><a href="Newspapers.html">Newspapers</a></th>
   </tr>
  </table>
   
@@ -83,6 +83,11 @@
     <td><a href="extent.html">extent**</a></td>
     <td><a href="mods.physicalDescription-extent.html">physicalDescription/extent</a></td>
     <td>dc:extent</td>
+  </tr>
+    <tr>
+    <td><a href="#">funding_source</a></td>
+    <td><a href="mods.name.html">name/namePart</a></td>
+    <td>schema:sponsor (under review)</td>
   </tr>
   <tr>
     <td><a href="genre.html">genre**</a></td>
@@ -157,7 +162,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/29/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>7/30/2020</p>
 </dl>
 </body>
 </html>
