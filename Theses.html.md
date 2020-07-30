@@ -2,6 +2,24 @@
 <html>
 <head>
 
+
+<style>
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+</style>
 </head>
 <body>
 
@@ -173,8 +191,5 @@
 	
 </table>
 <p>*Column to be renamed ; ** New column</p>
-</dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/14/2020</p>
-</dl>
 </body>
 </html>
