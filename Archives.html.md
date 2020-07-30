@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html>
 <head>
+
+
 </head>
 <body>
 
@@ -16,11 +18,11 @@
   
 <p>Collections in Arminda.</p>
    <tr>
-    <th>Archives</th>
+    <th><a href="Archives.html">Archives</a></th>
 	<th><a href="Theses.html">Theses</a></th>
     <th><a href="Scholarship.html">Scholarship</a></th>
-    <th><a href="#">Offices & Programs</a></th>
-	<th><a href="#">Newspapers</a></th>
+    <th><a href="Offices&Programs.html">Offices & Programs</a></th>
+	<th><a href="Newspapers.html">Newspapers</a></th>
   </tr>
  </table>
   
@@ -142,8 +144,5 @@
 
 </table>
 <p>*Column to be renamed ; ** New column</p>
-</dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/14/2020</p>
-</dl>
 </body>
 </html>
