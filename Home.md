@@ -21,8 +21,8 @@
     <th><a href="Archives.html">Archives</a></th>
 	<th><a href="Theses.html">Theses</a></th>
     <th><a href="Scholarship.html">Scholarship</a></th>
-    <th><a href="#">Offices & Programs</a></th>
-	<th><a href="#">Newspapers</a></th>
+    <th><a href="Offices&Programs.html">Offices & Programs</a></th>
+	<th><a href="Newspapers.html">Newspapers</a></th>
   </tr>
  </table>
   
