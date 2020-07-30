@@ -7,7 +7,7 @@
 
 <table style="width:100%">
   <tr>
-    <th><a href="https://github.com/paigemorfitt/MODStoRDF.github.io/wiki">Main page</a></th>
+    <th><a href="index.html">Main page</a></th>
 	<th><a href="IMI.html">IMI Columns</a></th>
     <th><a href="MODS.html">MODS Fields</a></th>
     <th><a href="#">RDF Fields</a></th>
@@ -91,6 +91,13 @@
 	<td>Yes</td>
 	<td>New field.</td>
   </tr>
+    <tr>
+    <td><a href="">funding_source</a></td>
+    <td></td>
+    <td></td>
+	<td></td>
+	<td></td>
+  </tr>
   <tr>
 	<td><a href="genre.html">genre</a></td>
     <td>Required, if applicable</td>
@@ -170,7 +177,8 @@
   </tr>
 </table>
 <p>*Column to be renamed ; ** New column</p>
-</dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/14/2020</p>
+<dl>
+	<p><font color="red"><i>Last Updated: </i></font>7/30/2020</p>
 </dl>
 </body>
+</html>
