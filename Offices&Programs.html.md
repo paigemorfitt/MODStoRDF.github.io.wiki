@@ -24,10 +24,6 @@
  </table>
  <h1>Arminda MODS information page</h1> 
   <p>Offices and Programs is under construction.</p>
-        <a href="https://images.app.goo.gl/pnpmC1vU4yfxfabX8">
-         <img alt="Construction" src="https://images.app.goo.gl/pnpmC1vU4yfxfabX8"
-         width=150" height="70">
-      </a>
 
 	<p><font color="red"><i>Last Updated: </i></font>7/30/2020</p>
 </dl>
