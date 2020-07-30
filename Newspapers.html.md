@@ -13,6 +13,15 @@
     <th><a href="#">RDF Fields</a></th>
   </tr>
   <table>
+  <p>Collections in Arminda.</p>
+   <tr>
+    <th><a href="Archives.html">Archives</a></th>
+	<th><a href="Theses.html">Theses</a></th>
+    <th><a href="Scholarship.html">Scholarship</a></th>
+    <th><a href="Offices&Programs.html">Offices & Programs</a></th>
+	<th><a href="Newspapers.html">Newspapers</a></th>
+  </tr>
+ </table>
  <h1>Page under construction.</h1> 
  
 	<p><font color="red"><i>Last Updated: </i></font>7/30/2020</p>
