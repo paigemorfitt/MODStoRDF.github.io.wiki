@@ -84,6 +84,11 @@
     <td><a href="mods.physicalDescription-extent.html">physicalDescription/extent</a></td>
     <td>dc:extent</td>
   </tr>
+    <tr>
+    <td><a href="#">funding_source</a></td>
+    <td><a href="mods.name.html">name/namePart</a></td>
+    <td>schema:sponsor (under review)</td>
+  </tr>
   <tr>
     <td><a href="genre.html">genre**</a></td>
     <td>genre</td>
@@ -157,7 +162,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/29/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>7/30/2020</p>
 </dl>
 </body>
 </html>
