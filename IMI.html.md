@@ -1,12 +1,11 @@
 <!DOCTYPE html>
 <html>
 <head>
-
 </head>
 <body>
 <table style="width:100%">
   <tr>
-    <th><a href="https://github.com/paigemorfitt/MODStoRDF.github.io/wiki">Main page</a></th>
+    <th><a href="index.html">Main page</a></th>
 	<th>IMI Columns</th>
     <th><a href="MODS.html">MODS Fields</a></th>
     <th><a href="#">RDF Fields</a></th>
@@ -63,7 +62,7 @@
 		<th><a href="#">cmodel	</a> (not finished)</th>
 		<th><a href="#">collection_name	</a> (not finished)</th>
 		<th><a href="#removed">comments</a></th>
-		<th><a href="#">conference_track</a> (not finished)</th>
+		<th><a href="#removed">conference_track</a></th>
 		<th><a href="#conference_year">conference_year</a></th>
 	</tr>	</tr>	
 	<tr>		
@@ -95,7 +94,7 @@
 		<th><a href="#removed">editor</a></th>
 	</tr>		
 	<tr>		
-		<th><a href="#">embargo_date</a></th>
+		<th><a href="#">embargo_date</a> (not finished)</th>
 		<th><a href="#removed">end_date</a></th>
 		<th><a href="#removed">endowment</a></th>
 		<th><a href="#remove">equipment</a></th>
@@ -211,7 +210,7 @@
 		<th><a href="#removed">tech_director</a></th>
 		<th><a href="#removed">terms_of_use</a></th>
 		<th><a href="#title">title</a></th>
-		<th><a href="#">tracks</a></th>
+		<th><a href="#removed">tracks</a></th>
 	</tr>		
 	<tr>		
 		<th><a href="#removed">type_of_work	</a></th>
@@ -249,6 +248,7 @@
 		<li>catalog_id</li>
 		<li>city</li>
 		<li>comments</li>
+		<li>conference_track</li>
 		<li>copyright_notes</li>
 		<li>costume_design</li>
 		<li>create_openurl</li>
@@ -302,6 +302,7 @@
 		<li>supplemental_filenames</li>
 		<li>supplemental_filesizes</li>
 		<li>tech_director</li>
+		<li>track</li>
 		<li>type_of_work</li>
 		<li>update_reason</li>
 		<li>upload_cover_image</li>
@@ -323,17 +324,16 @@
 	  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
 		<ul>
 			<li>N/A</li>
+
 		</ul>
 	  </dd>
-	  <dd><ins><font>Recommended Controlled Vocabulary:</font></ins>N/A</dd>
-	  <dd><ins><font>Notes: </font></ins>
+	  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>N/A</dd>
+	  <dd><ins><font color="brown">Notes: </font></ins>
 		<ul>
-			<li>Free text : RDA 19.2</li>
-			<li>Personal name: LastName, FirstName MiddleName (or Initial)</li>
-			<li>for multiple authors, separate with sinsicolon with no space trailing</li>
-		</ul>
-	  </dd>
-	  <dd><font><i>Field Changes: </i></font>This field will be removed after migrating to Islandora 8.</dd>
+			<li>N/A</li>
+			</ul>
+		</dd>
+	  <dd><font color="blue"><i>Field Changes: </i></font>This field will be removed after migrating to Islandora 8.</dd>
 	</dl>
 <p><a href="#top">top</a></p>
 <h1 id="advisor1">advisor1</h1>  
@@ -362,6 +362,7 @@
 		</ul>
 		</dd>
 	  <dd><font color="blue"><i>Field Changes: </i></font>Renamed field. - Renamed from advisor1 to advisor </dd>
+
 	</dl>
 	<dl>
     <dt><b>XPath</b></dt>
@@ -466,6 +467,7 @@
 		</ul>
 	</dd>
 	  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>See collection guidelines for creation protocols</dd>
+	  
 	  <dd><ins><font color="brown">Notes: </font></ins>
 		<ul>
 			<li>N/A</li>
@@ -494,6 +496,7 @@
 		</ul>
 	</dd>
 	  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>LCNAF, VIAF, my.whitman</dd>
+	  
 	  <dd><ins><font color="brown">Notes: </font></ins>
 		<ul>
 			<li>Particular roles to be elaborated in parentheses after the name (copy from creator(s) card)</li>
@@ -695,7 +698,9 @@
 	  <dd><ins><font color="brown">Public Field:</font></ins> No</dd>
 	  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>EDTF according to Date Formatting Guidelines ARMINDA</dd>
 	  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>N/A</dd>
+	  
 	  <dd><ins><font color="brown">Notes: </font></ins>EDTF according to Date Formatting Guidelines ARMINDA</dd>
+	  
 	  <dd><font color="blue"><i>Field Changes: </i></font> Renamed from oai_harvester_date to date_encoded </dd>
 	</dl>
 	<dl>
@@ -802,6 +807,7 @@
 	  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
 		<ul>
 			<li>Free text</li>
+
 		</ul>
 	  </dd>
 	  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>[here]</dd>
@@ -831,6 +837,7 @@
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
 	<ul>
 		<li>Free-text</li>
+
 	</ul>
   </dd>
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins> In-house standard Statement</dd>
@@ -860,6 +867,7 @@
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
 	<ul>
 		<li>Free-text</li>
+
 	</ul>
   </dd>
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>RightsStatement.org; CreativeCommons.org</dd>
@@ -877,7 +885,7 @@
 	  <dd> <ins><font color="brown">MODS XPath </font></ins>/mods/accessCondition/@displayLabel="Rights Statement"	/mods/accessCondition/@displayLabel="Rights Statement"</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/schema:license</dd>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/7/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>7/31/2020</p>
 </dl>
 <p><a href="#top">top</a></p>
 </html>
