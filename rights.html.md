@@ -36,9 +36,6 @@
     <dt><b>XPath</b></dt>
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/accessCondition/@displayLabel="Access Rights"</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dc:rights</dd>
-</dl>
-	<p><font color="red"><i>Last Updated: </i></font>6/23/2020</p>
-</dl>
 <dl>
 	<dt>IMI to MODS</dt>
 		<dd>&lt;accessCondition displayLabel="Access Rights"&gt;{{jsonize(cells["rights"].value).replace('null', '')}&lt;/accessCondition&gt;</dd>
