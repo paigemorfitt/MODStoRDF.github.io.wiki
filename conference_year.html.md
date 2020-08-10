@@ -11,25 +11,6 @@
   </tr>
 </table>
 
-
-<style>
-table {
-  font-family: arial, sans-serif;
-  border-collapse: collapse;
-  width: 100%;
-}
-
-td, th {
-  border: 1px solid #dddddd;
-  text-align: left;
-  padding: 8px;
-}
-
-tr:nth-child(even) {
-  background-color: #dddddd;
-  
-}
-</style>
   <h1>conference_year</h1>
 <dl>
   <dt><b>Description</b></dt>
@@ -59,6 +40,18 @@ tr:nth-child(even) {
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/originInfo/dateOther/@type="conference_year"</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/reg:p60526	/rdf:RDF/rdf:Description/reg:p60526</dd>
 </dl>
-
+<dl>
+	<dt>IMI to MODS</dt>
+		<dd>&lt;originInfo displayLabel="Conference Year"&gt; 
+&lt;dateOther type="conference_year" encoding="marc"&gt;{{jsonize(cells["conference_year"].value).replace('null', '')}} 
+&lt;/dateOther&gt;&lt;/originInfo&gt;</dd>
+</dl>
+<dl>
+	<dt>IMI to RDF</dt>
+		<dd>&lt;reg:p60526&gt;{{jsonize(cells["conference_year"].value).replace('null', '')}}&gt;</dd>
+</dl>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+</dl>
 </body>
 </html>
