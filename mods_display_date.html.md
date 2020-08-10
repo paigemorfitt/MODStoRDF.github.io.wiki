@@ -10,24 +10,6 @@
   </tr>
 </table>
 
-<style>
-table {
-  font-family: arial, sans-serif;
-  border-collapse: collapse;
-  width: 100%;
-}
-
-td, th {
-  border: 1px solid #dddddd;
-  text-align: left;
-  padding: 8px;
-}
-
-tr:nth-child(even) {
-  background-color: #dddddd;
-  
-}
-</style>
 <h1>mods_display_date</h1>
 <dl>
   <dt><b>Description</b></dt>
@@ -49,6 +31,19 @@ tr:nth-child(even) {
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/originInfo/@displayLabel="Display Date"</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dc:date</dd>
 </dl>
-
+<dl>
+	<dt>IMI to MODS</dt>
+		<dd>&lt;originInfo displayLabel="Display Date"&gt; 
+&lt;dateOther type="mods_display_date"&gt;{{jsonize(cells["mods_display_date"].value).replace('null', '')}}&lt;/dateOther&gt; 
+&lt;/originInfo&gt;</dd>
+</dl>
+<dl>
+	<dt>IMI to RDF</dt>
+		<dd>&lt;dc:date&gt;{{jsonize(cells["mods_display_date"].value).replace('null', '')}} 
+&lt;/dc:date&gt;</dd>
+</dl>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+</dl>
 </body>
 </html>
