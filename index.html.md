@@ -27,7 +27,7 @@
  </table>
   
 </table>
-<p>This is an explination of metadata that is in Arminda; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF. For more detailed information, select the format. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html>IMI to RDF</a> (both untested)</p>
+<p>This is an explination of metadata that is in Arminda; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF. For more detailed information, select the format. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html">IMI to RDF</a> (both untested)</p>
 <table>
   <tr>
     <th>IMI Column</th>
