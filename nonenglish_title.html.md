@@ -10,24 +10,6 @@
   </tr>
 </table>
 
-<style>
-table {
-  font-family: arial, sans-serif;
-  border-collapse: collapse;
-  width: 100%;
-}
-
-td, th {
-  border: 1px solid #dddddd;
-  text-align: left;
-  padding: 8px;
-}
-
-tr:nth-child(even) {
-  background-color: #dddddd;
-  
-}
-</style>
 <h1>nonenglish_title</h1>
 <dl>
   <dt><b>Description</b></dt>
@@ -50,6 +32,18 @@ tr:nth-child(even) {
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/titleInfo/@type="alternative"</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dc:alternative</dd>
 </dl>
-
+<dl>
+	<dt>IMI to MODS</dt>
+		<dd>&lt;titleInfo type="alternative"&gt;&lt;title lang="eng"&gt;{{jsonize(cells["nonenglish_title"].value).replace('null', '')}} 
+&lt;/title&gt;&lt;/titleInfo&gt;</dd>
+</dl>
+<dl>
+	<dt>IMI to RDF</dt>
+		<dd>&lt;dc:alternative&gt;{{jsonize(cells["nonenglish_title"].value).replace('null', '')}} 
+&lt;/dc:alternative&gt;</dd>
+</dl>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+</dl>
 </body>
 </html>
