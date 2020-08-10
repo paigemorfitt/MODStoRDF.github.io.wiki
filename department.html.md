@@ -11,24 +11,6 @@
   </tr>
 </table>
 
-<style>
-table {
-  font-family: arial, sans-serif;
-  border-collapse: collapse;
-  width: 100%;
-}
-
-td, th {
-  border: 1px solid #dddddd;
-  text-align: left;
-  padding: 8px;
-}
-
-tr:nth-child(even) {
-  background-color: #dddddd;
-  
-}
-</style>
 <h1>department</h1>
 <dl>
   <dt><b>Description</b></dt>
@@ -53,6 +35,17 @@ tr:nth-child(even) {
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/name/@displayLabel="Major Department or Program"</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/schema:department</dd>
 </dl>
-
+<dl>
+	<dt>IMI to MODS</dt>
+		<dd>&lt;name displayLabel="Major Department or Program" type="corporate"&gt;&lt;namePart&gt;{{jsonize(cells["department"].value).replace('null', '')}}&lt;/namePart&gt;&lt;role&gt;&lt;roleTerm&gt;Major Department or Progra&lt;/roleTerm&gt;&lt;/role&gt;&lt;/name&gt;</dd>
+</dl>
+<dl>
+	<dt>IMI to RDF</dt>
+		<dd>&lt;schema:department&gt;{{jsonize(cells["department"].value).replace('null', '')}} 
+&lt;/schema:department&gt;</dd>
+</dl>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+</dl>
 </body>
 </html>
