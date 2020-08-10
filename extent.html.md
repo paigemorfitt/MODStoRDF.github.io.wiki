@@ -11,24 +11,6 @@
   </tr>
 </table>
 
-<style>
-table {
-  font-family: arial, sans-serif;
-  border-collapse: collapse;
-  width: 100%;
-}
-
-td, th {
-  border: 1px solid #dddddd;
-  text-align: left;
-  padding: 8px;
-}
-
-tr:nth-child(even) {
-  background-color: #dddddd;
-  
-}
-</style>
 <h1>extent</h1>
 <dl>
   <dt><b>Description</b></dt>
@@ -58,6 +40,16 @@ tr:nth-child(even) {
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> N/A</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dc:extent</dd>
 </dl>
-
+<dl>
+	<dt>IMI to MODS</dt>
+		<dd>N/A</dd>
+</dl>
+<dl>
+	<dt>IMI to RDF</dt>
+		<dd>&lt;dc:extent&gt;{{jsonize(cells["extent"].value).replace('null', '')}}&lt;/dc:extent&gt;dd>
+</dl>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+</dl>
 </body>
 </html>
