@@ -38,7 +38,7 @@
 <dl>
     <dt><b>XPath</b></dt>
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/originInfo/dateOther/@type="conference_year"</dd>
-		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/reg:p60526	/rdf:RDF/rdf:Description/reg:p60526</dd>
+		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/reg:p60526</dd>
 </dl>
 <dl>
 	<dt>IMI to MODS</dt>
