@@ -9,24 +9,6 @@
     <th><a href="#">RDF Fields</a></th>
   </tr>
 </table>
-<style>
-table {
-  font-family: arial, sans-serif;
-  border-collapse: collapse;
-  width: 100%;
-}
-
-td, th {
-  border: 1px solid #dddddd;
-  text-align: left;
-  padding: 8px;
-}
-
-tr:nth-child(even) {
-  background-color: #dddddd;
-  
-}
-</style>
 <h1>mods_date_created_keydate</h1>
 <dl>
   <dt><b>Description</b></dt>
@@ -48,6 +30,17 @@ tr:nth-child(even) {
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/originInfo/@displayLabel="Date (exact)"</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dc:created</dd>
 </dl>
-
+<dl>
+	<dt>IMI to MODS</dt>
+		<dd>[too many]</dd>
+</dl>
+<dl>
+	<dt>IMI to RDF</dt>
+		<dd>&lt;dc:created&gt;{{jsonize(cells["mods_date_created_keydate"].value).replace('null', '')}} 
+&lt;/dc:created&gt;</dd>
+</dl>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+</dl>
 </body>
 </html>
