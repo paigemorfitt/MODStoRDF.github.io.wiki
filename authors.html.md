@@ -11,27 +11,6 @@
   </tr>
 </table>
 
-
-
-
-<style>
-table {
-  font-family: arial, sans-serif;
-  border-collapse: collapse;
-  width: 100%;
-}
-
-td, th {
-  border: 1px solid #dddddd;
-  text-align: left;
-  padding: 8px;
-}
-
-tr:nth-child(even) {
-  background-color: #dddddd;
-  
-}
-</style>
 <h1>authors</h1>
 <dl>
   <dt><b>Description</b></dt>
@@ -65,6 +44,19 @@ tr:nth-child(even) {
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/name/@displayLabel="Creator(s)"</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/madsrdf:aut</dd>
 </dl>
-
+<dl>
+	<dt>IMI to MODS</dt>
+		<dd>&lt;name displayLabel="Creator(s)" type="personal"&gt;
+&lt;namePart&gt;{{jsonize(cells["authors"].value).replace('null', '')}}
+&lt;/namePart&gt;&lt;role&gt;&lt;roleTerm&gt;Creator(s)
+&lt;/roleTerm&gt;&lt;/role&gt;&lt;/name&gt;</dd>
+</dl>
+<dl>
+	<dt>IMI to RDF</dt>
+		<dd>&lt;madsrdf:aut&gt;{{jsonize(cells["authors"].value).replace('null', '')}}&lt;/madsrdf:aut&gt;</dd>
+</dl>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+</dl>
 </body>
 </html>
