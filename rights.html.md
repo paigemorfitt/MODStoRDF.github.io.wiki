@@ -21,6 +21,7 @@
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
 	<ul>
 		<li>Free text</li>
+
 	</ul>
   </dd>
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>[here]</dd>
@@ -39,6 +40,16 @@
 </dl>
 	<p><font color="red"><i>Last Updated: </i></font>6/23/2020</p>
 </dl>
-
+<dl>
+	<dt>IMI to MODS</dt>
+		<dd>&lt;accessCondition displayLabel="Access Rights"&gt;{{jsonize(cells["rights"].value).replace('null', '')}&lt;/accessCondition&gt;</dd>
+</dl>
+<dl>
+	<dt>IMI to RDF</dt>
+		<dd>&lt;dc:rights&gt;{{jsonize(cells["rights"].value).replace('null', '')}}&lt;/dc:rights&gt;</dd>
+</dl>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+</dl>
 </body>
 </html>
