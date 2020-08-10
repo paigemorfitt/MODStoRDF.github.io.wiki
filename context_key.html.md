@@ -36,8 +36,17 @@
     <dt><b>XPath</b></dt>
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/identifier/@type="context key"</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dc:identifier</dd>
-		<p>Updated:7/28/2020</p>
 </dl>
-
+<dl>
+	<dt>IMI to MODS</dt>
+		<dd>&lt;identifier type="context key"&gt;{{jsonize(cells["context_key"].value).replace('null', '')}}&lt;/identifier&gt;</dd>
+</dl>
+<dl>
+	<dt>IMI to RDF</dt>
+		<dd>&lt;dc:identifier&gt;{{jsonize(cells["context_key"].value).replace('null', '')}}&lt;/dc:identifier&gt;</dd>
+</dl>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+</dl>
 </body>
 </html>
