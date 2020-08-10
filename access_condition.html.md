@@ -1,5 +1,3 @@
-
-
 <!DOCTYPE html>
 <html>
 
@@ -7,11 +5,11 @@
 <table style="width:100%">
   <tr>
     <th><a href="index.html">Main page</a></th>
-	<th>IMI Columns</th>
+	<th><a href="IMI.html">IMI Columns</a></th>
     <th><a href="MODS.html">MODS Fields</a></th>
-    <th><a href="#">RDF Fields</a></th>
+    <th><a href="RDF.html">RDF Fields</a></th>
   </tr>
-</table>
+<table>
 
 <h1>access_condition</h1>
 <dl>
@@ -23,6 +21,7 @@
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
 	<ul>
 		<li>Free-text</li>
+
 	</ul>
   </dd>
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins> In-house standard Statement</dd>
@@ -38,8 +37,16 @@
     <dt><b>XPath</b></dt>
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/accessCondition/@type="Access Statement"</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dc:accessRights</dd>
+<dl>
+	<dt>IMI to MODS</dt>
+		<dd>&lt;accessCondition type="Access Statement"&gt;{{jsonize(cells["access_condition"].value).replace('null', '')}}&lt;/accessCondition&gt;</dd>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/14/2020</p>
+<dl>
+	<dt>IMI to RDF</dt>
+		<dd>&lt;dc:accessRights&gt;{{jsonize(cells["access_condition"].value).replace('null', '')}}&lt;/dc:accessRights&gt;</dd>
+</dl>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
 </dl>
 
 </body>
