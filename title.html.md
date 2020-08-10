@@ -11,27 +11,6 @@
 </table>
 
 <h1>title</h1>
-
-
-<style>
-table {
-  font-family: arial, sans-serif;
-  border-collapse: collapse;
-  width: 100%;
-}
-
-td, th {
-  border: 1px solid #dddddd;
-  text-align: left;
-  padding: 8px;
-}
-
-tr:nth-child(even) {
-  background-color: #dddddd;
-  
-}
-</style>
-  
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins> Name given to the resource or supplied title if one is absent</dd>
@@ -40,7 +19,6 @@ tr:nth-child(even) {
   <dd><ins><font color="brown">Public Field:</font></ins> Yes</dd>
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>Free text / ISBN Capitalization Standard*</dd>
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>N/A</dd>
-  
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
 		<li>Transcribe the title as accurately as possible</li>
@@ -50,16 +28,24 @@ tr:nth-child(even) {
 		</li>
 	</ul>
   </dd>
-  
   <dd><font color="blue"><i>Field Changes: </i></font> N/A </dd>
- 
   </dt>
-
 </dl>
 <dl>
     <dt><b>XPath</b></dt>
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/titleInfo/title</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dc:title back</dd>
+</dl>
+<dl>
+	<dt>IMI to MODS</dt>
+		<dd>&lt;titleInfo&gt;&lt;title&gt;{{jsonize(cells["title"].value).replace('null', '')}}&lt;/title&gt;&lt;/titleInfo&gt;</dd>
+</dl>
+<dl>
+	<dt>IMI to RDF</dt>
+		<dd>&lt;dc:title&gt;{{jsonize(cells["title"].value).replace('null', '')}}&lt;/dc:title&gt;</dd>
+</dl>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
 </dl>
 </body>
 </html>
