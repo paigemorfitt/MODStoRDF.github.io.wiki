@@ -36,8 +36,15 @@
 	  <dd> <ins><font color="brown">MODS XPath: </font></ins>[here]</dd>
 		<dd> <ins><font color="brown">RDF XPath: </font></ins>[here]</dd>
 </dl>
+<dl>
+	<dt>IMI to MODS</dt>
+		<dd>&lt;abstract displayLabel="Abstract" type="html"&gt;	{{jsonize(cells["abstract"].value).replace('null', '')}}&lt;/abstract&gt;</dd>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/17/2020</p>
+<dl>
+	<dt>IMI to RDF</dt>
+		<dd>&lt;dc:abstract&gt;{{jsonize(cells["abstract"].value).replace('null', '')}}	&lt;/dc:abstract&gt;</dd>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
 </dl>
 </body>
 </html>
