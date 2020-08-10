@@ -9,24 +9,6 @@
     <th><a href="#">RDF Fields</a></th>
   </tr>
 </table>
-<style>
-table {
-  font-family: arial, sans-serif;
-  border-collapse: collapse;
-  width: 100%;
-}
-
-td, th {
-  border: 1px solid #dddddd;
-  text-align: left;
-  padding: 8px;
-}
-
-tr:nth-child(even) {
-  background-color: #dddddd;
-  
-}
-</style>
 <h1>oai_harvester_date</h1>
 <dl>
   <dt><b>Description</b></dt>
@@ -46,6 +28,18 @@ tr:nth-child(even) {
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/originInfo/@displayLabel="OAI Harvester Date"</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/reg:p60324</dd>
 </dl>
-
+<dl>
+	<dt>IMI to MODS</dt>
+		<dd>&lt;originInfo displayLabel="OAI Harvester Date"&gt; 
+&lt;dateOther type="oai_harvester_date" encoding="edtf"&gt;{{jsonize(cells["oai_harvester_date"].value).replace('null', '')}} 
+&lt;/dateOther&gt;&lt;/originInfo&gt;</dd>
+</dl>
+<dl>
+	<dt>IMI to RDF</dt>
+		<dd>&lt;reg:p60324&gt;{{jsonize(cells["oai_harvester_date"].value).replace('null', '')}}&lt;/reg:p60324&gt;</dd>
+</dl>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+</dl>
 </body>
 </html>
