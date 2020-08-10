@@ -9,7 +9,6 @@
     <th><a href="#">RDF Fields</a></th>
   </tr>
 </table>
-
 <h1>genre</h1>
 <dl>
   <dt><b>Description</b></dt>
@@ -40,6 +39,18 @@
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/genre/@authority="lctgm"</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/schema:genre</dd>
 </dl>
-
+<dl>
+	<dt>IMI to MODS</dt>
+		<dd>&lt;genre authority="lctgm"&gt;{{jsonize(cells["genre"].value).replace('null', '')}}&lt;/genre&gt;
+</dd>
+</dl>
+<dl>
+	<dt>IMI to RDF</dt>
+		<dd>&lt;schema:genre&gt;{{jsonize(cells["genre"].value).replace('null', '')}}&lt;/schema:genre&gt;
+<dd>
+</dl>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+</dl>
 </body>
 </html>
