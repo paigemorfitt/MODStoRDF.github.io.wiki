@@ -93,9 +93,9 @@
   </tr>
     <tr>
     <td><a href="">funding_source</a></td>
-    <td></td>
-    <td></td>
-	<td></td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>Yes</td>
 	<td></td>
   </tr>
   <tr>
@@ -178,7 +178,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/30/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>8/11/2020</p>
 </dl>
 </body>
 </html>
