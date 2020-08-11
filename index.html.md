@@ -87,7 +87,7 @@
     <tr>
     <td><a href="funding_source.html">funding_source</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td><a hre="RDF.relators-spn.html">relators:spn</a></td>
+    <td><a href="RDF.relators-spn.html">relators:spn</a></td>
   </tr>
   <tr>
     <td><a href="genre.html">genre**</a></td>
