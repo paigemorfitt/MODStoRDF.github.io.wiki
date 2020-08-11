@@ -27,7 +27,7 @@
  </table>
   
 </table>
-<p>This is an explination of metadata that is in Arminda; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF. For more detailed information, select the format. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html">IMI to RDF</a> (both untested and have not been updated to reflect metadata restructuring)</p>
+<p>This is an explination of metadata that is in Arminda; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF. For more detailed information, select the format. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html">IMI to RDF</a> (both untested)</p>
 <table>
   <tr>
     <th>IMI Column</th>
@@ -85,9 +85,9 @@
     <td>dc:extent</td>
   </tr>
     <tr>
-    <td><a href="#">funding_source</a></td>
+    <td><a href="funding_source.html">funding_source</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td>schema:sponsor (under review)</td>
+    <td><a hre="RDF.relators-spn.html">relators:spn</a></td>
   </tr>
   <tr>
     <td><a href="genre.html">genre**</a></td>
