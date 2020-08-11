@@ -92,7 +92,7 @@
 	<td>New field.</td>
   </tr>
     <tr>
-    <td><a href="">funding_source</a></td>
+    <td><a href="funding_source.html">funding_source</a></td>
     <td>Required, if applicable</td>
     <td>No</td>
 	<td>Yes</td>
