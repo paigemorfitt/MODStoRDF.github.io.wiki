@@ -13,7 +13,7 @@
 
 
 
-<h1>[here]</h1>
+<h1>IMI/funding_sources</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins>Indicates institution or program that helped to fund research project</dd>
@@ -23,7 +23,6 @@
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
 	<ul>
 		<li>Free text</li>
-
 	</ul>
   </dd>
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>[here]</dd>
@@ -47,7 +46,8 @@
 <dl>
 	<dt>IMI to MODS</dt>
 		<dd>&lt;name displayLabel="Research Source or OCS Program" type="corporate"&gt;
-                &lt;namePart&gt;{%value%</namePart&lt;&gt;role&lt;&gt;roleTerm&lt;Research Funding Source or OCS Program
+                &lt;namePart&gt;{{jsonize(cells["funding_sources"].value).replace('null', '')}}
+&lt;/namePart&gt;&lt;role&gt;&lt;roleTerm&gt;Research Funding Source or OCS Program
                 &lt;/roleTerm&gt;&lt;/role&gt;&lt;/name&gt;</dd>
 </dl>
 <dl>
