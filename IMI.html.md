@@ -16,222 +16,188 @@
 
 <h1 id="top">IMI Columns</h1>
 <table>
+<h2>A's</h2>
 	<tr>	
-		<th><a href="#abstract">abstract</a></th>
-		<th><a href="#abstract_format">abstract_format</a></th>
-		<th><a href="#access_condition">access_condition</a></th>
-		<th><a href="#removed">accession_number</a></th>
-		<th><a href="#advisor1">advisor1</a></th>
-	</tr>	
+		<li><a href="#abstract">abstract</a></li>
+		<li><a href="#abstract_format">abstract_format</a></li>
+		<li><a href="#access_condition">access_condition</a></li>
+		<li><a href="#removed">accession_number</a></li>
+		<li><a href="#advisor1">advisor1</a></li>	
+		<li><a href="#removed">attach_additional_files</a></li>
+		<li><a href="#">author#_fname</a> (not finished)</li>
+		<li><a href="#">author#_lname</a> (not finished)</li>
+		<li><a href="#">author1=#_mname</a> (not finished)</li>
+		<li><a href="#">author#_suffix</a> (not finished)</li>
+		<li><a href="#authors">authors</a></li>
+	</tr>
+<h2>B's</h2>	
 	<tr>	
-		<th><a href="#removed">attach_additional_files</a></th>
-		<th><a href="#">author1_fname</a> (not finished)</th>
-		<th><a href="#">author1_lname</a> (not finished)</th>
-		<th><a href="#">author1_mname</a> (not finished)</th>
-		<th><a href="#">author1_suffix</a> (not finished)</th>
+		<li><a href="#removed">bp_categories</a></li>
+		<li><a href="#removed">broad_creation_date</a></li>
+		<li><a href="#removed">broad_date</a></li>
+		<li><a href="#">box</a> (not finished)</li>
+		<li><a href="#removed">buy_link</a></li>
 	</tr>	
-	<tr>	
-		<th><a href="#">author2_fname</a> (not finished)</th>
-		<th><a href="#">author2_lname</a> (not finished)</th>
-		<th><a href="#">author2_mname</a> (not finished)</th>
-		<th><a href="#">author2_suffix</a> (not finished)</th>
-		<th><a href="#">author3_fname</a> (not finished)</th>
-	</tr>	
-	<tr>	
-		<th><a href="#">author3_lname</a> (not finished)</th>
-		<th><a href="#">author3_mname</a> (not finished)</th>
-		<th><a href="#">author3_suffix</a> (not finished)</th>
-		<th><a href="#authors">MODS/displayForm</a></th>
-		<th><a href="#authors">authors</a></th>
-	</tr>	
-	<tr>	
-		<th><a href="#removed">bp_categories</a></th>
-		<th><a href="#removed">broad_creation_date</a></th>
-		<th><a href="#removed">broad_date</a></th>
-		<th><a href="#">box</a> (not finished)</th>
-		<th><a href="#removed">buy_link</a></th>
-	</tr>	
+<h2>C's</h2>
 	<tr>		
-		<th><a href="#removed">calc_thumbnail_image_url	</a></th>
-		<th><a href="#removed">calc_url</a></th>
-		<th><a href="#removed">campus_location	</a></th>
-		<th><a href="#removed">catalog_id</a></th>
-		<th><a href="#removed">city - TWG/city	</a></th>
+		<li><a href="#removed">calc_thumbnail_image_url	</a></li>
+		<li><a href="#removed">calc_url</a></li>
+		<li><a href="#removed">campus_location	</a></li>
+		<li><a href="#removed">catalog_id</a></li>
+		<li><a href="#removed">city - TWG/city	</a></li>		
+		<li><a href="#">cmodel	</a> (not finished)</li>
+		<li><a href="#">collection_name	</a> (not finished)</li>
+		<li><a href="#removed">comments</a></li>
+		<li><a href="#removed">conference_track</a></li>
+		<li><a href="#conference_year">conference_year</a></li>	
+		<li><a href="#context_key">context_key</a></li>
+		<li><a href="#contributors">contributors</a></li>
+		<li><a href="#removed">copyright_notes</a></li>
+		<li><a href="#removed">costume_design</a></li>
+		<li><a href="#removed">coverage_spatial</a></li>		
+		<li><a href="#removed">create_openurl	</a></li>
+		<li><a href="#removed">cultural_affiliation</a></li>
+		<li><a href="#removed">custom_citation	</a></li>
+	</tr>
+<h2>D's</h2>
+	<tr>
+		<li><a href="#removed">date_created	</a></li>
+		<li><a href="#removed">date_processed	</a></li>	
+		<li><a href="#department">department	</a></li>
+		<li><a href="#removed">director</a></li>
+		<li><a href="#removed">distribution_license	</a></li>
+		<li><a href="#eemoved">display_date</a></li>
+		<li><a href="#removed">document_type	</a></li>		
+		<li><a href="#removed">donor</a></li>
+		<li><a href="#removed">download_file_format	</a></li>
+		<li><a href="#removed">download_url	</a></li>
+		<li><a href="#removed">duration	</a></li>
+	</tr>
+<h2>E's and F's</h2>
+	<tr>
+		<li><a href="#removed">editor</a></li>		
+		<li><a href="#">embargo_date</a> (not finished)</li>
+		<li><a href="#removed">end_date</a></li>
+		<li><a href="#removed">endowment</a></li>
+		<li><a href="#remove">equipment</a></li>
+		<li><a href="#">ext_links</a></li>		
+		<li><a href="#removed">file_list</a></li>
+		<li><a href="#removed">file_name_id</a></li>
+		<li><a href="#removed">format</a></li>
+		<li><a href="#">front_end_url</a></li>
+		<li><a href="#funding_sources">funding_sources	</a></li>
 	</tr>		
+<h2>G's, H's and I's</h2>
 	<tr>		
-		<th><a href="#">cmodel	</a> (not finished)</th>
-		<th><a href="#">collection_name	</a> (not finished)</th>
-		<th><a href="#removed">comments</a></th>
-		<th><a href="#removed">conference_track</a></th>
-		<th><a href="#conference_year">conference_year</a></th>
-	</tr>	</tr>	
-	<tr>		
-		<th><a href="#context_key">context_key</a></th>
-		<th><a href="#contributors">contributors</a></th>
-		<th><a href="#removed">copyright_notes</a></th>
-		<th><a href="#removed">costume_design</a></th>
-		<th><a href="#removed">coverage_spatial</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#removed">create_openurl	</a></th>
-		<th><a href="#removed">cultural_affiliation</a></th>
-		<th><a href="#removed">custom_citation	</a></th>
-		<th><a href="#removed">date_created	</a></th>
-		<th><a href="#removed">date_processed	</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#department">department	</a></th>
-		<th><a href="#removed">director</a></th>
-		<th><a href="#removed">distribution_license	</a></th>
-		<th><a href="#eemoved">display_date</a></th>
-		<th><a href="#removed">document_type	</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#removed">donor</a></th>
-		<th><a href="#removed">download_file_format	</a></th>
-		<th><a href="#removed">download_url	</a></th>
-		<th><a href="#removed">duration	</a></th>
-		<th><a href="#removed">editor</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#">embargo_date</a> (not finished)</th>
-		<th><a href="#removed">end_date</a></th>
-		<th><a href="#removed">endowment</a></th>
-		<th><a href="#remove">equipment</a></th>
-		<th><a href="#">ext_links</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#removed">file_list</a></th>
-		<th><a href="#removed">file_name_id</a></th>
-		<th><a href="#removed">format</a></th>
-		<th><a href="#">front_end_url</a></th>
-		<th><a href="#funding_sources">funding_sources	</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#graduation_year">graduation_year	</a></th>
-		<th><a href="#">grant_information	</a></th>
-		<th><a href="#removed">identifier</a></th>
-		<th><a href="#removed">image_caption</a></th>
-		<th><a href="#removed">image_source</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#removed">instructor</a></th>
-		<th><a href="#removed">insurance_value</a></th>
-		<th><a href="#removed">irb_information</a></th>
-		<th><a href="#removed">irb_number</a></th>
-		<th><a href="#removed">issnum</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#">issue</a> (not finished)</th>
-		<th><a href="#keywords">keywords</a></th>
-		<th><a href="#language">language</a></th>
-		<th><a href="#removed">lc_subject</a></th>
-		<th><a href="#">license_file</a> (not finished)</th>
-	</tr>		
-	<tr>		
-		<th><a href="#removed">lighting_design</a></th>
-		<th><a href="#">line_num</a> (not finished)</th>
-		<th><a href="#removed">local_handle</a></th>
-		<th><a href="#removed">location</a></th>
-		<th><a href="#removed">medium</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#mods_date_created_keydate">mods_date_created_keydate</a></th>
-		<th><a href="#mods_display_date">mods_display_date</a></th>
-		<th><a href="#removed">multimedia_format</a></th>
-		<th><a href="#removed">multimedia_url</a></th>
-		<th><a href="#">native_filename	</a> (not finished)</th>
-	</tr>		
-	<tr>		
-		<th><a href="#removed">native_filesize</a></th>
-		<th><a href="#nonenglish_title">nonenglish_title</a></th>
-		<th><a href="#removed">number_artifacts</a></th>
-		<th><a href="#oai_harvester_date">oai_harvester_date</a></th>
-		<th><a href="#">obj_file</a> (not finished)</th>
-	</tr>		
-	<tr>		
-		<th><a href="#">oclc_number	</a> (not finished)</th>
-		<th><a href="#removed">old_cat_id	</a></th>
-		<th><a href="#">origin	</a></th>
-		<th><a href="#removed">pagecount</a></th>
-		<th><a href="#">pages</a> (not finished)</th>
-	</tr>		
-	<tr>		
-		<th><a href="#">parent</a> (not finished)</th>
-		<th><a href="#removed">pdf_filename	</a></th>
-		<th><a href="#removed">pdf_filesize	</a></th>
-		<th><a href="#">permanent_url</a> (not finished)</th>
-		<th><a href="#">PID	</a> (not finished)</th>
-	</tr>		
-	<tr>		
-		<th><a href="#removed">playwright</a></th>
-		<th><a href="#removed">preview_image</a></th>
-		<th><a href="#removed">previous_versions</a></th>
-		<th><a href="#removed">production</a></th>
-		<th><a href="#removed">production_decades</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#removed">production_info	</a></th>
-		<th><a href="#removed">production_year	</a></th>
-		<th><a href="#removed">props_design</a></th>
-		<th><a href="#removed">provenance</a></th>
-		<th><a href="#removed">publication_date	</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#">publisher (not finished)	</a></th>
-		<th><a href="#removed">recommended_citation	</a></th>
-		<th><a href="#">record_series</a> (not finished)</th>
-		<th><a href="#removed">relation</a></th>
-		<th><a href="#removed">research_project	</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#rights">rights</a></th>
-		<th><a href="#">rights_statement</a> (not finished)</th>
-		<th><a href="#">series_id</a> (not finished)</th>
-		<th><a href="#removed">session	</a></th>
-		<th><a href="#">seq_number	</a> (not finished)</th>
-	</tr>		
-	<tr>		
-		<th><a href="#removed">set_design	</a></th>
-		<th><a href="#removed">sound_design	</a></th>
-		<th><a href="#">source</a></th>
-		<th><a href="#">source_publication	</a></th>
-		<th><a href="#removed">sponsor	</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#removed">stage_manager</a></th>
-		<th><a href="#removed">start_date</a></th>
-		<th><a href="#removed">state</a></th>
-		<th><a href="#removed">subject_area</a></th>
-		<th><a href="#removed">supplemental_filenames	</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#removed">supplemental_filesizes</a></th>
-		<th><a href="#removed">tech_director</a></th>
-		<th><a href="#removed">terms_of_use</a></th>
-		<th><a href="#title">title</a></th>
-		<th><a href="#removed">tracks</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#removed">type_of_work	</a></th>
-		<th><a href="#removed">update_reason</a></th>
-		<th><a href="#removed">upload_cover_image</a></th>
-		<th><a href="#removed">uploaders_email</a></th>
-		<th><a href="#removed">uploader_userid</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#removed">volnum</a></th>
-		<th><a href="#">volume	</a></th>
-		<th><a href="#removed">wf_areyouuploadingaf1</a></th>
-		<th><a href="#work_type">work_type	</a></th>
-		<th><a href="#genre">MODS/genre	</a></th>
-	</tr>		
-	<tr>		
-		<th><a href="#extent">IMI/extent</a></th>
+		<li><a href="#graduation_year">graduation_year	</a></li>
+		<li><a href="#">grant_information	</a></li>
+		<li><a href="#removed">identifier</a></li>
+		<li><a href="#removed">image_caption</a></li>
+		<li><a href="#removed">image_source</a></li>		
+		<li><a href="#removed">instructor</a></li>
+		<li><a href="#removed">insurance_value</a></li>
+		<li><a href="#removed">irb_information</a></li>
+		<li><a href="#removed">irb_number</a></li>
+		<li><a href="#removed">issnum</a></li>		
+		<li><a href="#">issue</a> (not finished)</li>
+	</tr>
+<h2>K's and L's</h2>
+	<tr>
+		<li><a href="#keywords">keywords</a></li>
+		<li><a href="#language">language</a></li>
+		<li><a href="#removed">lc_subject</a></li>
+		<li><a href="#">license_file</a> (not finished)</li>		
+		<li><a href="#removed">lighting_design</a></li>
+		<li><a href="#">line_num</a> (not finished)</li>
+		<li><a href="#removed">local_handle</a></li>
+		<li><a href="#removed">location</a></li>
+	</tr>
+<h2>M's and N's</h2>
+	<tr>
+		<li><a href="#removed">medium</a></li>		
+		<li><a href="#mods_date_created_keydate">mods_date_created_keydate</a></li>
+		<li><a href="#mods_display_date">mods_display_date</a></li>
+		<li><a href="#removed">multimedia_format</a></li>
+		<li><a href="#removed">multimedia_url</a></li>
+		<li><a href="#">native_filename	</a> (not finished)</li>		
+		<li><a href="#removed">native_filesize</a></li>
+		<li><a href="#nonenglish_title">nonenglish_title</a></li>
+		<li><a href="#removed">number_artifacts</a></li>
+	</tr>
+<h2>O's and P's</h2>
+	<tr>
+		<li><a href="#oai_harvester_date">oai_harvester_date</a></li>
+		<li><a href="#">obj_file</a> (not finished)</li>		
+		<li><a href="#">oclc_number	</a> (not finished)</li>
+		<li><a href="#removed">old_cat_id	</a></li>
+		<li><a href="#">origin	</a></li>
+		<li><a href="#removed">pagecount</a></li>
+		<li><a href="#">pages</a> (not finished)</li>		
+		<li><a href="#">parent</a> (not finished)</li>
+		<li><a href="#removed">pdf_filename	</a></li>
+		<li><a href="#removed">pdf_filesize	</a></li>
+		<li><a href="#">permanent_url</a> (not finished)</li>
+		<li><a href="#">PID	</a> (not finished)</li>		
+		<li><a href="#removed">playwright</a></li>
+		<li><a href="#removed">preview_image</a></li>
+		<li><a href="#removed">previous_versions</a></li>
+		<li><a href="#removed">production</a></li>
+		<li><a href="#removed">production_decades</a></li>		
+		<li><a href="#removed">production_info	</a></li>
+		<li><a href="#removed">production_year	</a></li>
+		<li><a href="#removed">props_design</a></li>
+		<li><a href="#removed">provenance</a></li>
+		<li><a href="#removed">publication_date	</a></li>		
+		<li><a href="#">publisher (not finished)	</a></li>
+	</tr>
+<h2>R's and S's</h2>
+	<tr>
+		<li><a href="#removed">recommended_citation	</a></li>
+		<li><a href="#">record_series</a> (not finished)</li>
+		<li><a href="#removed">relation</a></li>
+		<li><a href="#removed">research_project	</a></li>		
+		<li><a href="#rights">rights</a></li>
+		<li><a href="#">rights_statement</a> (not finished)</li>
+		<li><a href="#">series_id</a> (not finished)</li>
+		<li><a href="#removed">session	</a></li>
+		<li><a href="#">seq_number	</a> (not finished)</li>		
+		<li><a href="#removed">set_design	</a></li>
+		<li><a href="#removed">sound_design	</a></li>
+		<li><a href="#">source</a></li>
+		<li><a href="#">source_publication	</a></li>
+		<li><a href="#removed">sponsor	</a></li>		
+		<li><a href="#removed">stage_manager</a></li>
+		<li><a href="#removed">start_date</a></li>
+		<li><a href="#removed">state</a></li>
+		<li><a href="#removed">subject_area</a></li>
+		<li><a href="#removed">supplemental_filenames	</a></li>		
+		<li><a href="#removed">supplemental_filesizes</a></li>
+	</tr>
+<h2>T's, U's, V's, and W's</h2>
+	<tr>
+		<li><a href="#removed">tech_director</a></li>
+		<li><a href="#removed">terms_of_use</a></li>
+		<li><a href="#title">title</a></li>
+		<li><a href="#removed">tracks</a></li>	
+		<li><a href="#removed">type_of_work	</a></li>
+		<li><a href="#removed">update_reason</a></li>
+		<li><a href="#removed">upload_cover_image</a></li>
+		<li><a href="#removed">uploaders_email</a></li>
+		<li><a href="#removed">uploader_userid</a></li>	
+		<li><a href="#removed">volnum</a></li>
+		<li><a href="#">volume	</a></li>
+		<li><a href="#removed">wf_areyouuploadingaf1</a></li>
+		<li><a href="#work_type">work_type	</a></li>
+	</tr>
+<h2>New Fields</h2>
+		<li><a href="#genre">MODS/genre	</a></li>		
+		<li><a href="#extent">IMI/extent</a></li>
+		<li><a href="#IMI/collection_number"/>IMI/collection_number</li>
+		<li><a href="#IMI/collection_box"><a/>IMI/collection_box</li>
+		<li><a href="#IMI/provenance">IMI/provenance<a/></li>
 	</tr>		
 
 </table>
-<p>ARMINDA guidelines for IMI Metadata.</p>
 <h1> IMI Columns used in ARMINDA</h1>
 <h2 id="removed">Removed from Archives, Theses, and Scholarship Master Sheets</h2>
 <p>The following columns have either been decided to be removed, or have been removed based on previous discussion. Some fields metadata contents have been transfered to a different field. </p>
