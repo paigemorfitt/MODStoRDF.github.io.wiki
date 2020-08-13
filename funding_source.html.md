@@ -25,7 +25,7 @@
 		<li>Free text</li>
 	</ul>
   </dd>
-  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>[here]</dd>
+  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>Recommended statement structures in local documents</dd>
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
 		<li>Recommended statement structures in local documents </li>
@@ -56,7 +56,7 @@
 &lt;/madsrdf:spn&gt;</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/11/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>8/13/2020</p>
 </dl>
 
 </body>
