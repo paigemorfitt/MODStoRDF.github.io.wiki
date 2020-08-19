@@ -101,7 +101,7 @@
   <tr>
 	<td><a href="genre.html">genre</a></td>
     <td>Required, if applicable</td>
-    <td>No</td>
+    <td>Yes</td>
 	<td>Yes</td>
 	<td>New field. Comprised of pagecount, and duration</td>
   </tr>
@@ -178,7 +178,7 @@
   <tr>
   <td><a href="work_type.html">work_type</a></td>
     <td>Required</td>
-    <td>Yes</td>
+    <td>No</td>
 	<td>Yes</td>
 	<td></td>
   </tr>
