@@ -113,6 +113,13 @@
 	<td>No</td>
 	<td>Renamed from oai_harvester_date to date_encoded</td>
   </tr>
+    <tr>
+	<td><a href="publisher.html">publisher</a></td>
+    <td>Recommended, if applicable</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td></td>
+  </tr>
   <tr>
 	<td><a href="rights.html">rights*</a></td>
     <td>Required</td>
@@ -144,5 +151,6 @@
 
 </table>
 <p>*Column to be renamed ; ** New column</p>
+<p>updated: 8/19/2020</p>
 </body>
 </html>
