@@ -15,7 +15,7 @@
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins> Basic conceptual indication of the kind of object being described, using broad terms. </dd>
   <dd><ins><font color="brown">Obligation:</font></ins> Required
-  <dd><ins><font color="brown">Repeatable:</font></ins> Yes</dd>
+  <dd><ins><font color="brown">Repeatable:</font></ins> No</dd>
   <dd><ins><font color="brown">Public Field:</font></ins> Yes</dd>
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>Free text</dd>
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>MODS Type of Resource</dd>
@@ -43,7 +43,7 @@
 		<dd>&lt;dc:type&gt;{{jsonize(cells["work_type"].value).replace('null', '')}}&lt;/dc:type&gt;</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>8/19/2020</p>
 </dl>
 </body>
 </html>
