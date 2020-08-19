@@ -906,7 +906,7 @@
 <p><a href="#top">top</a></p>
 </dl>
 
-<h1>IMI/publisher</h1>
+<h1 id="publisher">IMI/publisher</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins>the name of the entity that published, printed, distributed, released, issued, or produced the resource.  This may be a formal publisher, or for unpublished materials, a university department or other corporate entity.</dd>
