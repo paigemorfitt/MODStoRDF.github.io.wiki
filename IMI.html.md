@@ -129,9 +129,9 @@
 	<tr>
 		<li><a href="#oai_harvester_date">oai_harvester_date</a></li>
 		<li><a href="#">obj_file</a> (not finished)</li>		
-		<li><a href="#">oclc_number	</a> (not finished)</li>
+		<li><a href="#removed">oclc_number	</a> (not finished)</li>
 		<li><a href="#removed">old_cat_id	</a></li>
-		<li><a href="#">origin	</a></li>
+		<li><a href="#removed">origin	</a></li>
 		<li><a href="#removed">pagecount</a></li>
 		<li><a href="#">pages</a> (not finished)</li>		
 		<li><a href="#">parent</a> (not finished)</li>
@@ -249,7 +249,9 @@
 		<li>multimedia_url</li>
 		<li>native_filesize</li>
 		<li>number_artifacts</li>
+		<li>oclc_number</li>
 		<li>old_cat_id</li>
+		<li>origin</li>
 		<li>pdf_filename</li>
 		<li>pdf_filesize</li>
 		<li>playwright</li>
