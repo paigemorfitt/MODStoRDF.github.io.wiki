@@ -146,8 +146,8 @@
   </tr>
      <tr>
     <td><a href="publisher.html">publisher</a></td>
-    <td><a href="">originInfo/publisher</a></td>
-    <td><a href="">relators:pbl</a></td>
+    <td><a href="mods.originInfo-publisher.html">originInfo/publisher</a></td>
+    <td><a href="RDF.relators-pbl.html">relators:pbl</a></td>
   </tr>
    <tr>
     <td><a href="rights_statement.html">rights_statement</a></td>
