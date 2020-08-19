@@ -15,6 +15,7 @@
 
 
 <h1 id="top">IMI Columns</h1>
+<p>The following IMI column names are legacy field names from our migration from BePress into Islandora 7. The fields listed reflect Scholarship, Archives and Theses Master Spreadsheets. They do not include Maxey, Sheehan, Harper Jor Newspapers. </p>
 <table>
 <h2>A's</h2>
 	<tr>	
