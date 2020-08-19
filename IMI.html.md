@@ -80,7 +80,7 @@
 		<li><a href="#removed">end_date</a></li>
 		<li><a href="#removed">endowment</a></li>
 		<li><a href="#remove">equipment</a></li>
-		<li><a href="#">ext_links</a></li>		
+		<li><a href="#removed">ext_links</a></li>		
 		<li><a href="#removed">file_list</a></li>
 		<li><a href="#removed">file_name_id</a></li>
 		<li><a href="#removed">format</a></li>
@@ -231,6 +231,7 @@
 		<li>editor - use <i>authors</i> or <i>contributors</i></li>
 		<li>endowment</li>
 		<li>equipment</li>
+		<li>ex_links</li>
 		<li>file_list</li>
 		<li>file_name_id</li>
 		<li>identifier</li>
