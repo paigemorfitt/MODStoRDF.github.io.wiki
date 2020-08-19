@@ -90,7 +90,7 @@
 <h2>G's, H's and I's</h2>
 	<tr>		
 		<li><a href="#graduation_year">graduation_year	</a></li>
-		<li><a href="#">grant_information	</a></li>
+		<li><a href="#removed">grant_information	</a></li>
 		<li><a href="#removed">identifier</a></li>
 		<li><a href="#removed">image_caption</a></li>
 		<li><a href="#removed">image_source</a></li>		
@@ -234,6 +234,7 @@
 		<li>ex_links</li>
 		<li>file_list</li>
 		<li>file_name_id</li>
+		<li>grant_information</li>
 		<li>identifier</li>
 		<li>image_caption</li>
 		<li>instructor</li>
