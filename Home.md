@@ -47,7 +47,7 @@
    <tr>
     <td><a href="access_condition.html">access_condition</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
-    <td><a href=""></a>(under review)</td>
+    <td><a href="rdf.rdau.p60496.html">rdau:P60496</a></td>
   </tr>
    <tr>
     <td><a href="IMI.advisor.html">advisor1*</a></td>
@@ -146,8 +146,8 @@
   </tr>
      <tr>
     <td><a href="publisher.html">publisher</a></td>
-    <td><a href="">originInfo/publisher</a></td>
-    <td><a href="">relators:pbl</a></td>
+    <td><a href="mods.originInfo-publisher.html">originInfo/publisher</a></td>
+    <td><a href="RDF.relators-pbl.html">relators:pbl</a></td>
   </tr>
    <tr>
     <td><a href="rights_statement.html">rights_statement</a></td>
@@ -167,7 +167,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/19/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>8/21/2020</p>
 </dl>
 </body>
 </html>
