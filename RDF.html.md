@@ -39,11 +39,14 @@
 <h2><id="top">RDAU Core</id></h2>
 <table>
     <tr>
-        <th><a href="#P60526">rdau:P60101</a></th>
-        <th>rdau:P60324</th>
+		<th>rdau:P60324</th>
+        <th><a href="#P60496">rdau:P60496</a></th>
         <th>rdau:P60514</th>
-        <th>rdau:P60526</th>
+        <th><a href="">rdau:P60101</a></th>
    </tr>
+   <tr>
+		<th><a href="#P60526">rdau:P60526</a></th>
+	</tr>
 </table>
 <h2><id="top">Library of Congress Relator</id></h2>
 <table>
@@ -169,7 +172,27 @@
 
 <p>Updated:7/23/2020</p>
 <table style="width:100%">
-
+<h1 id="P60496">rdau:P60526</h1>
+	<tr>
+		<th>Definition</th>
+		<th>Relates a resource to limitations placed on access to a resource <a href="http://www.rdaregistry.info/Elements/u/#P60496">(reference)</a><</th>
+	</tr>
+	<tr>
+		<th>Label: </th>
+		<th>has restrictions on access </th>
+	</tr>
+	<tr>
+		<th>XPath: </th>
+		<th>/rdf:RDF/rdf:Description/reg:p60496</th>
+	</tr>
+	<tr>
+		<th>IMI Column</th>
+		<th>access_condition</th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+<p>Updated:8/21/2020</p>
+<table style="width:100%">
 <h1 id="P60526">rdau:P60526</h1>
 	<tr>
 		<th>Definition</th>
