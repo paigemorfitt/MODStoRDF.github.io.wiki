@@ -172,7 +172,7 @@
 
 <p>Updated:7/23/2020</p>
 <table style="width:100%">
-<h1 id="P60496">rdau:P60526</h1>
+<h1 id="P60496">rdau:P60496</h1>
 	<tr>
 		<th>Definition</th>
 		<th>Relates a resource to limitations placed on access to a resource <a href="http://www.rdaregistry.info/Elements/u/#P60496">(reference)</a><</th>
