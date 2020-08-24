@@ -53,7 +53,13 @@
     <th></th>
 	<th></th>
 	<th>May be removed post migration</th>
-  </tr> 
+  </tr>
+  <tr>
+    <th>accession_number</th>
+    <th></th>
+	<th></th>
+	<th></th>
+  </tr>   
 </table> 
  <h2 id="harperjoy">Harper Joy</h2>
  <table>
@@ -64,7 +70,7 @@
 	<th>Field Changes</th>
   </tr>
 </table> 
-<p><font color="red"><i>Last Updated: </i></font>7/30/2020</p>
+<p><font color="red"><i>Last Updated: </i></font>8/24/2020</p>
 </dl>
 </body>
 </html>
