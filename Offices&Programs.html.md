@@ -37,7 +37,13 @@
     <th></th>
 	<th></th>
 	<th>May be removed post migration</th>
-  </tr>  
+  </tr>
+  <tr>
+    <th>broad_date</th>
+    <th></th>
+	<th></th>
+	<th></th>
+  </tr>   
 </table> 
  
  <h2 id="sheehan">Sheehan Gallery</h2>
