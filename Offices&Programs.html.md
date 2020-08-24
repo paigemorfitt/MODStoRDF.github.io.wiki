@@ -59,6 +59,12 @@
     <th></th>
 	<th></th>
 	<th></th>
+  </tr>
+  <tr>
+    <th>authors</th>
+    <th></th>
+	<th></th>
+	<th></th>
   </tr>   
 </table> 
  <h2 id="harperjoy">Harper Joy</h2>
