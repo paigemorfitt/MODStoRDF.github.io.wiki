@@ -36,6 +36,13 @@
 	<th>Field Changes</th>
   </tr>
   <tr>
+	<td><a href="abstract.html">abstract</a>(under review)</td>
+    <td></td>
+    <td></td>
+	<td></td>
+	<td></td>
+  </tr>
+  <tr>
 	<td><a href="access_condition.html">access_condition</a></td>
     <td>Required, if applicable</td>
     <td>No</td>
@@ -185,7 +192,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/19/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>8/25/2020</p>
 </dl>
 </body>
 </html>
