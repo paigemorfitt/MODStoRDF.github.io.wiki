@@ -32,8 +32,29 @@
 	<th>Public Field</th>
 	<th>Field Changes</th>
   </tr>
+  <tr>
+    <th>abstract</th>
+    <th></th>
+    <th></th>
+	<th></th>
+	<th></th>
+  </tr>
+  <tr>
+    <th>box</th>
+    <th></th>
+    <th></th>
+	<th></th>
+	<th></th>
+  </tr>
+  <tr>
+    <th>MODS/city</th>
+    <th></th>
+    <th></th>
+	<th></th>
+	<th></th>
+  </tr>
 </table>  
-	<p><font color="red"><i>Last Updated: </i></font>7/30/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>8/25/2020</p>
 </dl>
 </body>
 </html>
