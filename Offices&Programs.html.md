@@ -23,7 +23,7 @@
 	<th><a href="Newspapers.html">Newspapers</a></th>
   </tr>
  </table>
-<p>Field reflect what is currently being used in <a href="#maxey">Maxey</a> and <a href="#sheehan">Sheehan</a> collections. No clean up has happened so far. Harper Joy collection is under construction.  </p>
+<p>Field reflect what is currently being used in <a href="#maxey">Maxey</a>, <a href="#sheehan">Sheehan</a>, and <a href="#harperjoy">Harper Joy</a> collections. Fields reflected are in use as of 8/25/2020  </p>
  <h2 id="maxey">Maxey Museum </h2>
  <table>
   <tr>
@@ -40,6 +40,12 @@
   </tr>
   <tr>
     <th>broad_date</th>
+    <th></th>
+	<th></th>
+	<th></th>
+  </tr>
+  <tr>
+    <th>catalog_id</th>
     <th></th>
 	<th></th>
 	<th></th>
@@ -82,7 +88,7 @@
 	<th>Field Changes</th>
   </tr>
 </table> 
-<p><font color="red"><i>Last Updated: </i></font>8/24/2020</p>
+<p><font color="red"><i>Last Updated: </i></font>8/25/2020</p>
 </dl>
 </body>
 </html>
