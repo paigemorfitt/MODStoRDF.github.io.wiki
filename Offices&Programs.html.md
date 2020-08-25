@@ -33,6 +33,12 @@
 	<th>Field Changes</th>
   </tr>
   <tr>
+    <th>abstract</th>
+    <th></th>
+	<th></th>
+	<th></th>
+  </tr>
+  <tr>
     <th>abstract_format</th>
     <th></th>
 	<th></th>
@@ -59,6 +65,12 @@
     <th>Repeatability</th>
 	<th>Public Field</th>
 	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>abstract</th>
+    <th></th>
+	<th></th>
+	<th></th>
   </tr>
   <tr>
     <th>abstract_format</th>
