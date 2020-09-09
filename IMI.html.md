@@ -25,10 +25,10 @@
 		<li><a href="#removed">accession_number</a></li>
 		<li><a href="#advisor1">advisor1</a></li>	
 		<li><a href="#removed">attach_additional_files</a></li>
-		<li><a href="#">author#_fname</a> (not finished)</li>
-		<li><a href="#">author#_lname</a> (not finished)</li>
-		<li><a href="#">author1=#_mname</a> (not finished)</li>
-		<li><a href="#">author#_suffix</a> (not finished)</li>
+		<li><a href="#removed">author#_fname</a></li>
+		<li><a href="#removed">author#_lname</a></li>
+		<li><a href="#removed">author#_mname</a></li>
+		<li><a href="#removed">author#_suffix</a></li>
 		<li><a href="#authors">authors</a></li>
 	</tr>
 <h2>B's</h2>	
