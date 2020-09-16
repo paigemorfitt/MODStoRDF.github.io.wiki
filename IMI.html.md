@@ -467,7 +467,6 @@
 		</ul>
 	</dd>
 	  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>LCNAF, VIAF, my.whitman</dd>
-	  
 	  <dd><ins><font color="brown">Notes: </font></ins>
 		<ul>
 			<li>Particular roles to be elaborated in parentheses after the name (copy from creator(s) card)</li>
