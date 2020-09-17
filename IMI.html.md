@@ -15,7 +15,7 @@
 
 
 <h1 id="top">IMI Columns</h1>
-<p>The following IMI column names are legacy field names from our migration from BePress into Islandora 7. The fields listed reflect Scholarship, Archives and Theses Master Spreadsheets. They do not include Maxey, Sheehan, Harper Joy or Newspapers. </p>
+<p>The following IMI column names are legacy field names from our migration from BePress into Islandora 7. </p>
 <table>
 <h2>A's</h2>
 	<tr>	
@@ -200,7 +200,7 @@
 
 </table>
 <h1> IMI Columns used in ARMINDA</h1>
-<h2 id="removed">Removed from Archives, Theses, and Scholarship Master Sheets</h2>
+<h2 id="removed">Removed from Master Sheets</h2>
 <p>The following columns have either been decided to be removed, or have been removed based on previous discussion. Some fields metadata contents have been transfered to a different field. </p>
 	<ul>
 		<li>accession_number</li>
@@ -265,6 +265,7 @@
 		<li>provenance</li>
 		<li>recommended_citation</li>
 		<li>session</li>
+		<li>set_design</li>
 		<li>sound_design</li>
 		<li>sponsor</li>
 		<li>stage_manager</li>
@@ -295,6 +296,7 @@
 	  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
 		<ul>
 			<li>N/A</li>
+
 		</ul>
 	  </dd>
 	  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>N/A</dd>
@@ -332,6 +334,7 @@
 		</ul>
 		</dd>
 	  <dd><font color="blue"><i>Field Changes: </i></font>Renamed field. - Renamed from advisor1 to advisor </dd>
+
 	</dl>
 	<dl>
     <dt><b>XPath</b></dt>
@@ -465,6 +468,7 @@
 		</ul>
 	</dd>
 	  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>LCNAF, VIAF, my.whitman</dd>
+	  
 	  <dd><ins><font color="brown">Notes: </font></ins>
 		<ul>
 			<li>Particular roles to be elaborated in parentheses after the name (copy from creator(s) card)</li>
