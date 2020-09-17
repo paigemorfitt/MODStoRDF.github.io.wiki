@@ -264,6 +264,7 @@
 		<li>props_design</li>
 		<li>provenance</li>
 		<li>recommended_citation</li>
+		<li>relation</li>
 		<li>session</li>
 		<li>set_design</li>
 		<li>sound_design</li>
