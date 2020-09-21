@@ -158,7 +158,7 @@
 		<li><a href="#removed">relation</a></li>
 		<li><a href="#removed">research_project	</a></li>		
 		<li><a href="#rights">rights</a></li>
-		<li><a href="#">rights_statement</a> (not finished)</li>
+		<li><a href="#rights_statement">rights_statement</a></li>
 		<li><a href="#">series_id</a> (not finished)</li>
 		<li><a href="#removed">session	</a></li>
 		<li><a href="#">seq_number	</a> (not finished)</li>		
