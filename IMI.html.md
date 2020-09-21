@@ -129,7 +129,7 @@
 	<tr>
 		<li><a href="#oai_harvester_date">oai_harvester_date</a></li>
 		<li><a href="#">obj_file</a> (not finished)</li>		
-		<li><a href="#removed">oclc_number	</a> (not finished)</li>
+		<li><a href="#removed">oclc_number	</a></li>
 		<li><a href="#removed">old_cat_id	</a></li>
 		<li><a href="#removed">origin	</a></li>
 		<li><a href="#removed">pagecount</a></li>
