@@ -17,7 +17,6 @@
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">Definition: </font></ins>The location depicted or described in the content. For example, the location in a photograph or painting. <a href="https://schema.org/contentLocation>" (resource)</a></dd>
-  <dd><ins><font color="brown">Label: </font></ins> [here]</dd>
   <dd><ins><font color="brown">Domain: </font></ins> CreativeWork</dd>
   <dd><ins><font color="brown">Range: </font></ins> Place</dd>
   <dd><ins><font color="brown">XPath:</font></ins>
