@@ -154,7 +154,7 @@
 <h2>R's and S's</h2>
 	<tr>
 		<li><a href="#removed">recommended_citation	</a></li>
-		<li><a href="#">record_series</a> (not finished)</li>
+		<li><a href="#">record_series</a></li>
 		<li><a href="#removed">relation</a></li>
 		<li><a href="#removed">research_project	</a></li>		
 		<li><a href="#rights">rights</a></li>
@@ -438,7 +438,6 @@
 		</ul>
 	</dd>
 	  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>See collection guidelines for creation protocols</dd>
-	  
 	  <dd><ins><font color="brown">Notes: </font></ins>
 		<ul>
 			<li>N/A</li>
