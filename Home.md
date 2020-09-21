@@ -27,7 +27,7 @@
  </table>
   
 </table>
-<p>This is an explination of metadata that is in Arminda; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF. For more detailed information, select the format. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html">IMI to RDF</a> (both untested)</p>
+<p>This is an explination of metadata that is in Arminda; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF, fields that have been through the review process for Scholarship, Archives and Theses collections. Offices & Programs, and Newspapers have not been reviewed as of 8/24/2020. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html">IMI to RDF</a> (both untested)</p>
 <table>
   <tr>
     <th>IMI Column</th>
@@ -58,6 +58,11 @@
     <td><a href="authors.html">authors*</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="rdf.relators-aut.html">relators:aut</a></td>
+  </tr>
+  <tr>
+    <td><a href="campus_location.html">campus_location</a></td>
+    <td><a href="mods.location-physicalLocation.html">location/physicalLocation</a></td>
+    <td><a href="rdf.contentLocation.html">schema:contentLocation</a></td>
   </tr>
   <tr>
     <td><a href="conference_year.html">conference_year*</a></td>
@@ -167,7 +172,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/21/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>9/21/2020</p>
 </dl>
 </body>
 </html>
