@@ -193,9 +193,6 @@
 <h2>New Fields</h2>
 		<li><a href="#genre">MODS/genre	</a></li>		
 		<li><a href="#extent">IMI/extent</a></li>
-		<li><a href="#IMI/collection_number"/>IMI/collection_number</li>
-		<li><a href="#IMI/collection_box"><a/>IMI/collection_box</li>
-		<li><a href="#IMI/provenance">IMI/provenance<a/></li>
 	</tr>		
 
 </table>
