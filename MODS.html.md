@@ -16,7 +16,7 @@
     <tr>
         <th><a href="#abstract">abstract</a></th>
         <th><a href="#accessCondition">accessCondition</a></th>
-        <th><a href="genre">genre</a></th>
+        <th><a href="#genre">genre</a></th>
         <th><a href="#identifier">identifier</a></th>
    </tr>
    <tr>
