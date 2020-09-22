@@ -341,7 +341,7 @@
 
 <table style="width:100%">
 
-<h1 id="department">schema:genre</h1>
+<h1 id="genre">schema:genre</h1>
 	<tr>
 		<th>Definition</th>
 		<th>Genre of the creative work, broadcast channel or group.</th>
