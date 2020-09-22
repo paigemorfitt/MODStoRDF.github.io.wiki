@@ -96,8 +96,8 @@
   </tr>
   <tr>
     <td><a href="genre.html">genre**</a></td>
-    <td>genre</td>
-    <td>schema:genre</td>
+    <td><a href="mods.genre.html">genre</a></td>
+    <td><a href="rdf.genre.html">schema:genre</a></td>
   </tr>
   <tr>
     <td><a href="graduation_year.html">graduation_year*</a></td>
@@ -172,7 +172,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>9/21/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>9/22/2020</p>
 </dl>
 </body>
 </html>
