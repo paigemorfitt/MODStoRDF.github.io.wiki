@@ -22,264 +22,183 @@
 		<li><a href="#abstract">abstract</a></li>
 		<li><a href="#abstract_format">abstract_format</a></li>
 		<li><a href="#access_condition">access_condition</a></li>
-		<li><a href="#removed">accession_number</a></li>
+		<li><a href="#removed">accession_number</a> - removed</li>
 		<li><a href="#advisor1">advisor1</a></li>	
-		<li><a href="#removed">attach_additional_files</a></li>
-		<li><a href="#removed">author#_fname</a></li>
-		<li><a href="#removed">author#_lname</a></li>
-		<li><a href="#removed">author#_mname</a></li>
-		<li><a href="#removed">author#_suffix</a></li>
+		<li><a href="#removed">attach_additional_files</a> - removed</li>
+		<li><a href="#removed">author#_fname</a> - removed</li>
+		<li><a href="#removed">author#_lname</a> - removed</li>
+		<li><a href="#removed">author#_mname</a> - removed</li>
+		<li><a href="#removed">author#_suffix</a> - removed</li>
 		<li><a href="#authors">authors</a></li>
 	</tr>
 <h2>B's</h2>	
 	<tr>	
-		<li><a href="#removed">bp_categories</a></li>
-		<li><a href="#removed">broad_creation_date</a></li>
-		<li><a href="#removed">broad_date</a></li>
+		<li><a href="#removed">bp_categories</a> - removed</li>
+		<li><a href="#removed">broad_creation_date</a> - removed</li>
+		<li><a href="#removed">broad_date</a> - removed</li>
 		<li><a href="#">box</a> (not finished)</li>
-		<li><a href="#removed">buy_link</a></li>
+		<li><a href="#removed">buy_link</a> - removed</li>
 	</tr>	
 <h2>C's</h2>
 	<tr>		
-		<li><a href="#removed">calc_thumbnail_image_url	</a></li>
-		<li><a href="#removed">calc_url</a></li>
+		<li><a href="#removed">calc_thumbnail_image_url	</a> - removed</li>
+		<li><a href="#removed">calc_url</a> - removed</li>
 		<li><a href="#campus_location">campus_location	</a></li>
-		<li><a href="#removed">catalog_id</a></li>
-		<li><a href="#removed">city - TWG/city	</a></li>		
+		<li><a href="#removed">catalog_id</a> - removed</li>
+		<li><a href="#removed">city - TWG/city	</a>(not finished</li>		
 		<li><a href="#">cmodel	</a> (not finished)</li>
-		<li><a href="#">collection_name	</a> (not finished)</li>
-		<li><a href="#removed">comments</a></li>
-		<li><a href="#removed">conference_track</a></li>
+		<li><a href="#">collection_name	</a> - removed</li>
+		<li><a href="#removed">comments</a> - removed</li>
+		<li><a href="#removed">conference_track</a> - removed</li>
 		<li><a href="#conference_year">conference_year</a></li>	
 		<li><a href="#context_key">context_key</a></li>
 		<li><a href="#contributors">contributors</a></li>
-		<li><a href="#removed">copyright_notes</a></li>
-		<li><a href="#removed">costume_design</a></li>
-		<li><a href="#removed">coverage_spatial</a></li>		
-		<li><a href="#removed">create_openurl	</a></li>
-		<li><a href="#removed">cultural_affiliation</a></li>
-		<li><a href="#removed">custom_citation	</a></li>
+		<li><a href="#removed">copyright_notes</a> - removed</li>
+		<li><a href="#removed">costume_design</a> - removed</li>
+		<li><a href="#removed">coverage_spatial</a> - removed</li>		
+		<li><a href="#removed">create_openurl	</a> - removed</li>
+		<li><a href="#removed">cultural_affiliation</a> - removed</li>
+		<li><a href="#removed">custom_citation	</a> - removed</li>
 	</tr>
 <h2>D's</h2>
 	<tr>
-		<li><a href="#removed">date_created	</a></li>
-		<li><a href="#removed">date_processed	</a></li>	
+		<li><a href="#removed">date_created	</a> - removed</li>
+		<li><a href="#removed">date_processed	</a> - removed</li>
 		<li><a href="#department">department	</a></li>
-		<li><a href="#removed">director</a></li>
-		<li><a href="#removed">distribution_license	</a></li>
-		<li><a href="#eemoved">display_date</a></li>
-		<li><a href="#removed">document_type	</a></li>		
-		<li><a href="#removed">donor</a></li>
-		<li><a href="#removed">download_file_format	</a></li>
-		<li><a href="#removed">download_url	</a></li>
-		<li><a href="#removed">duration	</a></li>
+		<li><a href="#removed">director</a> - removed</li>
+		<li><a href="#removed">distribution_license	</a> - removed</li>
+		<li><a href="#eemoved">display_date</a> - removed</li>
+		<li><a href="#removed">document_type	</a> - removed</li>		
+		<li><a href="#removed">donor</a> - removed</li>
+		<li><a href="#removed">download_file_format	</a> - removed</li>
+		<li><a href="#removed">download_url	</a> - removed</li>
+		<li><a href="#removed">duration	</a> - removed</li>
 	</tr>
 <h2>E's and F's</h2>
 	<tr>
-		<li><a href="#removed">editor</a></li>		
+		<li><a href="#removed">editor</a> - removed</li>		
 		<li><a href="#">embargo_date</a> (not finished)</li>
-		<li><a href="#removed">end_date</a></li>
-		<li><a href="#removed">endowment</a></li>
-		<li><a href="#remove">equipment</a></li>
-		<li><a href="#removed">ext_links</a></li>		
-		<li><a href="#removed">file_list</a></li>
-		<li><a href="#removed">file_name_id</a></li>
-		<li><a href="#removed">format</a></li>
-		<li><a href="#">front_end_url</a></li>
+		<li><a href="#removed">end_date</a> - removed</li>
+		<li><a href="#removed">endowment</a> - removed</li>
+		<li><a href="#remove">equipment</a> - removed</li>
+		<li><a href="#removed">ext_links</a> - removed</li>		
+		<li><a href="#removed">file_list</a> - removed</li>
+		<li><a href="#removed">file_name_id</a> - removed</li>
+		<li><a href="#removed">format</a> - removed</li>
+		<li><a href="#">front_end_url</a> - removed</li>
 		<li><a href="#funding_sources">funding_sources	</a></li>
 	</tr>		
 <h2>G's, H's and I's</h2>
 	<tr>		
 		<li><a href="#graduation_year">graduation_year	</a></li>
 		<li><a href="#removed">grant_information	</a></li>
-		<li><a href="#removed">identifier</a></li>
-		<li><a href="#removed">image_caption</a></li>
-		<li><a href="#removed">image_source</a></li>		
-		<li><a href="#removed">instructor</a></li>
-		<li><a href="#removed">insurance_value</a></li>
-		<li><a href="#removed">irb_information</a></li>
-		<li><a href="#removed">irb_number</a></li>
-		<li><a href="#removed">issnum</a></li>		
+		<li><a href="#removed">identifier</a> - removed</li>
+		<li><a href="#removed">image_caption</a> - removed</li>
+		<li><a href="#removed">image_source</a> - removed</li>		
+		<li><a href="#removed">instructor</a> - removed</li>
+		<li><a href="#removed">insurance_value</a> - removed</li>
+		<li><a href="#removed">irb_information</a> - removed</li>
+		<li><a href="#removed">irb_number</a> - removed</li>
+		<li><a href="#removed">issnum</a> - removed</li>	
 		<li><a href="#">issue</a> (not finished)</li>
 	</tr>
 <h2>K's and L's</h2>
 	<tr>
 		<li><a href="#keywords">keywords</a></li>
 		<li><a href="#language">language</a></li>
-		<li><a href="#removed">lc_subject</a></li>
+		<li><a href="#removed">lc_subject</a> - removed</li>
 		<li><a href="#">license_file</a> (not finished)</li>		
-		<li><a href="#removed">lighting_design</a></li>
+		<li><a href="#removed">lighting_design</a> - removed</li>
 		<li><a href="#">line_num</a> (not finished)</li>
-		<li><a href="#removed">local_handle</a></li>
-		<li><a href="#removed">location</a></li>
+		<li><a href="#removed">local_handle</a> - removed</li>
+		<li><a href="#removed">location</a> - removed</li>
 	</tr>
 <h2>M's and N's</h2>
 	<tr>
-		<li><a href="#removed">medium</a></li>		
+		<li><a href="#removed">medium</a> - removed</li>		
 		<li><a href="#mods_date_created_keydate">mods_date_created_keydate</a></li>
 		<li><a href="#mods_display_date">mods_display_date</a></li>
-		<li><a href="#removed">multimedia_format</a></li>
-		<li><a href="#removed">multimedia_url</a></li>
+		<li><a href="#removed">multimedia_format</a> - removed</li>
+		<li><a href="#removed">multimedia_url</a> - removed</li>>
 		<li><a href="#">native_filename	</a> (not finished)</li>		
-		<li><a href="#removed">native_filesize</a></li>
+		<li><a href="#removed">native_filesize</a> - removed</li>
 		<li><a href="#nonenglish_title">nonenglish_title</a></li>
-		<li><a href="#removed">number_artifacts</a></li>
+		<li><a href="#removed">number_artifacts</a> - removed</li>
 	</tr>
 <h2>O's and P's</h2>
 	<tr>
 		<li><a href="#oai_harvester_date">oai_harvester_date</a></li>
 		<li><a href="#">obj_file</a> (not finished)</li>		
-		<li><a href="#removed">oclc_number	</a></li>
-		<li><a href="#removed">old_cat_id	</a></li>
-		<li><a href="#removed">origin	</a></li>
-		<li><a href="#removed">pagecount</a></li>
+		<li><a href="#removed">oclc_number	</a> - removed</li>
+		<li><a href="#removed">old_cat_id	</a> - removed</li>
+		<li><a href="#removed">origin	</a> (not finished)</li>
+		<li><a href="#removed">pagecount</a> - removed</li>
 		<li><a href="#">pages</a> (not finished)</li>		
 		<li><a href="#">parent</a> (not finished)</li>
-		<li><a href="#removed">pdf_filename	</a></li>
-		<li><a href="#removed">pdf_filesize	</a></li>
+		<li><a href="#removed">pdf_filename	</a> - removed</li>
+		<li><a href="#removed">pdf_filesize	</a> - removed</li>
 		<li><a href="#">permanent_url</a> (not finished)</li>
 		<li><a href="#">PID	</a> (not finished)</li>		
-		<li><a href="#removed">playwright</a></li>
-		<li><a href="#removed">preview_image</a></li>
-		<li><a href="#removed">previous_versions</a></li>
-		<li><a href="#removed">production</a></li>
-		<li><a href="#removed">production_decades</a></li>		
-		<li><a href="#removed">production_info	</a></li>
-		<li><a href="#removed">production_year	</a></li>
-		<li><a href="#removed">props_design</a></li>
-		<li><a href="#removed">provenance</a></li>
-		<li><a href="#removed">publication_date	</a></li>		
+		<li><a href="#removed">playwright</a> - removed</li>
+		<li><a href="#removed">preview_image</a> - removed</li>
+		<li><a href="#removed">previous_versions</a> - removed</li>
+		<li><a href="#">production</a> (not finished)</li>
+		<li><a href="#">production_decades</a> (not finished)</li>		
+		<li><a href="#">production_info	</a>(not finished)</li>
+		<li><a href="#">production_year	</a>(not finished)</li>
+		<li><a href="#removed">props_design</a> - removed</li>
+		<li><a href="#removed">provenance</a></ - removed</li>
+		<li><a href="#removed">publication_date	</a> - removed</li>		
 		<li><a href="#publisher">publisher</a></li>
 	</tr>
 <h2>R's and S's</h2>
 	<tr>
-		<li><a href="#removed">recommended_citation	</a></li>
-		<li><a href="#">record_series</a></li>
-		<li><a href="#removed">relation</a></li>
-		<li><a href="#removed">research_project	</a></li>		
+		<li><a href="#removed">recommended_citation	</a> - removed</li>
+		<li><a href="#removed">record_series</a> - removed</li>
+		<li><a href="#removed">relation</a> - removed</li>
+		<li><a href="#removed">research_project	</a> - removed</li>		
 		<li><a href="#rights">rights</a></li>
 		<li><a href="#rights_statement">rights_statement</a></li>
-		<li><a href="#">series_id</a> (not finished)</li>
-		<li><a href="#removed">session	</a></li>
+		<li><a href="#removed">series_id</a> - removed</li>
+		<li><a href="#removed">session	</a> - removed</li>
 		<li><a href="#">seq_number	</a> (not finished)</li>		
-		<li><a href="#removed">set_design	</a></li>
-		<li><a href="#removed">sound_design	</a></li>
+		<li><a href="#removed">set_design	</a> - removed</li>
+		<li><a href="#removed">sound_design	</a> - removed</li>
 		<li><a href="#">source</a></li>
 		<li><a href="#">source_publication	</a></li>
-		<li><a href="#removed">sponsor	</a></li>		
-		<li><a href="#removed">stage_manager</a></li>
-		<li><a href="#removed">start_date</a></li>
-		<li><a href="#removed">state</a></li>
+		<li><a href="#removed">sponsor	</a> - removed</li>		
+		<li><a href="#removed">stage_manager</a> - removed</li>
+		<li><a href="#removed">start_date</a> - removed</li>
+		<li><a href="#removed">state</a> - removed</li>
 		<li><a href="#removed">subject_area</a></li>
-		<li><a href="#removed">supplemental_filenames	</a></li>		
-		<li><a href="#removed">supplemental_filesizes</a></li>
+		<li><a href="#removed">supplemental_filenames	</a> - removed</li>		
+		<li><a href="#removed">supplemental_filesizes</a> - removed</li>
 	</tr>
 <h2>T's, U's, V's, and W's</h2>
 	<tr>
-		<li><a href="#removed">tech_director</a></li>
-		<li><a href="#removed">terms_of_use</a></li>
+		<li><a href="#removed">tech_director</a> - removed</li>
+		<li><a href="#removed">terms_of_use</a> - removed</li>
 		<li><a href="#title">title</a></li>
-		<li><a href="#removed">tracks</a></li>	
-		<li><a href="#removed">type_of_work	</a></li>
-		<li><a href="#removed">update_reason</a></li>
-		<li><a href="#removed">upload_cover_image</a></li>
-		<li><a href="#removed">uploaders_email</a></li>
-		<li><a href="#removed">uploader_userid</a></li>	
-		<li><a href="#removed">volnum</a></li>
-		<li><a href="#">volume	</a></li>
-		<li><a href="#removed">wf_areyouuploadingaf1</a></li>
+		<li><a href="#removed">tracks</a> - removed</li>
+		<li><a href="#removed">type_of_work	</a> - removed</li>
+		<li><a href="#removed">update_reason</a> - removed</li>
+		<li><a href="#removed">upload_cover_image</a> - removed</li>
+		<li><a href="#removed">uploaders_email</a> - removed</li>
+		<li><a href="#removed">uploader_userid</a> - removed</li>
+		<li><a href="#removed">volnum</a> - removed</li>
+		<li><a href="#">volume	</a> (not finished)</li>
+		<li><a href="#removed">wf_areyouuploadingaf1</a> - removed</li>
 		<li><a href="#work_type">work_type	</a></li>
 	</tr>
 <h2>New Fields</h2>
 		<li><a href="#genre">MODS/genre	</a></li>		
 		<li><a href="#extent">IMI/extent</a></li>
 	</tr>		
-
 </table>
 <h1> IMI Columns used in ARMINDA</h1>
 <h2 id="removed">Removed from Master Sheets</h2>
-<p>The following columns have either been decided to be removed, or have been removed based on previous discussion. Some fields metadata contents have been transfered to a different field. </p>
-	<ul>
-		<li>accession_number</li>
-		<li>attach_additional_files</li>
-		<li>bp_categories</li>
-		<li>broad_creation_date</li>
-		<li>broad_date</li>
-		<li>buy_link</li>
-		<li>calc_thumbnail_image_url</li>
-		<li>calc_url</li>
-		<li>campus_location</li>
-		<li>catalog_id</li>
-		<li>city</li>
-		<li>comments</li>
-		<li>conference_track</li>
-		<li>copyright_notes</li>
-		<li>costume_design</li>
-		<li>create_openurl</li>
-		<li>date_created</li>
-		<li>date_processed</li>
-		<li>director</li>
-		<li>distribution_license</li>
-		<li>display_date</li>
-		<li>document_type</li>
-		<li>donor</li>
-		<li>download_file_format</li>
-		<li>download_url</li>
-		<li>duration- content moved to <i>extent</i></li>
-		<li>editor - use <i>authors</i> or <i>contributors</i></li>
-		<li>endowment</li>
-		<li>equipment</li>
-		<li>ex_links</li>
-		<li>file_list</li>
-		<li>file_name_id</li>
-		<li>grant_information</li>
-		<li>identifier</li>
-		<li>image_caption</li>
-		<li>instructor</li>
-		<li>insurance_value</li>
-		<li>irb_information</li>
-		<li>irb_number</li>
-		<li>lighting_design</li>
-		<li>local_handle</li>
-		<li>medium</li>
-		<li>multimedia_format</li>
-		<li>multimedia_url</li>
-		<li>native_filesize</li>
-		<li>number_artifacts</li>
-		<li>oclc_number</li>
-		<li>old_cat_id</li>
-		<li>origin</li>
-		<li>pdf_filename</li>
-		<li>pdf_filesize</li>
-		<li>playwright</li>
-		<li>preview_image</li>
-		<li>previous_versions</li>
-		<li>production</li>
-		<li>production_decades</li>
-		<li>production_info</li>
-		<li>production_info</li>
-		<li>props_design</li>
-		<li>provenance</li>
-		<li>recommended_citation</li>
-		<li>relation</li>
-		<li>session</li>
-		<li>set_design</li>
-		<li>sound_design</li>
-		<li>sponsor</li>
-		<li>stage_manager</li>
-		<li>start_date</li>
-		<li>state</li>
-		<li>supplemental_filenames</li>
-		<li>supplemental_filesizes</li>
-		<li>tech_director</li>
-		<li>track</li>
-		<li>type_of_work</li>
-		<li>update_reason</li>
-		<li>upload_cover_image</li>
-		<li>uploader_email</li>
-		<li>uploader_userid</li>
-		<li>wf_areyouuploadingaf1</li>
-	</ul>	
+<p>This column has been removed based on discussions by the ARMINDA Metadata Working Group.</p>
+	
 <p><a href="#top">top</a></p>
 <h1 id="abstract">abstract</h1>
 	<dl>[Holding off until we know what it will look like in Islandora 8]</dl>
