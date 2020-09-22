@@ -18,6 +18,7 @@
 <p>The following IMI column names are legacy field names from our migration from BePress into Islandora 7. </p>
 <table>
 <h2>A's</h2>
+	<th>
 	<tr>	
 		<li><a href="#abstract">abstract</a></li>
 		<li><a href="#abstract_format">abstract_format</a></li>
@@ -31,6 +32,12 @@
 		<li><a href="#removed">author#_suffix</a></li>
 		<li><a href="#authors">authors</a></li>
 	</tr>
+	</th>
+	<th>
+	<tr>
+		<li>not done</li>
+	</tr>
+	</th>
 <h2>B's</h2>	
 	<tr>	
 		<li><a href="#removed">bp_categories</a></li>
