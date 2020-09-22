@@ -19,17 +19,20 @@
 <table>
 <h2>A's</h2>
 	<tr>	
-		<li><a href="#abstract">abstract</a></li>
-		<li><a href="#abstract_format">abstract_format</a></li>
-		<li><a href="#access_condition">access_condition</a></li>
-		<li><a href="#removed">accession_number</a></li>
-		<li><a href="#advisor1">advisor1</a></li>	
-		<li><a href="#removed">attach_additional_files</a></li>
-		<li><a href="#removed">author#_fname</a></li>
-		<li><a href="#removed">author#_lname</a></li>
-		<li><a href="#removed">author#_mname</a></li>
-		<li><a href="#removed">author#_suffix</a></li>
-		<li><a href="#authors">authors</a></li>
+		<td><a href="#abstract">abstract</a></td>
+		<td><a href="#abstract_format">abstract_format</a></td>
+		<td><a href="#access_condition">access_condition</a></td>
+		<td><a href="#removed">accession_number</a></td>
+		<td><a href="#advisor1">advisor1</a></td>	
+		<td><a href="#removed">attach_additional_files</a></dt>
+		<dt><a href="#removed">author#_fname</a></dt>
+		<dt><a href="#removed">author#_lname</a></dt>
+		<dt><a href="#removed">author#_mname</a></dt>
+		<dt><a href="#removed">author#_suffix</a></dt>
+		<dt><a href="#authors">authors</a></dt>
+	</tr>
+	<tr>
+		<dt>not done</dt>
 	</tr>
 <h2>B's</h2>	
 	<tr>	
