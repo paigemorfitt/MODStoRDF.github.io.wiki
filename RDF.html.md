@@ -65,7 +65,7 @@
         <th><a href="#department">schema:department</a></th>
 	</tr>
 	<tr>
-		<th>schema:genre</th>
+		<th><a href="#genre">schema:genre</a></th>
         <th>schema:license</th>
 	</tr>
    </tr>
@@ -338,5 +338,28 @@
 <p><a href="#top">top</a></p>
 
 <p>Updated:7/29/2020</p>
+
+<table style="width:100%">
+
+<h1 id="department">schema:genre</h1>
+	<tr>
+		<th>Definition</th>
+		<th>Genre of the creative work, broadcast channel or group.</th>
+	</tr>
+	<tr>
+		<th>Label</th>
+		<th>N/A</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>/rdf:RDF/rdf:Description/schema:genre</th>
+	</tr>
+	<tr>
+		<th>IMI Column</th>
+		<th>genre</th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+<p>Updated:9/22/2020</p>
 </body>
 </html>
