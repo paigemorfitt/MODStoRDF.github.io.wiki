@@ -25,7 +25,7 @@
    </tr>
    <tr>
 		<th>date</th>
-		<th>extent</th>
+		<th><a href="#extent">extent</a></th>
 		<th><a href="#identifier">identifier</a></th>
 		<th>isPartOf</th>
    </tr>
@@ -124,6 +124,31 @@
 <p><a href="#top">top</a></p>
 
 <p>Updated:7/17/2020</p>
+<table style="width:100%">
+<h1 id="extent">dc:extent</h1>
+	<tr>
+		<th>Definition</th>
+		<th>The size or duration of the resource..</th>
+	</tr>
+	<tr>
+		<th>Domain</th>
+		<th>N/A</th>
+	</tr>
+	<tr>
+		<th>Range</th>
+		<th>SizeOrDuration</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>//mods/physicalDescription/extent</th>
+	</tr>
+	<tr>
+		<th>IMI Column</th>
+		<th>extent</th>
+	</tr>
+</table>
+<p>Updated:9/22/2020</p>
+
 
 <table style="width:100%">
 <h1 id="identifier">dc:identifier</h1>
