@@ -16,7 +16,7 @@
     <tr>
         <th><a href="#abstract">abstract</a></th>
         <th><a href="#accessCondition">accessCondition</a></th>
-        <th>genre</th>
+        <th><a href="genre">genre</a></th>
         <th><a href="#identifier">identifier</a></th>
    </tr>
    <tr>
@@ -141,7 +141,52 @@
 	</tr>
 </table>
 <p><a href="#top">top</a></p>
-<p>Updated:7/14/2020</p>
+
+<table style="width:100%">
+<h1><id="accessCondition">genre</id></h1>
+	<tr>
+		<th>Definition</th>
+		<th>A term or terms that designate a category characterizing a particular style, form, or content, such as artistic, musical, literary composition, etc.</th>
+	</tr>
+	<tr>
+		<th>Attributes</th>
+		<th> authority; valueURI; authorityURI, lang; xml:lang; script; transliteration; altRepGroup; usage; displayLabel; type</th>
+	</tr>
+	<tr>
+		<th>Subelements</th>
+		<th>N/A</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>
+             <ul>
+                <li>/mods/genre/@authority="lctgm"</li>
+                <li>/mods/genre</li>
+            </ul>
+		</th>
+	</tr>
+	<tr>
+		<th>SOLR</th>
+		<th>
+            <ul>
+				<li>mods_genre_authority_lctgm_ms</li>
+                <li>mods_genre_authority_marcgt_ms</li>
+                <li>mods_genre_ms</li>
+            </ul>
+        </th>
+	</tr>
+	<tr>
+		<th>IMI Colum</th>
+		<th>
+            <ul>
+				<li>genre</li>
+            </ul>
+        </th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+
+<p>Updated:9/22/2020</p>
 <table style="width:100%">
 <h1><id="identifier">identifier</id></h1>
 	<tr>
@@ -252,7 +297,6 @@ XPath:</th>
 		<th>
 			<ul>
 				<li>/mods/location/physicalLocation</li>
-				<li>
 			</ul>
 		</th>
 	</tr>
