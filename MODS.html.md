@@ -21,7 +21,7 @@
    </tr>
    <tr>
 		<th>language</th>
-		<th>location</th>
+		<th><a href="#location">location</a></th>
 		<th>name</th>
 		<th>note</th>
    </tr>
@@ -199,6 +199,83 @@
 </table>
 <p><a href="#top">top</a></p>
 <p>Updated:7/28/2020</p>
+
+<table style="width:100%">
+<h1><id="originInfo">location</id></h1>
+	<tr>
+		<th>Definition: </th>
+		<th>Identifies the institution or repository holding the resource, the physical location of the resource, and/or the electronic location in the form of the digital resource in the form of a URL.</th>
+	</tr>
+	<tr>
+		<th>Attributes: </th>
+		<th>lang; xml:lang; script; transliteration; altRepGroup; displayLabel</th>
+	</tr>
+	<tr>
+		<th>Subelements</th>
+		<th><a href="#physicalLocation">physicalLocation</a>; shelfLocator; url; holdingSimple; holdingExternal
+XPath:</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>
+			<ul>
+				<li>mods/location/@displayLabel="Campus Location"</li>
+				<li>mods/location</li>
+			<ul>
+		</th>
+	</tr>
+	<tr>
+		<th>SOLR</th>
+		<th>
+			<ul>
+				<li>mods_location_displayLabel-ms</li>
+			</ul>
+        </th>
+	</tr>
+</table>
+<table>
+<h2><id="physicalLocation">physicalLocation</id></h2>
+	<tr>
+		<th>Definition: </th>
+		<th>The institution or repository that holds the resource or where it is available</th>
+	</tr>
+	<tr>
+		<th>Attributes: </th>
+		<th>authority; authorityURI; valueURI; lang; xml:lang; script; transliteration; xlink:href; displayLabel; type</th>
+	</tr>
+	<tr>
+		<th>Subelements</th>
+		<th>N/A</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>
+			<ul>
+				<li>/mods/location/physicalLocation</li>
+				<li>
+			</ul>
+		</th>
+	</tr>
+	<tr>
+		<th>SOLR</th>
+		<th>
+		<ul>
+			<li>mods_location_physicalLocation_ms</li>
+		</ul>
+        </th>
+	</tr>
+	<tr>
+		<th>IMI Colum</th>
+		<th>
+			<ul>
+				<li>campus_location</li>
+			</ul>
+        </th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+<p>Updated:9/22/2020</p>
+
 
 <table style="width:100%">
 <h1><id="originInfo">originInfo</id></h1>
