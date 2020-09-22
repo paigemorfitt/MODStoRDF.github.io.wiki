@@ -61,9 +61,13 @@
 <table>
     <tr>
         <th><a href="#">schema:availabilityStarts</a></th>
+		<th><a href="#">schema:contentLocation</a></th>
         <th><a href="#department">schema:department</a></th>
-        <th>schema:genre</th>
+	</tr>
+	<tr>
+		<th>schema:genre</th>
         <th>schema:license</th>
+	</tr>
    </tr>
 </table>
 
@@ -175,7 +179,7 @@
 <h1 id="P60496">rdau:P60496</h1>
 	<tr>
 		<th>Definition</th>
-		<th>Relates a resource to limitations placed on access to a resource <a href="http://www.rdaregistry.info/Elements/u/#P60496">(reference)</a><</th>
+		<th>Relates a resource to limitations placed on access to a resource</th>
 	</tr>
 	<tr>
 		<th>Label: </th>
@@ -261,6 +265,31 @@
 <p><a href="#top">top</a></p>
 
 <p>Updated:7/23/2020</p>
+<table style="width:100%">
+
+<h1 id="department">schema:contentLocation</h1>
+	<tr>
+		<th>Definition</th>
+		<th>The location depicted or described in the content. For example, the location in a photograph or painting.
+	</tr>
+	<tr>
+		<th>Label</th>
+		<th>N/A</th>
+	</tr>
+	<tr>
+		<th>XPath</th>
+		<th>/rdf:RDF/rdf:Description/schema:contentLocation</th>
+	</tr>
+	<tr>
+		<th>IMI Column</th>
+		<th>campus_location</th>
+	</tr>
+</table>
+<p><a href="#top">top</a></p>
+
+<p>Updated: 9/22/2020</p>
+
+
 <table style="width:100%">
 
 <h1 id="department">schema:department</h1>
