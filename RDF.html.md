@@ -61,7 +61,7 @@
 <table>
     <tr>
         <th><a href="#">schema:availabilityStarts</a></th>
-		<th><a href="#">schema:contentLocation</a></th>
+		<th><a href="#contentLocation">schema:contentLocation</a></th>
         <th><a href="#department">schema:department</a></th>
 	</tr>
 	<tr>
