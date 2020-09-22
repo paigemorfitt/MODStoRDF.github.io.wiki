@@ -87,7 +87,7 @@
   <tr>
     <td><a href="extent.html">extent**</a></td>
     <td><a href="mods.physicalDescription-extent.html">physicalDescription/extent</a></td>
-    <td>dc:extent</td>
+    <td><a href="rdf.extent.html">dc:extent</a></td>
   </tr>
     <tr>
     <td><a href="funding_source.html">funding_source</a></td>
