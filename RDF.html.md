@@ -267,7 +267,7 @@
 <p>Updated:7/23/2020</p>
 <table style="width:100%">
 
-<h1 id="department">schema:contentLocation</h1>
+<h1 id="contentLocation">schema:contentLocation</h1>
 	<tr>
 		<th>Definition</th>
 		<th>The location depicted or described in the content. For example, the location in a photograph or painting.
