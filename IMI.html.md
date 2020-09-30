@@ -55,6 +55,7 @@
 		<li><a href="#contributors">contributors</a></li>
 		<li><a href="#removed">copyright_notes</a> - removed</li>
 		<li><a href="#removed">costume_design</a> - removed</li>
+		<li><a href="#removed">cover_image_url</a> - removed</li>
 		<li><a href="#removed">coverage_spatial</a> - removed</li>		
 		<li><a href="#removed">create_openurl	</a> - removed</li>
 		<li><a href="#removed">cultural_affiliation</a> - removed</li>
@@ -119,7 +120,7 @@
 		<li><a href="#mods_date_created_keydate">mods_date_created_keydate</a></li>
 		<li><a href="#mods_display_date">mods_display_date</a></li>
 		<li><a href="#removed">multimedia_format</a> - removed</li>
-		<li><a href="#removed">multimedia_url</a> - removed</li>>
+		<li><a href="#removed">multimedia_url</a> - removed</li>
 		<li><a href="#">native_filename	</a> (not finished)</li>		
 		<li><a href="#removed">native_filesize</a> - removed</li>
 		<li><a href="#nonenglish_title">nonenglish_title</a></li>
@@ -142,10 +143,10 @@
 		<li><a href="#removed">playwright</a> - removed</li>
 		<li><a href="#removed">preview_image</a> - removed</li>
 		<li><a href="#removed">previous_versions</a> - removed</li>
-		<li><a href="#">production</a> (not finished)</li>
-		<li><a href="#">production_decades</a> (not finished)</li>		
+		<li><a href="#">production</a> - removed </li>
+		<li><a href="#">production_decades</a> - removed</li>		
 		<li><a href="#">production_info	</a>(not finished)</li>
-		<li><a href="#">production_year	</a>(not finished)</li>
+		<li><a href="#">production_year	</a> - removed</li>
 		<li><a href="#removed">props_design</a> - removed</li>
 		<li><a href="#removed">provenance</a></ - removed</li>
 		<li><a href="#removed">publication_date	</a> - removed</li>		
@@ -899,7 +900,7 @@
 </dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>9/21/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>9/30/2020</p>
 </dl>
 <p><a href="#top">top</a></p>
 </html>
