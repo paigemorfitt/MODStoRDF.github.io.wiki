@@ -27,7 +27,7 @@
  </table>
   
 </table>
-<p>This is an explination of metadata that is in Arminda; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF, fields that have been through the review process for Scholarship, Archives and Theses collections. Offices & Programs, and Newspapers have not been reviewed as of 8/24/2020. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html">IMI to RDF</a> (both untested)</p>
+<p>This is an explination of metadata that is in Arminda; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF, fields that have been through the review process. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html">IMI to RDF</a> (both untested)</p>
 <table>
   <tr>
     <th>IMI Column</th>
@@ -36,12 +36,12 @@
   </tr>
   <tr>
     <td><a href="abstract.html">abstract</a> (not finished)</td>
-    <td> <a href="mods.abstract.html">abstract</a></td>
+    <td><a href="mods.abstract.html">abstract</a></td>
     <td><a href="rdf.abstract">dc:abstract </a>(under review)</td>
   </tr>
   <tr>
     <td><a href="abstract_format.html">abstract_format</a></td>
-    <td>abstract</td>
+    <td><a href="mods.abstract.html">abstract</a></td>
     <td>N/A</td>
    </tr>
    <tr>
@@ -85,6 +85,16 @@
     <td><a href="RDF.department.html">schema:department</a></td>
   </tr>
   <tr>
+    <td><a href="download_url.html">download_url</a></td>
+    <td><a href="mods.location-url.html">location/url</a></td>
+    <td><a href="RDF.url.html">schema:url</a></td>
+  </tr>
+  <tr>
+    <td><a href="embargo_date.html">embargo_date</a>(under review)</td>
+    <td><a href="mods.originInfo-dateValid.html">originInfo/dateValid</a></td>
+    <td><a href="rdf.availabilityStarts.html">schema:avalibilityStarts</a></td>
+  </tr>
+  <tr>
     <td><a href="extent.html">extent**</a></td>
     <td><a href="mods.physicalDescription-extent.html">physicalDescription/extent</a></td>
     <td><a href="rdf.extent.html">dc:extent</a></td>
@@ -103,11 +113,6 @@
     <td><a href="graduation_year.html">graduation_year*</a></td>
     <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
     <td>rdau:P60514</td>
-  </tr>
-    <tr>
-    <td>license_file</td>
-    <td>N/A</td>
-    <td>N/A</td>
   </tr>
   <tr>
     <td>issue</td>
@@ -145,11 +150,32 @@
     <td>rdau:P60324</td>
   </tr>
    <tr>
+    <td><a href="origin.html">origin</a></td>
+    <td><a href="mods.originInfo-place-placeTerm.html">originInfo/place/placeTerm</a></td>
+    <td>rdau:P60523</td>
+  </tr>
+  <tr>
+    <td><a href="production_info.html">production_info</a></td>
+    <td><a href="mods.abstract.html">abstract</a></td>
+    <td><a href="#">rdau:P60127</a></td>
+  </tr>
+   <tr>
+    <td><a href="provenance.html">provenance</a></td>
+    <td><a href="#">note</a></td>
+    <td><a href="#">rdau:P60583</a></td>
+  </tr>
+   <tr>
+    <td><a href="publisher.html">publisher</a></td>
+    <td><a href="mods.originInfo-publisher.html">originInfo/publisher</a></td>
+    <td><a href="RDF.relators-pbl.html">relators:pbl</a></td>
+  </tr> 
+  
+   <tr>
     <td><a href="rights.html">rights*</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
     <td>dc:rights</td>
   </tr>
-     <tr>
+  <tr>
     <td><a href="publisher.html">publisher</a></td>
     <td><a href="mods.originInfo-publisher.html">originInfo/publisher</a></td>
     <td><a href="RDF.relators-pbl.html">relators:pbl</a></td>
@@ -158,6 +184,11 @@
     <td><a href="rights_statement.html">rights_statement</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
     <td>schema:license</td>
+  </tr>
+  <tr>
+    <td><a href="#">source</a></td>
+    <td>relatedItem/part/text</td>
+    <td>dc:source</td>
   </tr>
   <tr>
     <td><a href="title.html">title</a></td>
@@ -172,7 +203,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>9/22/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/01/2020</p>
 </dl>
 </body>
 </html>
