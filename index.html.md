@@ -122,8 +122,8 @@
   </tr>
     <tr>
     <td><a href="keywords.html">keywords</a></td>
-    <td><a href="">subject/topic</a></td>
-    <td><a href="">dc:subject</a></td>
+    <td><a href="mods.subject.topic.html">subject/topic</a></td>
+    <td><a href="rdf.subject.html">dc:subject</a></td>
   </tr>
     <tr>
     <td><a href="language.html">language</a></td>
