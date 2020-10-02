@@ -142,8 +142,8 @@
   </tr>
     <tr>
     <td><a href="nonenglish_title.html">nonenglish_title*</a></td>
-    <td><a href="">titleInfo/title</a></td>
-    <td><a href="">dc:alternative</a></td>
+    <td><a href="mods.titleInfo.title.html">titleInfo/title</a></td>
+    <td><a href="rdf.alternative.html">dc:alternative</a></td>
   </tr>
     <tr>
     <td><a href="oai_harvester_date.html">oai_harvester_date*</a></td>
@@ -193,7 +193,7 @@
   </tr>
   <tr>
     <td><a href="title.html">title</a></td>
-    <td><a href="">titleInfo/title</a></td>
+    <td><a href="mods.titleInfo.title.html">titleInfo/title</a></td>
     <td><a href="">dc:title</a></td>
   </tr>
   <tr>
