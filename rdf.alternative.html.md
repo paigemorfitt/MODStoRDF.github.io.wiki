@@ -13,7 +13,7 @@
 
 
 
-<h1>[here]</h1>
+<h1>dc:alternative</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">Definition: </font></ins>An alternative name for the resource. <a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/alternative">(reference)</a></dd>
