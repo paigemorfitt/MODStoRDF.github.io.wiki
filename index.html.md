@@ -194,7 +194,7 @@
   <tr>
     <td><a href="title.html">title</a></td>
     <td><a href="mods.titleInfo.title.html">titleInfo/title</a></td>
-    <td><a href="">dc:title</a></td>
+    <td><a href="rdf.title.html">dc:title</a></td>
   </tr>
   <tr>
     <td><a href="work_type.html">work_type</a></td>
