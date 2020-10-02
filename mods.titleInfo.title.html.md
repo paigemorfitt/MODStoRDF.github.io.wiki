@@ -33,7 +33,6 @@
 		<li>/mods/titleInfo/@type="alternative"</li>
 		<li>/mods/recordInfo/titleInfo/title</li>
 		<li>/mods/titleInfo/title</li>
-		<li>/mods/titleInfo/title</li>
 	</ul>
   </dd>
   <dd><ins><font color="brown">SOLR:</font></ins>
