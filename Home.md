@@ -27,7 +27,8 @@
  </table>
   
 </table>
-<p>This is an explination of metadata that is in Arminda; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF, fields that have been through the review process. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html">IMI to RDF</a> (both untested)</p>
+<p>This is an explination of metadata that is in Arminda; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF, fields that have been through the review process. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html">IMI to RDF</a> (both untested).</p> 
+<p>See <a href="migration questions.html">Migration Questions</a> for fields that are "under review".</p>
 <table>
   <tr>
     <th>IMI Column</th>
@@ -35,7 +36,7 @@
     <th>RDF field</th>
   </tr>
   <tr>
-    <td><a href="abstract.html">abstract</a> (not finished)</td>
+    <td><a href="abstract.html">abstract</a></td>
     <td><a href="mods.abstract.html">abstract</a></td>
     <td><a href="rdf.abstract">dc:abstract </a>(under review)</td>
   </tr>
@@ -112,7 +113,7 @@
   <tr>
     <td><a href="graduation_year.html">graduation_year*</a></td>
     <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
-    <td>rdau:P60514</td>
+    <td><a href="rdf.rdau.p60514.html">rdau:P60514</td>
   </tr>
   <tr>
     <td>issue</td>
@@ -121,38 +122,38 @@
   </tr>
     <tr>
     <td><a href="keywords.html">keywords</a></td>
-    <td>subject/topic</td>
-    <td>dc:subject</td>
+    <td><a href="mods.subject.topic.html">subject/topic</a></td>
+    <td><a href="rdf.subject.html">dc:subject</a></td>
   </tr>
     <tr>
     <td><a href="language.html">language</a></td>
-    <td>language/languageTerm</td>
-    <td>dc:language</td>
+    <td><a href="mods.language.languageTerm.html">language/languageTerm</a></td>
+    <td><a href="rdf.language.html">dc:language</a></td>
   </tr>
   <tr>
     <td><a href="mods_date_created_keydate.html">mods_date_created_keydate*</a></td>
-    <td>originInfo/dateCreated</td>
-    <td>dc:created</td>
+    <td><a href="mods.originInfo-dateCreated.html">originInfo/dateCreated</a></td>
+    <td><a href="rdf.created.html">dc:created</a></td>
   </tr>
     <tr>
     <td><a href="mods_display_date.html">mods_display_date*</a></td>
     <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
-    <td>dc:date</td>
+    <td><a href="rdf.date.html">dc:date</a></td>
   </tr>
     <tr>
     <td><a href="nonenglish_title.html">nonenglish_title*</a></td>
-    <td>titleInfo/title</td>
-    <td>dc:alternative</td>
+    <td><a href="mods.titleInfo.title.html">titleInfo/title</a></td>
+    <td><a href="rdf.alternative.html">dc:alternative</a></td>
   </tr>
     <tr>
     <td><a href="oai_harvester_date.html">oai_harvester_date*</a></td>
     <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
-    <td>rdau:P60324</td>
+    <td><a href="">rdau:P60324</a></td>
   </tr>
    <tr>
     <td><a href="origin.html">origin</a></td>
     <td><a href="mods.originInfo-place-placeTerm.html">originInfo/place/placeTerm</a></td>
-    <td>rdau:P60523</td>
+    <td><a href="">rdau:P60523</a></td>
   </tr>
   <tr>
     <td><a href="production_info.html">production_info</a></td>
@@ -173,7 +174,7 @@
    <tr>
     <td><a href="rights.html">rights*</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
-    <td>dc:rights</td>
+    <td><a href="">dc:rights</a></td>
   </tr>
   <tr>
     <td><a href="publisher.html">publisher</a></td>
@@ -183,22 +184,22 @@
    <tr>
     <td><a href="rights_statement.html">rights_statement</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
-    <td>schema:license</td>
+    <td><a href="">schema:license</a></td>
   </tr>
   <tr>
     <td><a href="#">source</a></td>
-    <td>relatedItem/part/text</td>
-    <td>dc:source</td>
+    <td><a href="">relatedItem/part/text</a></td>
+    <td><a href="">dc:source</a></td>
   </tr>
   <tr>
     <td><a href="title.html">title</a></td>
-    <td>titleInfo/title</td>
-    <td>dc:title</td>
+    <td><a href="mods.titleInfo.title.html">titleInfo/title</a></td>
+    <td><a href="">dc:title</a></td>
   </tr>
   <tr>
     <td><a href="work_type.html">work_type</a></td>
-    <td>typeOfResource</td>
-    <td>dc:type</td>
+    <td><a href="">typeOfResource</a></td>
+    <td><a href="">dc:type</a></td>
   </tr>
 </table>
 <p>*Column to be renamed ; ** New column</p>
