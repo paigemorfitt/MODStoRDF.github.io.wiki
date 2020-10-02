@@ -127,8 +127,8 @@
   </tr>
     <tr>
     <td><a href="language.html">language</a></td>
-    <td><a href="">language/languageTerm</a></td>
-    <td><a href="">dc:language</a></td>
+    <td><a href="mods.language.languageTerm.html">language/languageTerm</a></td>
+    <td><a href="rdf.language.html">dc:language</a></td>
   </tr>
   <tr>
     <td><a href="mods_date_created_keydate.html">mods_date_created_keydate*</a></td>
