@@ -138,7 +138,7 @@
     <tr>
     <td><a href="mods_display_date.html">mods_display_date*</a></td>
     <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
-    <td><a href="">dc:date</a></td>
+    <td><a href="rdf.date.html">dc:date</a></td>
   </tr>
     <tr>
     <td><a href="nonenglish_title.html">nonenglish_title*</a></td>
