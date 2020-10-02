@@ -18,9 +18,8 @@
 	<p><i>Question date: </i>10/02/2020</p>
 </dt>
 <dt>
-	<li></li>
-	<p><i>Question date: </i>[here]</p>
+	<li>IMI/embargo_date : How do we store this information upon migration? How do we display a field that displays only for items under embargo, and remove once the embargo is expired?</li>
+	<p><i>Question date: </i>10/02/2020</p>
 </dt>
-
 </body>
 </html>
