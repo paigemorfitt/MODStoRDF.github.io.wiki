@@ -27,7 +27,8 @@
  </table>
   
 </table>
-<p>This is an explination of metadata that is in Arminda; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF, fields that have been through the review process. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html">IMI to RDF</a> (both untested)</p>
+<p>This is an explination of metadata that is in Arminda; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF, fields that have been through the review process. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html">IMI to RDF</a> (both untested).</p> 
+<p>See <a href="migration questions.html">Migration Questions</a> for fields that are "under review".</p>
 <table>
   <tr>
     <th>IMI Column</th>
@@ -35,7 +36,7 @@
     <th>RDF field</th>
   </tr>
   <tr>
-    <td><a href="abstract.html">abstract</a> (not finished)</td>
+    <td><a href="abstract.html">abstract</a></td>
     <td><a href="mods.abstract.html">abstract</a></td>
     <td><a href="rdf.abstract">dc:abstract </a>(under review)</td>
   </tr>
