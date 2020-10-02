@@ -132,8 +132,8 @@
   </tr>
   <tr>
     <td><a href="mods_date_created_keydate.html">mods_date_created_keydate*</a></td>
-    <td><a href="">originInfo/dateCreated</a></td>
-    <td><a href="">dc:created</a></td>
+    <td><a href="mods.originInfo-dateCreated.html">originInfo/dateCreated</a></td>
+    <td><a href="rdf.created.html">dc:created</a></td>
   </tr>
     <tr>
     <td><a href="mods_display_date.html">mods_display_date*</a></td>
