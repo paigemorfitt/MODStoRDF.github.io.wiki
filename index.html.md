@@ -153,7 +153,7 @@
    <tr>
     <td><a href="origin.html">origin</a></td>
     <td><a href="mods.originInfo-place-placeTerm.html">originInfo/place/placeTerm</a></td>
-    <td><a href="">rdau:P60523</a></td>
+    <td><a href="rdf.p60523.html">rdau:P60523</a></td>
   </tr>
   <tr>
     <td><a href="production_info.html">production_info</a></td>
