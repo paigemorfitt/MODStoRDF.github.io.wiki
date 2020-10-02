@@ -22,11 +22,6 @@
   <dd><ins><font color="brown">Range: </font></ins> URL</dd>
   <dd><ins><font color="brown">XPath:</font></ins>
 	<ul>
-		<li>[here]</li>
-	</ul>
-  </dd>
-  <dd><ins><font color="brown">XPath:</font></ins>
-	<ul>
 		<li>/rdf:RDF/rdf:Description/schema:url</li>
 	</ul>
   </dd>
