@@ -28,7 +28,7 @@
   </dd>
   <dd><ins><font color="brown">IMI Columns: </font></ins>
 	<ul>
-		<li>rights</li>
+		<li>rights_statement</li>
 		</ul>
 	</dd>
 	<p><font color="red"><i>Last Updated: </i></font>10/05/2020</p>
