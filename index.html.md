@@ -174,17 +174,11 @@
    <tr>
     <td><a href="rights.html">rights*</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
-    <td><a href="rdf.rights.html">dc:rights</a></td>
+    <td><a href="rdf.accessibilityControl.html">schema:accessibilityControl</a></td>
   </tr>
-  <tr>
-    <td><a href="publisher.html">publisher</a></td>
-    <td><a href="mods.originInfo-publisher.html">originInfo/publisher</a></td>
-    <td><a href="RDF.relators-pbl.html">relators:pbl</a></td>
-  </tr>
-   <tr>
     <td><a href="rights_statement.html">rights_statement</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
-    <td><a href="">schema:license</a></td>
+    <td><a href="rdf.rights.html">dc:rights</a></td>
   </tr>
   <tr>
     <td><a href="#">source</a></td>
@@ -204,7 +198,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/01/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/05/2020</p>
 </dl>
 </body>
 </html>
