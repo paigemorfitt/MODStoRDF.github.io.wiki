@@ -181,9 +181,9 @@
     <td><a href="rdf.rights.html">dc:rights</a></td>
   </tr>
   <tr>
-    <td><a href="#">source</a></td>
-    <td><a href="">relatedItem/part/text</a></td>
-    <td><a href="">dc:source</a></td>
+    <td><a href="source.html">source</a></td>
+    <td><a href="mods.relatedItem.html">relatedItem/part/text</a></td>
+    <td><a href="rdf.dc-source.html">dc:source</a></td>
   </tr>
   <tr>
     <td><a href="title.html">title</a></td>
