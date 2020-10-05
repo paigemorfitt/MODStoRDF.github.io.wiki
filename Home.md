@@ -148,22 +148,22 @@
     <tr>
     <td><a href="oai_harvester_date.html">oai_harvester_date*</a></td>
     <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
-    <td><a href="">rdau:P60324</a></td>
+    <td><a href="rdf.p60324.html">rdau:P60324</a></td>
   </tr>
    <tr>
     <td><a href="origin.html">origin</a></td>
     <td><a href="mods.originInfo-place-placeTerm.html">originInfo/place/placeTerm</a></td>
-    <td><a href="">rdau:P60523</a></td>
+    <td><a href="rdf.p60523.html">rdau:P60523</a></td>
   </tr>
   <tr>
     <td><a href="production_info.html">production_info</a></td>
     <td><a href="mods.abstract.html">abstract</a></td>
-    <td><a href="#">rdau:P60127</a></td>
+    <td><a href="rdf.p60127.html">rdau:P60127</a></td>
   </tr>
    <tr>
     <td><a href="provenance.html">provenance</a></td>
-    <td><a href="#">note</a></td>
-    <td><a href="#">rdau:P60583</a></td>
+    <td><a href="mods.note.html">note</a></td>
+    <td><a href="rdf.p60583.html">rdau:P60583</a></td>
   </tr>
    <tr>
     <td><a href="publisher.html">publisher</a></td>
@@ -194,7 +194,7 @@
   <tr>
     <td><a href="title.html">title</a></td>
     <td><a href="mods.titleInfo.title.html">titleInfo/title</a></td>
-    <td><a href="">dc:title</a></td>
+    <td><a href="rdf.title.html">dc:title</a></td>
   </tr>
   <tr>
     <td><a href="work_type.html">work_type</a></td>
