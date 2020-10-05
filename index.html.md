@@ -174,7 +174,7 @@
    <tr>
     <td><a href="rights.html">rights*</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
-    <td><a href="">dc:rights</a></td>
+    <td><a href="rdf.rights.html">dc:rights</a></td>
   </tr>
   <tr>
     <td><a href="publisher.html">publisher</a></td>
