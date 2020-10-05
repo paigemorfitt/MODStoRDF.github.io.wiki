@@ -158,7 +158,7 @@
   <tr>
     <td><a href="production_info.html">production_info</a></td>
     <td><a href="mods.abstract.html">abstract</a></td>
-    <td><a href="#">rdau:P60127</a></td>
+    <td><a href="rdf.p60127.html">rdau:P60127</a></td>
   </tr>
    <tr>
     <td><a href="provenance.html">provenance</a></td>
