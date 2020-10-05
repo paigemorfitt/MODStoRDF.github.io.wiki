@@ -162,8 +162,8 @@
   </tr>
    <tr>
     <td><a href="provenance.html">provenance</a></td>
-    <td><a href="#">note</a></td>
-    <td><a href="#">rdau:P60583</a></td>
+    <td><a href="mods.note.html">note</a></td>
+    <td><a href="rdf.p60583.html">rdau:P60583</a></td>
   </tr>
    <tr>
     <td><a href="publisher.html">publisher</a></td>
