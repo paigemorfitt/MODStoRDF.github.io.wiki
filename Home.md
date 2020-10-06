@@ -116,7 +116,7 @@
     <td><a href="rdf.rdau.p60514.html">rdau:P60514</td>
   </tr>
   <tr>
-    <td>issue</td>
+    <td>issue (under review)</td>
     <td>relatedItem/note</td>
     <td>dc:isPartOf</td>
   </tr>
@@ -198,7 +198,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/05/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/06/2020</p>
 </dl>
 </body>
 </html>
