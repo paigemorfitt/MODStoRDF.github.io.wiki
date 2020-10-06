@@ -192,8 +192,8 @@
   </tr>
   <tr>
     <td><a href="work_type.html">work_type</a></td>
-    <td><a href="">typeOfResource</a></td>
-    <td><a href="">dc:type</a></td>
+    <td><a href="mods.typeOfResource.html">typeOfResource</a></td>
+    <td><a href="rdf.type.html">dc:type</a></td>
   </tr>
 </table>
 <p>*Column to be renamed ; ** New column</p>
