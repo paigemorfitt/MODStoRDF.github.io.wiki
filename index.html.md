@@ -66,6 +66,11 @@
     <td><a href="rdf.contentLocation.html">schema:contentLocation</a></td>
   </tr>
   <tr>
+    <td><a href="cmodel.html">cmodel</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
     <td><a href="conference_year.html">conference_year*</a></td>
     <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
     <td><a href="rdf.rdau.p60526.html">rdau:P60526</a></td>
@@ -116,7 +121,7 @@
     <td><a href="rdf.rdau.p60514.html">rdau:P60514</td>
   </tr>
   <tr>
-    <td>issue (under review)</td>
+    <td>issue* (under review)</td>
     <td>relatedItem/note</td>
     <td>dc:isPartOf</td>
   </tr>
@@ -198,7 +203,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/06/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/07/2020</p>
 </dl>
 </body>
 </html>
