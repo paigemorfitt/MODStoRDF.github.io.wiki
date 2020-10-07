@@ -20,7 +20,7 @@
 <h2>A's</h2>
 	<tr>	
 		<li><a href="#abstract">abstract</a></li>
-		<li><a href="#abstract_format">abstract_format</a></li>
+		<li><a href="#abstract_format">abstract_format</a> - removed</li>
 		<li><a href="#access_condition">access_condition</a></li>
 		<li><a href="#removed">accession_number</a> - removed</li>
 		<li><a href="#advisor1">advisor1</a></li>	
