@@ -86,7 +86,7 @@
 		<li><a href="#removed">file_list</a> - removed</li>
 		<li><a href="#removed">file_name_id</a> - removed</li>
 		<li><a href="#removed">format</a> - removed</li>
-		<li><a href="#">front_end_url</a> - removed</li>
+		<li><a href="#removed">front_end_url</a> - removed</li>
 		<li><a href="#funding_sources">funding_sources	</a></li>
 	</tr>		
 <h2>G's, H's and I's</h2>
@@ -121,7 +121,7 @@
 		<li><a href="#mods_display_date">mods_display_date</a></li>
 		<li><a href="#removed">multimedia_format</a> - removed</li>
 		<li><a href="#removed">multimedia_url</a> - removed</li>
-		<li><a href="#">native_filename	</a> (not finished)</li>		
+		<li><a href="#">native_filename	</a> - removed</li>		
 		<li><a href="#removed">native_filesize</a> - removed</li>
 		<li><a href="#nonenglish_title">nonenglish_title</a></li>
 		<li><a href="#removed">number_artifacts</a> - removed</li>
