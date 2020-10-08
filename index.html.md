@@ -125,11 +125,17 @@
     <td><a href="mods.subject.topic.html">subject/topic</a></td>
     <td><a href="rdf.subject.html">dc:subject</a></td>
   </tr>
-    <tr>
+   <tr>
     <td><a href="language.html">language</a></td>
     <td><a href="mods.language.languageTerm.html">language/languageTerm</a></td>
     <td><a href="rdf.language.html">dc:language</a></td>
   </tr>
+    <tr>
+    <td><a href="line_num.html">line_num</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>
+  <tr>  
   <tr>
     <td><a href="mods_date_created_keydate.html">mods_date_created_keydate*</a></td>
     <td><a href="mods.originInfo-dateCreated.html">originInfo/dateCreated</a></td>
@@ -198,7 +204,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/07/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/08/2020</p>
 </dl>
 </body>
 </html>
