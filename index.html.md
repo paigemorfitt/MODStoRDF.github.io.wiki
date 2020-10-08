@@ -151,15 +151,25 @@
     <td><a href="mods.titleInfo.title.html">titleInfo/title</a></td>
     <td><a href="rdf.alternative.html">dc:alternative</a></td>
   </tr>
-    <tr>
+   <tr>
     <td><a href="oai_harvester_date.html">oai_harvester_date*</a></td>
     <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
     <td><a href="rdf.p60324.html">rdau:P60324</a></td>
   </tr>
    <tr>
+    <td><a href="obj_file.html">obj_file</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>  
+   <tr>
     <td><a href="origin.html">origin</a></td>
     <td><a href="mods.originInfo-place-placeTerm.html">originInfo/place/placeTerm</a></td>
     <td><a href="rdf.p60523.html">rdau:P60523</a></td>
+  </tr>
+   <tr>
+    <td><a href="parent.html">parent</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td><a href="production_info.html">production_info</a></td>
