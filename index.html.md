@@ -177,6 +177,11 @@
     <td><a href="rdf.p60919.html">rdau:P60919</a></td>
   </tr>
   <tr>
+    <td><a href="pid.html">PID</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
     <td><a href="production_info.html">production_info</a></td>
     <td><a href="mods.abstract.html">abstract</a></td>
     <td><a href="rdf.p60127.html">rdau:P60127</a></td>
@@ -191,7 +196,6 @@
     <td><a href="mods.originInfo-publisher.html">originInfo/publisher</a></td>
     <td><a href="RDF.relators-pbl.html">relators:pbl</a></td>
   </tr> 
-  
    <tr>
     <td><a href="rights.html">rights*</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
