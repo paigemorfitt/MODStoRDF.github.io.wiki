@@ -149,6 +149,7 @@
 		<li><a href="#">production_year	</a> - removed</li>
 		<li><a href="#removed">props_design</a> - removed</li>
 		<li><a href="#removed">provenance</a></ - removed</li>
+		<li><a href="#removed">pub_season	</a> - removed</li>
 		<li><a href="#removed">publication_date	</a> - removed</li>		
 		<li><a href="#publisher">publisher</a></li>
 	</tr>
