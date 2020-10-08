@@ -166,10 +166,15 @@
     <td><a href="mods.originInfo-place-placeTerm.html">originInfo/place/placeTerm</a></td>
     <td><a href="rdf.p60523.html">rdau:P60523</a></td>
   </tr>
-   <tr>
+  <tr>
     <td><a href="parent.html">parent</a></td>
     <td>N/A</td>
     <td>N/A</td>
+  </tr>
+   <tr>
+    <td><a href="permanent_url.html">permanent_url</a></td>
+    <td><a href="MODS.identifier.html">identifier</a></td>
+    <td><a href="rdf.p60919.html">rdau:P60919</a></td>
   </tr>
   <tr>
     <td><a href="production_info.html">production_info</a></td>
