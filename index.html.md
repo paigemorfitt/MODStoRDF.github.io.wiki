@@ -140,7 +140,12 @@
     <td><a href="mods.language.languageTerm.html">language/languageTerm</a></td>
     <td><a href="rdf.language.html">dc:language</a></td>
   </tr>
-    <tr>
+  <tr>
+    <td><a href="license_file.html">license_file</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
     <td><a href="line_num.html">line_num</a></td>
     <td>N/A</td>
     <td>N/A</td>
