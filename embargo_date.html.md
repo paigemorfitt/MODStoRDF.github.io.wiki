@@ -16,22 +16,22 @@
 <h1>embargo_date</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">ARMINDA Use:</font></ins>[here]</dd>
-  <dd><ins><font color="brown">Obligation:</font></ins> [here]</dd>
-  <dd><ins><font color="brown">Repeatable:</font></ins> [here]</dd>
-  <dd><ins><font color="brown">Public Field:</font></ins>[here]</dd>
+  <dd><ins><font color="brown">ARMINDA Use:</font></ins>Date of which item is released for public viewing. </dd>
+  <dd><ins><font color="brown">Obligation:</font></ins> Required, if applicable</dd>
+  <dd><ins><font color="brown">Repeatable:</font></ins> No</dd>
+  <dd><ins><font color="brown">Public Field:</font></ins>Yes</dd>
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
 	<ul>
-		<li>[here]</li>
+		<li>DateFormattingGuidelinesARMINDA</li>
 	</ul>
   </dd>
-  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>[here]</dd>
+  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>EDTF</dd>
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
-		<li>[here]</li>
+		<li>name will not change in order to allow this field to stand out from other date fields</li>
 		</ul>
 	</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>[here]</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>N/A</dd>
 </dl>
 <dl>
 <dl>
@@ -58,7 +58,7 @@
 </dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/02/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/09/2020</p>
 </dl>
 
 </body>
