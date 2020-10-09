@@ -14,7 +14,7 @@
   </tr>
 <table>
 
- <h1>Arminda MODS information page</h1> 
+ <h1>Arminda information page</h1> 
   
 <p>Collections in Arminda.</p>
    <tr>
@@ -50,13 +50,23 @@
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="rdf.relators-ths.html">relators:ths</a></td>
   </tr>
-     <tr>
+   <tr>
     <td><a href="authors.html">authors*</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="rdf.relators-aut.html">relators:aut</a></td>
   </tr>
+   <tr>
+    <td><a href="box.html">box</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>
   <tr>
     <td><a href="campus_location.html">campus_location</a></td>
+    <td><a href="mods.originInfo-place-placeTerm.html">originInfo/place/placeTerm</a></td>
+    <td><a href="rdf.contentLocation.html">schema:contentLocation</a></td>
+  </tr>
+  <tr>
+    <td><a href="city.html">city</a></td>
     <td><a href="mods.location-physicalLocation.html">location/physicalLocation</a></td>
     <td><a href="rdf.contentLocation.html">schema:contentLocation</a></td>
   </tr>
@@ -223,7 +233,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/08/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/09/2020</p>
 </dl>
 </body>
 </html>
