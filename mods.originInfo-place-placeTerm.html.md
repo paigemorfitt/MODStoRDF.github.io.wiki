@@ -33,13 +33,14 @@
   <dd><ins><font color="brown">Subelements: </font></ins> N/A</dd>
   <dd><ins><font color="brown">XPath:</font></ins>
 	<ul>
-		<li>[here]</li>
+		<li>/mods/originInfo/place/placeTerm</li>
+		<li>/mods/originInfo/@displayLabel="City"</li>
 	</ul>
   </dd>
   <dd><ins><font color="brown">SOLR:</font></ins>
 	<ul>
-		<li>/mods/originInfo/place/placeTerm</li>
-		<li>/mods/originInfo/@displayLabel="City"</li>
+		<li>mods_originInfo_place_placeTerm_ms</li>
+		<li>mods_originInfo_place_placeTerm_text_ms</li>
 	</ul>
   </dd>
   <dd><ins><font color="brown">IMI Columns: </font></ins>
