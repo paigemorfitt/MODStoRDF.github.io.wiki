@@ -177,6 +177,11 @@
     <td><a href="rdf.p60523.html">rdau:P60523</a></td>
   </tr>
   <tr>
+    <td><a href="pages.html">pages</a></td>
+    <td><a href="mods.part-extent-total.html">part/extent/total</a></td>
+    <td><a href="rdau.p60550.html">rdau:P60550</a></td>
+  </tr>
+  <tr>
     <td><a href="parent.html">parent</a></td>
     <td>N/A</td>
     <td>N/A</td>
