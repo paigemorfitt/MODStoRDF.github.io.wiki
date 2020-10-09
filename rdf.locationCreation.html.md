@@ -29,10 +29,11 @@
   </dd>
   <dd><ins><font color="brown">IMI Columns: </font></ins>
 	<ul>
-		<li>N/A</li>
+		<li>N/A*</li>
 		</ul>
 	</dd>
 	<p><font color="red"><i>Last Updated: </i></font>10/09/2020</p>
+	<p>Collection that utilized this does not have an IMI for this field. Field is generated in TWIG template</p>
 </dl>
 
 </body>
