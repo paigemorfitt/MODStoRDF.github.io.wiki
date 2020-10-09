@@ -66,8 +66,8 @@
     <td><a href="rdf.contentLocation.html">schema:contentLocation</a></td>
   </tr>
   <tr>
-    <td><a href="city.html">city</a></td>
-    <td><a href="mods.location-physicalLocation.html">location/physicalLocation</a></td>
+    <td><a href="city.html">cit*</a></td>
+    <td><a href="mods.location-place-placeTerm.html">originInf/place/placeTerm</a></td>
     <td><a href="rdf.locationCreation.html">schema:locationCreation</a></td>
   </tr>
   <tr>
