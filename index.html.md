@@ -226,6 +226,11 @@
     <td><a href="rdf.rights.html">dc:rights</a></td>
   </tr>
   <tr>
+    <td><a href="seq_number.html">seq_number</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
     <td><a href="source.html">source</a></td>
     <td><a href="mods.relatedItem.html">relatedItem/part/text</a></td>
     <td><a href="rdf.dc-source.html">dc:source</a></td>
@@ -243,7 +248,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/09/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/12/2020</p>
 </dl>
 </body>
 </html>
