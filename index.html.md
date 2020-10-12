@@ -56,11 +56,6 @@
     <td><a href="rdf.relators-aut.html">relators:aut</a></td>
   </tr>
    <tr>
-    <td><a href="date-issued.html">date_issued</a></td>
-    <td><a href="mods.originInfo-dateIssued.html">originInfo/dateIssued</a></td>
-    <td><a href="rdf.valid.html">dc:valid</a></td>
-  </tr>
-   <tr>
     <td><a href="box.html">box</a></td>
     <td>N/A</td>
     <td>N/A</td>
@@ -94,6 +89,11 @@
     <td><a href="contributors.html">contributor</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="rdf.relators-ctb.html">relators:ctb</a></td>
+  </tr>
+   <tr>
+    <td><a href="date-issued.html">date_issued</a></td>
+    <td><a href="mods.originInfo-dateIssued.html">originInfo/dateIssued</a></td>
+    <td><a href="rdf.valid.html">dc:valid</a></td>
   </tr>
   <tr>
     <td><a href="department.html">department</a></td>
