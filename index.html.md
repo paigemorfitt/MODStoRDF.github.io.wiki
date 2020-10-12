@@ -241,6 +241,11 @@
     <td><a href="rdf.title.html">dc:title</a></td>
   </tr>
   <tr>
+    <td><a href="volume.html">volume</a></td>
+    <td><a href="mods.part-detail-number.html">part/detail/number</a></td>
+    <td><a href="rdf.volumeNumber.html">schema:volumeNumber</a></td>
+  </tr>
+  <tr>
     <td><a href="work_type.html">work_type</a></td>
     <td><a href="mods.typeOfResource.html">typeOfResource</a></td>
     <td><a href="rdf.type.html">dc:type</a></td>
