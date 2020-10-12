@@ -14,7 +14,7 @@
   </tr>
 <table>
 
- <h1>Arminda MODS information page</h1> 
+ <h1>Arminda information page</h1> 
   
 <p>Collections in Arminda.</p>
    <tr>
@@ -50,15 +50,25 @@
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="rdf.relators-ths.html">relators:ths</a></td>
   </tr>
-     <tr>
+   <tr>
     <td><a href="authors.html">authors*</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="rdf.relators-aut.html">relators:aut</a></td>
+  </tr>
+   <tr>
+    <td><a href="box.html">box</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td><a href="campus_location.html">campus_location</a></td>
     <td><a href="mods.location-physicalLocation.html">location/physicalLocation</a></td>
     <td><a href="rdf.contentLocation.html">schema:contentLocation</a></td>
+  </tr>
+  <tr>
+    <td><a href="city.html">city</a></td>
+    <td><a href="mods.originInfo-place-placeTerm.html">originInfo/place/placeTerm</a></td>
+    <td><a href="rdf.locationCreation.html">schema:locationCreation</a></td>
   </tr>
   <tr>
     <td><a href="cmodel.html">cmodel</a></td>
@@ -130,7 +140,12 @@
     <td><a href="mods.language.languageTerm.html">language/languageTerm</a></td>
     <td><a href="rdf.language.html">dc:language</a></td>
   </tr>
-    <tr>
+  <tr>
+    <td><a href="license_file.html">license_file</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
     <td><a href="line_num.html">line_num</a></td>
     <td>N/A</td>
     <td>N/A</td>
@@ -151,15 +166,40 @@
     <td><a href="mods.titleInfo.title.html">titleInfo/title</a></td>
     <td><a href="rdf.alternative.html">dc:alternative</a></td>
   </tr>
-    <tr>
+   <tr>
     <td><a href="oai_harvester_date.html">oai_harvester_date*</a></td>
     <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
     <td><a href="rdf.p60324.html">rdau:P60324</a></td>
   </tr>
    <tr>
+    <td><a href="obj_file.html">obj_file</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>  
+   <tr>
     <td><a href="origin.html">origin</a></td>
     <td><a href="mods.originInfo-place-placeTerm.html">originInfo/place/placeTerm</a></td>
     <td><a href="rdf.p60523.html">rdau:P60523</a></td>
+  </tr>
+  <tr>
+    <td><a href="pages.html">pages</a></td>
+    <td><a href="mods.part-extent-total.html">part/extent/total</a></td>
+    <td><a href="rdau.p60550.html">rdau:P60550</a></td>
+  </tr>
+  <tr>
+    <td><a href="parent.html">parent</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>
+   <tr>
+    <td><a href="permanent_url.html">permanent_url</a></td>
+    <td><a href="MODS.identifier.html">identifier</a></td>
+    <td><a href="rdf.p60919.html">rdau:P60919</a></td>
+  </tr>
+  <tr>
+    <td><a href="pid.html">PID</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td><a href="production_info.html">production_info</a></td>
@@ -176,7 +216,6 @@
     <td><a href="mods.originInfo-publisher.html">originInfo/publisher</a></td>
     <td><a href="RDF.relators-pbl.html">relators:pbl</a></td>
   </tr> 
-  
    <tr>
     <td><a href="rights.html">rights*</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
@@ -185,6 +224,11 @@
     <td><a href="rights_statement.html">rights_statement</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
     <td><a href="rdf.rights.html">dc:rights</a></td>
+  </tr>
+  <tr>
+    <td><a href="seq_number.html">seq_number</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td><a href="source.html">source</a></td>
@@ -197,6 +241,11 @@
     <td><a href="rdf.title.html">dc:title</a></td>
   </tr>
   <tr>
+    <td><a href="volume.html">volume</a></td>
+    <td><a href="mods.part-detail-number.html">part/detail/number</a></td>
+    <td><a href="rdf.volumeNumber.html">schema:volumeNumber</a></td>
+  </tr>
+  <tr>
     <td><a href="work_type.html">work_type</a></td>
     <td><a href="mods.typeOfResource.html">typeOfResource</a></td>
     <td><a href="rdf.type.html">dc:type</a></td>
@@ -204,7 +253,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/08/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/12/2020</p>
 </dl>
 </body>
 </html>
