@@ -167,7 +167,7 @@
 		<li><a href="#removed">set_design	</a> - removed</li>
 		<li><a href="#removed">sound_design	</a> - removed</li>
 		<li><a href="#">source</a></li>
-		<li><a href="#">source_publication	</a></li>
+		<li><a href="#">source_publication	</a> - removed</li>
 		<li><a href="#removed">sponsor	</a> - removed</li>		
 		<li><a href="#removed">stage_manager</a> - removed</li>
 		<li><a href="#removed">start_date</a> - removed</li>
