@@ -86,7 +86,7 @@
     <td><a href="RDF.identifier.html">dc:identifier</a></td>
   </tr>
   <tr>
-    <td><a href="contributors.html">contributor</a></td>
+    <td><a href="contributors.html">contributor*</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="rdf.relators-ctb.html">relators:ctb</a></td>
   </tr>
@@ -101,7 +101,7 @@
     <td><a href="RDF.department.html">schema:department</a></td>
   </tr>
   <tr>
-    <td><a href="download_url.html">download_url</a></td>
+    <td><a href="download_url.html">download_url*</a></td>
     <td><a href="mods.location-url.html">location/url</a></td>
     <td><a href="RDF.url.html">schema:url</a></td>
   </tr>
@@ -116,7 +116,7 @@
     <td><a href="rdf.extent.html">dc:extent</a></td>
   </tr>
     <tr>
-    <td><a href="funding_source.html">funding_source</a></td>
+    <td><a href="funding_source.html">funding_sources</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="RDF.relators-spn.html">relators:spn</a></td>
   </tr>
@@ -136,7 +136,7 @@
     <td>dc:isPartOf</td>
   </tr>
     <tr>
-    <td><a href="keywords.html">keywords</a></td>
+    <td><a href="keywords.html">keywords*</a></td>
     <td><a href="mods.subject.topic.html">subject/topic</a></td>
     <td><a href="rdf.subject.html">dc:subject</a></td>
   </tr>
@@ -176,6 +176,11 @@
     <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
     <td><a href="rdf.p60324.html">rdau:P60324</a></td>
   </tr>
+   <tr>
+    <td><a href="obj_file.html">OBJ</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr> 
    <tr>
     <td><a href="obj_file.html">obj_file</a></td>
     <td>N/A</td>
