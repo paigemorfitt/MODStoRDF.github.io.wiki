@@ -16,7 +16,7 @@
 
  <h1>Arminda information page</h1> 
   
-<p>Collections in Arminda.</p>
+<p>Collections in Arminda..</p>
    <tr>
     <th><a href="Archives.html">Archives</a></th>
 	<th><a href="Theses.html">Theses</a></th>
@@ -27,7 +27,7 @@
  </table>
   
 </table>
-<p>This is an explination of metadata that is in Arminda; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF, fields that have been through the review process. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html">IMI to RDF</a> (both untested).</p> 
+<p>This is an explination of metadata that is in Arminda, Islandora repository for Whitman College; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF, fields that have been through the review process. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html">IMI to RDF</a> (both untested).</p> 
 <p>See <a href="migration questions.html">Migration Questions</a> for fields that are "under review".</p>
 <table>
   <tr>
@@ -92,7 +92,7 @@
   </tr>
   <tr>
     <td><a href="coverage_spatial.html">coverage_spatial</a></td>
-    <td><a href="mods.name.html"></a>(under review)</td>
+    <td><a href="mods.name.html">(under review)</a></td>
     <td><a href="rdf.relators-ctb.html">(under review)</a></td>
   </tr>
    <tr>
@@ -268,7 +268,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/12/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/20/2020</p>
 </dl>
 </body>
 </html>
