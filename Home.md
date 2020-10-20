@@ -16,7 +16,7 @@
 
  <h1>Arminda information page</h1> 
   
-<p>Collections in Arminda.</p>
+<p>Collections in Arminda..</p>
    <tr>
     <th><a href="Archives.html">Archives</a></th>
 	<th><a href="Theses.html">Theses</a></th>
@@ -27,7 +27,7 @@
  </table>
   
 </table>
-<p>This is an explination of metadata that is in Arminda; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF, fields that have been through the review process. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html">IMI to RDF</a> (both untested).</p> 
+<p>This is an explination of metadata that is in Arminda, Islandora repository for Whitman College; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF, fields that have been through the review process. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html">IMI to RDF</a> (both untested).</p> 
 <p>See <a href="migration questions.html">Migration Questions</a> for fields that are "under review".</p>
 <table>
   <tr>
@@ -86,9 +86,19 @@
     <td><a href="RDF.identifier.html">dc:identifier</a></td>
   </tr>
   <tr>
-    <td><a href="contributors.html">contributor</a></td>
+    <td><a href="contributors.html">contributor*</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="rdf.relators-ctb.html">relators:ctb</a></td>
+  </tr>
+  <tr>
+    <td><a href="coverage_spatial.html">coverage_spatial</a></td>
+    <td><a href="mods.name.html">(under review)</a></td>
+    <td><a href="rdf.relators-ctb.html">(under review)</a></td>
+  </tr>
+   <tr>
+    <td><a href="date-issued.html">date_issued</a></td>
+    <td><a href="mods.originInfo-dateIssued.html">originInfo/dateIssued</a></td>
+    <td><a href="rdf.valid.html">dc:valid</a></td>
   </tr>
   <tr>
     <td><a href="department.html">department</a></td>
@@ -96,7 +106,7 @@
     <td><a href="RDF.department.html">schema:department</a></td>
   </tr>
   <tr>
-    <td><a href="download_url.html">download_url</a></td>
+    <td><a href="download_url.html">download_url*</a></td>
     <td><a href="mods.location-url.html">location/url</a></td>
     <td><a href="RDF.url.html">schema:url</a></td>
   </tr>
@@ -111,7 +121,7 @@
     <td><a href="rdf.extent.html">dc:extent</a></td>
   </tr>
     <tr>
-    <td><a href="funding_source.html">funding_source</a></td>
+    <td><a href="funding_source.html">funding_sources</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="RDF.relators-spn.html">relators:spn</a></td>
   </tr>
@@ -131,7 +141,7 @@
     <td>dc:isPartOf</td>
   </tr>
     <tr>
-    <td><a href="keywords.html">keywords</a></td>
+    <td><a href="keywords.html">keywords*</a></td>
     <td><a href="mods.subject.topic.html">subject/topic</a></td>
     <td><a href="rdf.subject.html">dc:subject</a></td>
   </tr>
@@ -171,6 +181,11 @@
     <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
     <td><a href="rdf.p60324.html">rdau:P60324</a></td>
   </tr>
+   <tr>
+    <td><a href="obj_file.html">OBJ</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr> 
    <tr>
     <td><a href="obj_file.html">obj_file</a></td>
     <td>N/A</td>
@@ -253,7 +268,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/12/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/20/2020</p>
 </dl>
 </body>
 </html>
