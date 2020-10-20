@@ -46,8 +46,8 @@
 		<li><a href="#campus_location">campus_location	</a></li>
 		<li><a href="#removed">catalog_id</a> - removed</li>
 		<li><a href="#city">city - TWG/city	</a>(not finished</li>		
-		<li><a href="#">cmodel	</a></li>
-		<li><a href="#">collection_name	</a> - removed</li>
+		<li><a href="#cmodel">cmodel	</a></li>
+		<li><a href="#removed">collection_name	</a> - removed</li>
 		<li><a href="#removed">comments</a> - removed</li>
 		<li><a href="#removed">conference_track</a> - removed</li>
 		<li><a href="#conference_year">conference_year</a></li>	
@@ -56,7 +56,7 @@
 		<li><a href="#removed">copyright_notes</a> - removed</li>
 		<li><a href="#removed">costume_design</a> - removed</li>
 		<li><a href="#removed">cover_image_url</a> - removed</li>
-		<li><a href="#removed">coverage_spatial</a> - removed</li>		
+		<li><a href="#coverage_spatial">coverage_spatial</a></li>		
 		<li><a href="#removed">create_openurl	</a> - removed</li>
 		<li><a href="#removed">cultural_affiliation</a> - removed</li>
 		<li><a href="#removed">custom_citation	</a> - removed</li>
@@ -467,6 +467,9 @@
 <h1 id="city">city</h1>
 
 <p><a href="#top">top</a></p>
+<h1 id="cmodel">cmodel</h1>
+
+<p><a href="#top">top</a></p>
 <h1 id="conference_year">conference_year</h1>
 <dl>
   <dt><b>Description</b></dt>
@@ -600,6 +603,10 @@
 </dl>
 	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
 </dl>
+
+<p><a href="#top">top</a></p>
+<h1 id="coverage_spatial">coverage_spatial</h1>
+
 <p><a href="#top">top</a></p>
 <h1 id="department">department</h1>
 <dl>
