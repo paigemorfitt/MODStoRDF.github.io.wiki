@@ -171,10 +171,10 @@
   </tr>
   <tr>
     <td><a href="permanent_url.html">permanent_url</a></td>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <th>Required</th>
+    <th>No</th>
+	<th>Yes</th>
+	<th></th>
   </tr>
   <tr>
     <td><a href="PID.html">PID</a></td>
