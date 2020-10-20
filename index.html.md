@@ -90,6 +90,11 @@
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="rdf.relators-ctb.html">relators:ctb</a></td>
   </tr>
+  <tr>
+    <td><a href="coverage_spatial.html">coverage_spatial</a></td>
+    <td><a href="mods.name.html"></a>(under review)</td>
+    <td><a href="rdf.relators-ctb.html">(under review)</a></td>
+  </tr>
    <tr>
     <td><a href="date-issued.html">date_issued</a></td>
     <td><a href="mods.originInfo-dateIssued.html">originInfo/dateIssued</a></td>
