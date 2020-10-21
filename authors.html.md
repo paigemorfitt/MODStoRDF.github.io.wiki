@@ -33,7 +33,7 @@
 		<li>If names are not found in a controlled vocabulary, format personal names Renamed field. - Renamed from authors to creatorsas  Lastname , Firstname according to RDA/DACS</li> 
 		<li>If name(s) of creator(s) is not known, see master spreadsheet guidelines for specific details </li>
 		<li>No distinguishing between Private and Corporate creators</li>
-		<li>Do birthdate or death date unless to disambiguate identical named individuals </li>
+		<li>Do not use birthdate or death dates unless to disambiguate identically named individuals  </li>
 		<li>Specific roles are added in parentheses if needed/desired</li>
 		</ul>
 	</dd>
