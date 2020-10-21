@@ -11,7 +11,7 @@
   </tr>
 </table>
 
-<h1>advisor1</h1>  
+<h1>IMI/advisors</h1>  
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins> A person under whose supervision a student develops and/or presents an acadinsic paper or project, including theses and capstone projects.</dd>
@@ -36,7 +36,7 @@
 		<li>Specific roles are added in parentheses if needed/desired</li>
 	</ul>
 	</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>Renamed field. - Renamed from advisor1 to advisor </dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>Previous name: advisor1 </dd>
 
 </dl>
 <dl>
@@ -57,7 +57,7 @@
 &lt;/madsrdf:ths&gt;</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/21/2020</p>
 </dl>
 </body>
 </html>
