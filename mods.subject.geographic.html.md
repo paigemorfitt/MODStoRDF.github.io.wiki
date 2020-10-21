@@ -16,7 +16,7 @@
 <h1>MODS/subject</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">Definition: </font></ins>A term or phrase representing the primary topic(s) on which a work is focused.<a href="https://www.loc.gov/standards/mods/userguide/subject.html"</a></dd>
+  <dd><ins><font color="brown">Definition: </font></ins>A term or phrase representing the primary topic(s) on which a work is focused.<a href="https://www.loc.gov/standards/mods/userguide/subject.html">(resource)</a></dd>
   <dd><ins><font color="brown">Attributes: </font></ins>authority; authorityURI; valueURI; lang; xml:lang; script; transliteration; altRepGroup; xlink:href; ID; displayLabel; usage</dd>
   <dd><ins><font color="brown">Subelements: </font></ins>topic; geographic; temporal; titleInfo; name; genre; hierarchicalGeographic; cartographics; geographicCode; occupation</dd>
 <h2>MODS/geogrpahic</h2>
