@@ -23,13 +23,13 @@
 		<li><a href="#abstract_format">abstract_format</a> - removed</li>
 		<li><a href="#access_condition">access_condition</a></li>
 		<li><a href="#removed">accession_number</a> - removed</li>
-		<li><a href="#advisor1">advisor1</a></li>	
+		<li><a href="#advisor1">advisors</a></li>	
 		<li><a href="#removed">attach_additional_files</a> - removed</li>
 		<li><a href="#removed">author#_fname</a> - removed</li>
 		<li><a href="#removed">author#_lname</a> - removed</li>
 		<li><a href="#removed">author#_mname</a> - removed</li>
 		<li><a href="#removed">author#_suffix</a> - removed</li>
-		<li><a href="#authors">authors</a></li>
+		<li><a href="#authors">creators</a></li>
 	</tr>
 <h2>B's</h2>	
 	<tr>	
@@ -50,8 +50,8 @@
 		<li><a href="#removed">collection_name	</a> - removed</li>
 		<li><a href="#removed">comments</a> - removed</li>
 		<li><a href="#removed">conference_track</a> - removed</li>
-		<li><a href="#conference_year">conference_year</a></li>	
-		<li><a href="#context_key">context_key</a></li>
+		<li><a href="#conference_year">year_conference</a></li>	
+		<li><a href="#context_key">identifier_unique</a></li>
 		<li><a href="#contributors">contributors</a></li>
 		<li><a href="#removed">copyright_notes</a> - removed</li>
 		<li><a href="#removed">costume_design</a> - removed</li>
@@ -284,7 +284,7 @@
 </dl>
 
 <p><a href="#top">top</a></p>
-<h1 id="advisor1">advisor1</h1>
+<h1 id="advisor1">advisors</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins> A person under whose supervision a student develops and/or presents an acadinsic paper or project, including theses and capstone projects.</dd>
@@ -306,10 +306,11 @@
 		<li>If names are not found in a controlled vocabulary, format personal names as  Lastname , Firstname according to RDA/DACS </li>
 		<li>If name(s) of creator(s) is not known, see specific Master Sheet guidance ; </li>
 		<li>No distinguishing between Private and Corporate creators; Do birthdate or death date unless to disambiguate identical named individuals </li>
+		<li>Do not use birthdate or death dates unless to disambiguate identically named individuals </li>
 		<li>Specific roles are added in parentheses if needed/desired</li>
 	</ul>
 	</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>Renamed field. - Renamed from advisor1 to advisor </dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>Previous name 'advisor1' </dd>
 
 </dl>
 <dl>
@@ -333,7 +334,7 @@
 	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
 </dl>
 <p><a href="#top">top</a></p>
-<h1 id="authors">authors</h1>
+<h1 id="authors">creators</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins>  Identifies the entity/entities primarily responsible for making the resource</dd>
@@ -359,7 +360,7 @@
 		<li>Specific roles are added in parentheses if needed/desired</li>
 		</ul>
 	</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>Renamed field. - Renamed from authors to creators</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>Previous name 'author'</dd>
 </dl>
 <dl>
     <dt><b>XPath</b></dt>
@@ -470,7 +471,7 @@
 <h1 id="cmodel">cmodel</h1>
 
 <p><a href="#top">top</a></p>
-<h1 id="conference_year">conference_year</h1>
+<h1 id="conference_year">year_conference</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins>  Year in which conference took place</dd>
@@ -491,7 +492,7 @@
 		</ul>
 	</dd>
   
-  <dd><font color="blue"><i>Field Changes: </i></font>Renamed field. - Renamed from conference_year to year_conference</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>Previous name : conference_year</dd>
 
 </dl>
 <dl>
@@ -514,7 +515,7 @@
 </dl>
 
 <p><a href="#top">top</a></p>
-<h1 id="context_key">context_key</h1>
+<h1 id="context_key">identifier_unique</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins> Character string or number that clearly and uniquely identifies a digital object or resource. This field ensures that individual digital objects can be accessed, managed, stored, recalled, and used reliably. </dd>
@@ -533,7 +534,7 @@
 		<li>N/A</li>
 		</ul>
 	</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>Renamed field. - Renamed from context_key to identifier_unique</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>Previous name: context_key</dd>
 </dl>
 <dl>
     <dt><b>XPath</b></dt>
@@ -592,12 +593,12 @@
 <dl>
 	<dt>IMI to MODS</dt>
 		<dd>&lt;name displayLabel="Contributor(s)" type="personal"&gt; 
-&lt;namePart&gt;{{jsonize(cells["contributor"].value).replace('null', '')}} 
+&lt;namePart&gt;{{jsonize(cells["contributors"].value).replace('null', '')}} 
 &lt;/namePart&gt;&lt;role&gt;&lt;roleTerm&gt;Contributor(s)&lt;/roleTerm&gt;&lt;/role&gt;&lt;/name&gt;</dd>
 </dl>
 <dl>
 	<dt>IMI to RDF</dt>
-		<dd>&lt;madsrdf:ctb&gt;{{jsonize(cells["contributor"].value).replace('null', '')}} 
+		<dd>&lt;madsrdf:ctb&gt;{{jsonize(cells["contributors"].value).replace('null', '')}} 
 &lt;/madsrdf:ctb&gt;</dd>
 </dl>
 </dl>
@@ -606,6 +607,43 @@
 
 <p><a href="#top">top</a></p>
 <h1 id="coverage_spatial">coverage_spatial</h1>
+<dl>
+  <dt><b>Description</b></dt>
+  <dd><ins><font color="brown">ARMINDA Use:</font></ins>Geographic subject headings</dd>
+  <dd><ins><font color="brown">Obligation:</font></ins> Recommended, if applicable</dd>
+  <dd><ins><font color="brown">Repeatable:</font></ins> Yes</dd>
+  <dd><ins><font color="brown">Public Field:</font></ins>Yes</dd>
+  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
+	<ul>
+		<li>Free-text</li>
+	</ul>
+  </dd>
+  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>LCSH, GNIS, Getty Geographic Names, MARC GAC  , local geographic names list </dd>
+  <dd><ins><font color="brown">Notes: </font></ins>
+	<ul>
+		<li>In tandem with IMI/keywords</li>
+		<li>Revisit when know more about islandora 8 entities/taxonomies work / when have more guidance</li>
+		</ul>
+	</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>N/A</dd>
+</dl>
+<dl>
+<dl>
+    <dt><b>XPath</b></dt>
+	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/subject/geographic</dd>
+		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/dc:spatial</dd>
+<dl>
+	<dt>IMI to MODS</dt>
+		<dd>"&lt;subject displayLabel=""Spatial Coverage""&gt; &lt;geographic&gt;{{jsonize(cells[""coverage_spatial""].value).replace('null', '')}} &lt;/geographic&gt;&lt;/subject&gt;"
+</dd>
+</dl>
+<dl>
+	<dt>IMI to RDF</dt>
+		<dd>&lt;dc:spatial&gt;{{jsonize(cells["coverage_spatial"].value).replace('null', '')}}&lt;/dc:spatial&gt;</dd>
+</dl>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>10/21/2020</p>
+</dl>
 
 <p><a href="#top">top</a></p>
 <h1 id="department">department</h1>
