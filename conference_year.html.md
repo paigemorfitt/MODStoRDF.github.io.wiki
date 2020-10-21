@@ -11,44 +11,39 @@
   </tr>
 </table>
 
-  <h1>IMI/year_conference</h1>
+<h1>IMI/identifier_unique</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">ARMINDA Use:</font></ins>  Year in which conference took place</dd>
-  <dd><ins><font color="brown">Obligation:</font></ins>  Required, if applicable</dd>
+  <dd><ins><font color="brown">ARMINDA Use:</font></ins> Character string or number that clearly and uniquely identifies a digital object or resource. This field ensures that individual digital objects can be accessed, managed, stored, recalled, and used reliably. </dd>
+  <dd><ins><font color="brown">Obligation:</font></ins>  Required</dd>
   <dd><ins><font color="brown">Repeatable:</font></ins> No</dd>
   <dd><ins><font color="brown">Public Field:</font></ins> No</dd>
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
 	<ul>
-		<li>EDTF according to Date Formatting Guidelines ARMINDA2</li>
+		<li>See collection guidelines for creation protocols</li>
 	</ul>
 </dd>
-  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>N/A</dd>
+  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>See collection guidelines for creation protocols</dd>
   
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
-		<li>For specific use case, see Mastersheet guidelines. </li>
-		<li>Used for faceting</li>
+		<li>N/A</li>
 		</ul>
 	</dd>
-  
-  <dd><font color="blue"><i>Field Changes: </i></font>Previous name: conference_year</dd>
-
+  <dd><font color="blue"><i>Field Changes: </i></font>Previous name: context_key</dd>
 </dl>
 <dl>
     <dt><b>XPath</b></dt>
-	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/originInfo/dateOther/@type="conference_year"</dd>
-		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/reg:p60526</dd>
+	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/identifier/@type="context key"</dd>
+		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dc:identifier</dd>
 </dl>
 <dl>
 	<dt>IMI to MODS</dt>
-		<dd>&lt;originInfo displayLabel="Conference Year"&gt; 
-&lt;dateOther type="conference_year" encoding="marc"&gt;{{jsonize(cells["year_conference"].value).replace('null', '')}} 
-&lt;/dateOther&gt;&lt;/originInfo&gt;</dd>
+		<dd>&lt;identifier type="context key"&gt;{{jsonize(cells["identifier_unique"].value).replace('null', '')}}&lt;/identifier&gt;</dd>
 </dl>
 <dl>
 	<dt>IMI to RDF</dt>
-		<dd>&lt;reg:p60526&gt;{{jsonize(cells["year_conference"].value).replace('null', '')}}&gt;</dd>
+		<dd>&lt;dc:identifier&gt;{{jsonize(cells["identifier_unique"].value).replace('null', '')}}&lt;/dc:identifier&gt;</dd>
 </dl>
 </dl>
 	<p><font color="red"><i>Last Updated: </i></font>10/21/2020</p>
