@@ -47,13 +47,13 @@
 <dl>
 	<dt>IMI to MODS</dt>
 		<dd>&lt;name displayLabel="Creator(s)" type="personal"&gt;
-&lt;namePart&gt;{{jsonize(cells["authors"].value).replace('null', '')}}
+&lt;namePart&gt;{{jsonize(cells["creators"].value).replace('null', '')}}
 &lt;/namePart&gt;&lt;role&gt;&lt;roleTerm&gt;Creator(s)
 &lt;/roleTerm&gt;&lt;/role&gt;&lt;/name&gt;</dd>
 </dl>
 <dl>
 	<dt>IMI to RDF</dt>
-		<dd>&lt;madsrdf:aut&gt;{{jsonize(cells["authors"].value).replace('null', '')}}&lt;/madsrdf:aut&gt;</dd>
+		<dd>&lt;madsrdf:aut&gt;{{jsonize(cells["creators"].value).replace('null', '')}}&lt;/madsrdf:aut&gt;</dd>
 </dl>
 </dl>
 	<p><font color="red"><i>Last Updated: </i></font>10/21/2020</p>
