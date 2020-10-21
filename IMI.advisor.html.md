@@ -47,13 +47,13 @@
 <dl>
 	<dt>IMI to MODS</dt>
 		<dd> &lt;name displayLabel="Advisor(s)" type="personal"&gt;
-		&lt;namePart&gt;{{jsonize(cells[""advisor1""].value).replace('null', '')}}
+		&lt;namePart&gt;{{jsonize(cells[""advisors""].value).replace('null', '')}}
 		&lt;/namePart&gt;<role><roleTerm>Advisor(s)
 		&lt;/roleTerm&gt;</role></name>"</dd>
 </dl>
 <dl>
 	<dt>IMI to RDF</dt>
-		<dd>&lt;madsrdf:ths&gt;{{jsonize(cells["advisor1"].value).replace('null', '')}}
+		<dd>&lt;madsrdf:ths&gt;{{jsonize(cells["advisors"].value).replace('null', '')}}
 &lt;/madsrdf:ths&gt;</dd>
 </dl>
 </dl>
