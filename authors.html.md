@@ -11,7 +11,7 @@
   </tr>
 </table>
 
-<h1>authors</h1>
+<h1>IMI/creators</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins>  Identifies the entity/entities primarily responsible for making the resource</dd>
@@ -37,7 +37,7 @@
 		<li>Specific roles are added in parentheses if needed/desired</li>
 		</ul>
 	</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>Renamed field. - Renamed from authors to creators</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>Previous name: authors</dd>
 </dl>
 <dl>
     <dt><b>XPath</b></dt>
@@ -56,7 +56,7 @@
 		<dd>&lt;madsrdf:aut&gt;{{jsonize(cells["authors"].value).replace('null', '')}}&lt;/madsrdf:aut&gt;</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/21/2020</p>
 </dl>
 </body>
 </html>
