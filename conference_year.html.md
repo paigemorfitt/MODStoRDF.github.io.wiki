@@ -11,7 +11,7 @@
   </tr>
 </table>
 
-  <h1>conference_year</h1>
+  <h1>IMI/year_conference</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins>  Year in which conference took place</dd>
@@ -32,7 +32,7 @@
 		</ul>
 	</dd>
   
-  <dd><font color="blue"><i>Field Changes: </i></font>Renamed field. - Renamed from conference_year to year_conference</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>Previous name: conference_year</dd>
 
 </dl>
 <dl>
@@ -43,15 +43,15 @@
 <dl>
 	<dt>IMI to MODS</dt>
 		<dd>&lt;originInfo displayLabel="Conference Year"&gt; 
-&lt;dateOther type="conference_year" encoding="marc"&gt;{{jsonize(cells["conference_year"].value).replace('null', '')}} 
+&lt;dateOther type="conference_year" encoding="marc"&gt;{{jsonize(cells["year_conference"].value).replace('null', '')}} 
 &lt;/dateOther&gt;&lt;/originInfo&gt;</dd>
 </dl>
 <dl>
 	<dt>IMI to RDF</dt>
-		<dd>&lt;reg:p60526&gt;{{jsonize(cells["conference_year"].value).replace('null', '')}}&gt;</dd>
+		<dd>&lt;reg:p60526&gt;{{jsonize(cells["year_conference"].value).replace('null', '')}}&gt;</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/21/2020</p>
 </dl>
 </body>
 </html>
