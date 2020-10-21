@@ -46,12 +46,12 @@
     <td><a href="rdf.rdau.p60496.html">rdau:P60496</a></td>
   </tr>
    <tr>
-    <td><a href="IMI.advisor.html">advisor1*</a></td>
+    <td><a href="IMI.advisor.html">advisors</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="rdf.relators-ths.html">relators:ths</a></td>
   </tr>
    <tr>
-    <td><a href="authors.html">authors*</a></td>
+    <td><a href="authors.html">creators</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="rdf.relators-aut.html">relators:aut</a></td>
   </tr>
@@ -76,24 +76,24 @@
     <td>N/A</td>
   </tr>
   <tr>
-    <td><a href="conference_year.html">conference_year*</a></td>
+    <td><a href="conference_year.html">year_conference</a></td>
     <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
     <td><a href="rdf.rdau.p60526.html">rdau:P60526</a></td>
   </tr>
      <tr>
-    <td><a href="context_key.html">context_key*</a></td>
+    <td><a href="context_key.html">identifier_unique</a></td>
     <td><a href="MODS.identifier.html">identifier</a></td>
     <td><a href="RDF.identifier.html">dc:identifier</a></td>
   </tr>
   <tr>
-    <td><a href="contributors.html">contributor*</a></td>
+    <td><a href="contributors.html">contributors</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="rdf.relators-ctb.html">relators:ctb</a></td>
   </tr>
   <tr>
     <td><a href="coverage_spatial.html">coverage_spatial</a></td>
-    <td><a href="mods.name.html">(under review)</a></td>
-    <td><a href="rdf.relators-ctb.html">(under review)</a></td>
+    <td><a href="mods.subject.geographic.html">subject/geographic</a></td>
+    <td><a href="rdf.spatial.html">dc:spatial</a></td>
   </tr>
    <tr>
     <td><a href="date-issued.html">date_issued</a></td>
