@@ -11,7 +11,7 @@
   </tr>
 </table>
 
-<h1>contributors</h1>  
+<h1>IMI/contributors</h1>  
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins> identifies the entity or entities that made contributions to the creation of the resource but whose contributions are secondary to any person or organization specified in the creator(s) field</dd>
@@ -51,12 +51,12 @@
 <dl>
 	<dt>IMI to MODS</dt>
 		<dd>&lt;name displayLabel="Contributor(s)" type="personal"&gt; 
-&lt;namePart&gt;{{jsonize(cells["contributor"].value).replace('null', '')}} 
+&lt;namePart&gt;{{jsonize(cells["contributors"].value).replace('null', '')}} 
 &lt;/namePart&gt;&lt;role&gt;&lt;roleTerm&gt;Contributor(s)&lt;/roleTerm&gt;&lt;/role&gt;&lt;/name&gt;</dd>
 </dl>
 <dl>
 	<dt>IMI to RDF</dt>
-		<dd>&lt;madsrdf:ctb&gt;{{jsonize(cells["contributor"].value).replace('null', '')}} 
+		<dd>&lt;madsrdf:ctb&gt;{{jsonize(cells["contributors"].value).replace('null', '')}} 
 &lt;/madsrdf:ctb&gt;</dd>
 </dl>
 </dl>
