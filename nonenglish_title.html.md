@@ -10,7 +10,7 @@
   </tr>
 </table>
 
-<h1>nonenglish_title</h1>
+<h1>title_alternative</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins>  [Propose to change the title of this column to it reflects items in this column. Propose to add "alternative titles" to this column, and keep it so specific. ]</dd>
@@ -22,7 +22,7 @@
   
   <dd><ins><font color="brown">Notes: </font></ins>N/A</dd>
   
-  <dd><font color="blue"><i>Field Changes: </i></font> Renamed field. - Renamed from nonenglish_title to title_alternative </dd>
+  <dd><font color="blue"><i>Field Changes: </i></font> Previous name : nonenglish_title</dd>
  
   </dt>
 
@@ -34,16 +34,14 @@
 </dl>
 <dl>
 	<dt>IMI to MODS</dt>
-		<dd>&lt;titleInfo type="alternative"&gt;&lt;title lang="eng"&gt;{{jsonize(cells["nonenglish_title"].value).replace('null', '')}} 
-&lt;/title&gt;&lt;/titleInfo&gt;</dd>
+		<dd>&lt;titleInfo type="alternative"&gt;&lt;title lang="eng"&gt;{{jsonize(cells["title_alternative"].value).replace('null', '')}} &lt;/title&gt;&lt;/titleInfo&gt;</dd>
 </dl>
 <dl>
 	<dt>IMI to RDF</dt>
-		<dd>&lt;dc:alternative&gt;{{jsonize(cells["nonenglish_title"].value).replace('null', '')}} 
-&lt;/dc:alternative&gt;</dd>
+		<dd>&lt;dc:alternative&gt;{{jsonize(cells["title_alternative"].value).replace('null', '')}} &lt;/dc:alternative&gt;</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/22/2020</p>
 </dl>
 </body>
 </html>
