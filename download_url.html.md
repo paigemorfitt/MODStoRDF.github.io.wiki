@@ -13,7 +13,7 @@
 
 
 
-<h1>download_url</h1>
+<h1>url_external</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use: </font></ins>URL linking file content not hosted in ARMINDA to metadata record, in ARMINDA </dd>
@@ -31,7 +31,7 @@
 		<li>Storage consideration URL. Currently storage is in Google Drive. </li>
 		</ul>
 	</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>Rename to "url_external"</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>Previous name: download_url</dd>
 </dl>
 <dl>
 <dl>
@@ -43,15 +43,15 @@
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/schema:url</dd>
 <dl>
 	<dt>IMI to MODS</dt>
-		<dd>&lt;location&gt;&lt;url type="download_url"&gt;{{jsonize(cells["download_url"].value).replace('null', '')}}&lt;/url&gt;&lt;/location&gt;</dd>
+		<dd>&lt;location&gt;&lt;url type="download_url"&gt;{{jsonize(cells["url_external"].value).replace('null', '')}}&lt;/url&gt;&lt;/location&gt;</dd>
 </dl>
 <dl>
 	<dt>IMI to RDF</dt>
-		<dd>&lt;location&gt;&lt;url type=""download_url""&gt;{{jsonize(cells[""download_url""].value).replace('null', '')}}&lt;/url&gt;&lt;/location&gt;
+		<dd>&lt;location&gt;&lt;url type=""download_url""&gt;{{jsonize(cells["url_external"].value).replace('null', '')}}&lt;/url&gt;&lt;/location&gt;
 </dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/01/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/22/2020</p>
 </dl>
 
 </body>
