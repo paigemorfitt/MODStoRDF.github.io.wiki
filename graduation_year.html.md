@@ -9,7 +9,7 @@
     <th><a href="#">RDF Fields</a></th>
   </tr>
 </table>
-<h1>graduation_year</h1>
+<h1>year_graduation</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins> Year author graduated from Whitman College </dd>
@@ -29,7 +29,7 @@
 	<li>Field used for faceting. </li>
   </ul>
 	</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>Renamed field. - Renamed from graduation_year to year_graduation</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>Rrevious name graduation_year</dd>
 </dl>
 <dl>
     <dt><b>XPath</b></dt>
@@ -38,17 +38,15 @@
 </dl>
 <dl>
 	<dt>IMI to MODS</dt>
-		<dd>&lt;originInfo displayLabel=""Graduation Year""&gt; 
-&lt;dateOther type=""graduation_year""&gt;{{jsonize(cells[""graduation_date""].value).replace('null', '')}} 
-&lt;/dateOther&gt;&lt;/originInfo&gt;</dd>
+		<dd>&lt;originInfo displayLabel="Graduation Year"&gt; &lt;dateOther type="graduation_year"&gt;{{jsonize(cells["year_graduation"].value).replace('null', '')}} &lt;/dateOther&gt;&lt;/originInfo&gt;</dd>
 </dl>
 <dl>
 	<dt>IMI to RDF</dt>
-		<dd>&lt;reg:p60514&gt;{{jsonize(cells["graduation_date"].value).replace('null', '')}} 
+		<dd>&lt;reg:p60514&gt;{{jsonize(cells["year_graduation"].value).replace('null', '')}} 
 &lt;/reg:p60514&gt;</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/22/2020</p>
 </dl>
 </body>
 </html>
