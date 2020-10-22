@@ -23,7 +23,7 @@
 		<li>Free text</li>
 	</ul>
   </dd>
-  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>[here]</dd>
+  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>N/A</dd>
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
 		<li>N/A</li>
