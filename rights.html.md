@@ -11,7 +11,7 @@
   </tr>
 </table>
 
-<h1>rights</h1>
+<h1>rights_contact</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins>Contact information for use by end users who wish to pursue required permissions for publication, dissemination, etc</dd>
@@ -29,7 +29,7 @@
 		<li>N/A</li>
 		</ul>
 	</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>Renamed from to rights_contact</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>Previous  name : rights</dd>
 </dl>
 <dl>
 <dl>
@@ -38,11 +38,11 @@
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dc:rights</dd>
 <dl>
 	<dt>IMI to MODS</dt>
-		<dd>&lt;accessCondition displayLabel="Access Rights"&gt;{{jsonize(cells["rights"].value).replace('null', '')}&lt;/accessCondition&gt;</dd>
+		<dd>&lt;accessCondition displayLabel="Access Rights"&gt;{{jsonize(cells["rights_contact"].value).replace('null', '')}&lt;/accessCondition&gt;</dd>
 </dl>
 <dl>
 	<dt>IMI to RDF</dt>
-		<dd>&lt;dc:rights&gt;{{jsonize(cells["rights"].value).replace('null', '')}}&lt;/dc:rights&gt;</dd>
+		<dd>&lt;dc:rights&gt;{{jsonize(cells["rights_contact"].value).replace('null', '')}}&lt;/dc:rights&gt;</dd>
 </dl>
 </dl>
 	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
