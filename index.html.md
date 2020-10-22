@@ -106,7 +106,7 @@
     <td><a href="RDF.department.html">schema:department</a></td>
   </tr>
   <tr>
-    <td><a href="download_url.html">download_url*</a></td>
+    <td><a href="download_url.html">url_external</a></td>
     <td><a href="mods.location-url.html">location/url</a></td>
     <td><a href="RDF.url.html">schema:url</a></td>
   </tr>
@@ -131,12 +131,12 @@
     <td><a href="rdf.genre.html">schema:genre</a></td>
   </tr>
   <tr>
-    <td><a href="graduation_year.html">graduation_year*</a></td>
+    <td><a href="graduation_year.html">year_graduation</a></td>
     <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
     <td><a href="rdf.rdau.p60514.html">rdau:P60514</td>
   </tr>
   <tr>
-    <td>issue* (under review)</td>
+    <td><a href="issue.html">bucket</a>(under review)</td>
     <td>relatedItem/note</td>
     <td>dc:isPartOf</td>
   </tr>
@@ -268,7 +268,7 @@
 </table>
 <p>*Column to be renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/20/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/22/2020</p>
 </dl>
 </body>
 </html>
