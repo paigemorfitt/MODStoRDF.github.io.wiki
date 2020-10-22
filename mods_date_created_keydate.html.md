@@ -9,7 +9,7 @@
     <th><a href="#">RDF Fields</a></th>
   </tr>
 </table>
-<h1>mods_date_created_keydate</h1>
+<h1>date_sort</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins>   Encoded date of creation or publication of the original object that strips out qualifiers and date ranges to allow us to sort on date in ARMINDA  </dd>
@@ -23,7 +23,7 @@
 </dd>
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>N/A</dd>
   <dd><ins><font color="brown">Notes: </font></ins>N/A</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>N/A</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>Previous name : mods_date_created_keydate</dd>
 </dl>
 <dl>
     <dt><b>XPath</b></dt>
@@ -36,11 +36,11 @@
 </dl>
 <dl>
 	<dt>IMI to RDF</dt>
-		<dd>&lt;dc:created&gt;{{jsonize(cells["mods_date_created_keydate"].value).replace('null', '')}} 
+		<dd>&lt;dc:created&gt;{{jsonize(cells["date_sort"].value).replace('null', '')}} 
 &lt;/dc:created&gt;</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/22/2020</p>
 </dl>
 </body>
 </html>
