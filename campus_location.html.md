@@ -28,7 +28,7 @@
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>Local standards (see Archives Master Sheet for guidance).</dd>
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
-		<li>Only for use of Sheehan Gallery</li>
+		<li>Only for use with Sheehan Gallery Collection and Sheehan Gallery objects</li>
 		<li>Formatting recommendation: [building]-[floor]-[room]</li>
 		</ul>
 	</dd>
@@ -44,14 +44,12 @@
 		<dd> <ins><font color="brown">RDF XPath</font></ins>rdf:RDF/rdf:Description/schema:contentLocation</dd>
 <dl>
 	<dt>IMI to MODS</dt>
-		<dd>"&lt;location displayLabel=""Campus Location""&gt;&lt;physicalLocation&gt;{{jsonize(cells[""campus_location""].value).replace('null', '')}} 
-&lt;/physicalLocation&gt;&lt;/location&gt;"
+		<dd>"&lt;location displayLabel=""Campus Location""&gt;&lt;physicalLocation&gt;{{jsonize(cells[""campus_location""].value).replace('null', '')}} &lt;/physicalLocation&gt;&lt;/location&gt;"
 </dd>
 </dl>
 <dl>
 	<dt>IMI to RDF</dt>
-		<dd>"&lt;schema:contentLocation&gt;{{jsonize(cells[""campus_location""].value).replace('null', '')}}
-&lt;/schema:contentLocation&gt;"
+		<dd>"&lt;schema:contentLocation&gt;{{jsonize(cells[""campus_location""].value).replace('null', '')}}&lt;/schema:contentLocation&gt;"
 </dd>
 </dl>
 </dl>
