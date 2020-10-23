@@ -16,7 +16,7 @@
 <h1>embargo_date</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">ARMINDA Use:</font></ins>Date of which item is released for public viewing. </dd>
+  <dd><ins><font color="brown">ARMINDA Use:</font></ins>Date when item is released for public viewing. </dd>
   <dd><ins><font color="brown">Obligation:</font></ins> Required, if applicable</dd>
   <dd><ins><font color="brown">Repeatable:</font></ins> No</dd>
   <dd><ins><font color="brown">Public Field:</font></ins>Yes</dd>
@@ -45,11 +45,7 @@
 		</dd>
 <dl>
 	<dt>IMI to MODS</dt>
-		<dd>"&lt;originInfo displayLabel=""Embargo Period""&gt; 
-&lt;dateValid&gt;%value%&lt;/dateValid&gt; 
-&lt;dateValid encoding=""edtf""&gt;{{jsonize(cells[""embargo_date""].value).replace('null', '')}}&lt;/dateValid&gt; 
-&lt;dateValid encoding=""w3cdtf""&gt;{{jsonize(cells[""embargo_date""].value).replace('null', '')}}&lt;/dateValid&gt; 
-&lt;/originInfo&gt;"
+		<dd>"&lt;originInfo displayLabel=""Embargo Period""&gt; &lt;dateValid&gt;%value%&lt;/dateValid&gt; &lt;dateValid encoding=""edtf""&gt;{{jsonize(cells[""embargo_date""].value).replace('null', '')}}&lt;/dateValid&gt; &lt;dateValid encoding=""w3cdtf""&gt;{{jsonize(cells[""embargo_date""].value).replace('null', '')}}&lt;/dateValid&gt; &lt;/originInfo&gt;"
 </dd>
 </dl>
 <dl>
