@@ -32,7 +32,6 @@
 		<li>Separate repeated terms consistently (with sinsicolon) </li>
 		<li>If names are not found in a controlled vocabulary, format personal names as  Lastname , Firstname according to RDA/DACS </li>
 		<li>If name(s) of creator(s) is not known, see specific Master Sheet guidance ; </li>
-		<li>No distinguishing between Private and Corporate creators; Do birthdate or death date unless to disambiguate identical named individuals </li>
 		<li>Specific roles are added in parentheses if needed/desired</li>
 	</ul>
 	</dd>
@@ -57,7 +56,7 @@
 &lt;/madsrdf:ths&gt;</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/21/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/23/2020</p>
 </dl>
 </body>
 </html>
