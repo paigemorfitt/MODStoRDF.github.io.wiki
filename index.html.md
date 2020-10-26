@@ -51,14 +51,14 @@
     <td><a href="rdf.relators-ths.html">relators:ths</a></td>
   </tr>
    <tr>
-    <td><a href="authors.html">creators</a></td>
-    <td><a href="mods.name.html">name/namePart</a></td>
-    <td><a href="rdf.relators-aut.html">relators:aut</a></td>
-  </tr>
-   <tr>
     <td><a href="box.html">box</a></td>
     <td>N/A</td>
     <td>N/A</td>
+  </tr>
+  <tr>
+    <td>bucket (under review)</td>
+    <td>relatedItem/note</td>
+    <td>dc:isPartOf</td>
   </tr>
   <tr>
     <td><a href="campus_location.html">campus_location</a></td>
@@ -70,20 +70,15 @@
     <td><a href="mods.originInfo-place-placeTerm.html">originInfo/place/placeTerm</a></td>
     <td><a href="rdf.locationCreation.html">schema:locationCreation</a></td>
   </tr>
+   <tr>
+    <td><a href="authors.html">creators</a></td>
+    <td><a href="mods.name.html">name/namePart</a></td>
+    <td><a href="rdf.relators-aut.html">relators:aut</a></td>
+  </tr>
   <tr>
     <td><a href="cmodel.html">cmodel</a></td>
     <td>N/A</td>
     <td>N/A</td>
-  </tr>
-  <tr>
-    <td><a href="conference_year.html">year_conference</a></td>
-    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
-    <td><a href="rdf.rdau.p60526.html">rdau:P60526</a></td>
-  </tr>
-     <tr>
-    <td><a href="context_key.html">identifier_unique</a></td>
-    <td><a href="MODS.identifier.html">identifier</a></td>
-    <td><a href="RDF.identifier.html">dc:identifier</a></td>
   </tr>
   <tr>
     <td><a href="contributors.html">contributors</a></td>
@@ -92,23 +87,33 @@
   </tr>
   <tr>
     <td><a href="coverage_spatial.html">coverage_spatial</a></td>
-    <td><a href="mods.subject.geographic.html">subject/geographic</a></td>
-    <td><a href="rdf.spatial.html">dc:spatial</a></td>
+    <td><a href="mods.name.html">(under review)</a></td>
+    <td><a href="rdf.relators-ctb.html">(under review)</a></td>
   </tr>
+    <tr>
+    <td><a href="mods_display_date.html">date_display</a></td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="rdf.date.html">dc:date</a></td>
+  </tr>
+   <tr>
+    <td><a href="oai_harvester_date.html">date_encoded</a></td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="rdf.p60324.html">rdau:P60324</a></td>
+  </tr>  
    <tr>
     <td><a href="date-issued.html">date_issued</a></td>
     <td><a href="mods.originInfo-dateIssued.html">originInfo/dateIssued</a></td>
     <td><a href="rdf.valid.html">dc:valid</a></td>
   </tr>
   <tr>
+    <td><a href="mods_date_created_keydate.html">date_sort</a></td>
+    <td><a href="mods.originInfo-dateCreated.html">originInfo/dateCreated</a></td>
+    <td><a href="rdf.created.html">dc:created</a></td>
+  </tr>
+  <tr>
     <td><a href="department.html">department</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="RDF.department.html">schema:department</a></td>
-  </tr>
-  <tr>
-    <td><a href="download_url.html">url_external</a></td>
-    <td><a href="mods.location-url.html">location/url</a></td>
-    <td><a href="RDF.url.html">schema:url</a></td>
   </tr>
   <tr>
     <td><a href="embargo_date.html">embargo_date</a>(under review)</td>
@@ -130,21 +135,11 @@
     <td><a href="mods.genre.html">genre</a></td>
     <td><a href="rdf.genre.html">schema:genre</a></td>
   </tr>
-  <tr>
-    <td><a href="graduation_year.html">year_graduation</a></td>
-    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
-    <td><a href="rdf.rdau.p60514.html">rdau:P60514</td>
-  </tr>
-  <tr>
-    <td><a href="issue.html">bucket</a>(under review)</td>
-    <td>relatedItem/note</td>
-    <td>dc:isPartOf</td>
-  </tr>
-    <tr>
-    <td><a href="keywords.html">keywords*</a></td>
-    <td><a href="mods.subject.topic.html">subject/topic</a></td>
-    <td><a href="rdf.subject.html">dc:subject</a></td>
-  </tr>
+     <tr>
+    <td><a href="context_key.html">identifier_unique</a></td>
+    <td><a href="MODS.identifier.html">identifier</a></td>
+    <td><a href="RDF.identifier.html">dc:identifier</a></td>
+  </tr>  
    <tr>
     <td><a href="language.html">language</a></td>
     <td><a href="mods.language.languageTerm.html">language/languageTerm</a></td>
@@ -159,27 +154,6 @@
     <td><a href="line_num.html">line_num</a></td>
     <td>N/A</td>
     <td>N/A</td>
-  </tr>
-  <tr>  
-  <tr>
-    <td><a href="mods_date_created_keydate.html">mods_date_created_keydate*</a></td>
-    <td><a href="mods.originInfo-dateCreated.html">originInfo/dateCreated</a></td>
-    <td><a href="rdf.created.html">dc:created</a></td>
-  </tr>
-    <tr>
-    <td><a href="mods_display_date.html">mods_display_date*</a></td>
-    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
-    <td><a href="rdf.date.html">dc:date</a></td>
-  </tr>
-    <tr>
-    <td><a href="nonenglish_title.html">nonenglish_title*</a></td>
-    <td><a href="mods.titleInfo.title.html">titleInfo/title</a></td>
-    <td><a href="rdf.alternative.html">dc:alternative</a></td>
-  </tr>
-   <tr>
-    <td><a href="oai_harvester_date.html">oai_harvester_date*</a></td>
-    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
-    <td><a href="rdf.p60324.html">rdau:P60324</a></td>
   </tr>
    <tr>
     <td><a href="obj_file.html">OBJ</a></td>
@@ -232,7 +206,7 @@
     <td><a href="RDF.relators-pbl.html">relators:pbl</a></td>
   </tr> 
    <tr>
-    <td><a href="rights.html">rights*</a></td>
+    <td><a href="rights.html">rights_contact</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
     <td><a href="rdf.accessibilityControl.html">schema:accessibilityControl</a></td>
   </tr>
@@ -250,10 +224,25 @@
     <td><a href="mods.relatedItem.html">relatedItem/part/text</a></td>
     <td><a href="rdf.dc-source.html">dc:source</a></td>
   </tr>
+    <tr>
+    <td><a href="keywords.html">subject_keywords</a></td>
+    <td><a href="mods.subject.topic.html">subject/topic</a></td>
+    <td><a href="rdf.subject.html">dc:subject</a></td>
+  </tr>
   <tr>
     <td><a href="title.html">title</a></td>
     <td><a href="mods.titleInfo.title.html">titleInfo/title</a></td>
     <td><a href="rdf.title.html">dc:title</a></td>
+  </tr>
+    <tr>
+    <td><a href="nonenglish_title.html">title_alternative</a></td>
+    <td><a href="mods.titleInfo.title.html">titleInfo/title</a></td>
+    <td><a href="rdf.alternative.html">dc:alternative</a></td>
+  </tr>
+  <tr>
+    <td><a href="download_url.html">url_external</a></td>
+    <td><a href="mods.location-url.html">location/url</a></td>
+    <td><a href="RDF.url.html">schema:url</a></td>
   </tr>
   <tr>
     <td><a href="volume.html">volume</a></td>
@@ -265,10 +254,20 @@
     <td><a href="mods.typeOfResource.html">typeOfResource</a></td>
     <td><a href="rdf.type.html">dc:type</a></td>
   </tr>
+  <tr>
+    <td><a href="conference_year.html">year_conference</a></td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="rdf.rdau.p60526.html">rdau:P60526</a></td>
+  </tr>
+  <tr>
+    <td><a href="graduation_year.html">year_graduation</a></td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="rdf.rdau.p60514.html">rdau:P60514</td>
+  </tr>
 </table>
-<p>*Column to be renamed ; ** New column</p>
+<p>** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/22/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/26/2020</p>
 </dl>
 </body>
 </html>
