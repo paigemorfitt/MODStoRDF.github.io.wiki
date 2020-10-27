@@ -58,7 +58,7 @@
   <tr>
     <td>bucket (under review)</td>
     <td>relatedItem/note</td>
-    <td>dc:isPartOf</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td><a href="campus_location.html">campus_location</a></td>
