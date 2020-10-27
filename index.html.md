@@ -116,6 +116,11 @@
     <td><a href="RDF.department.html">schema:department</a></td>
   </tr>
   <tr>
+    <td><a href="description.html">description</a></td>
+    <td><a href="mods.name.html">name/namePart</a></td>
+    <td><a href="RDF.department.html">dc:description</a></td>
+  </tr>
+  <tr>
     <td><a href="embargo_date.html">embargo_date</a>(under review)</td>
     <td><a href="mods.originInfo-dateValid.html">originInfo/dateValid</a></td>
     <td><a href="rdf.availabilityStarts.html">schema:avalibilityStarts</a></td>
@@ -267,7 +272,7 @@
 </table>
 <p>** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/26/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/27/2020</p>
 </dl>
 </body>
 </html>
