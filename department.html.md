@@ -10,7 +10,6 @@
     <th><a href="#">RDF Fields</a></th>
   </tr>
 </table>
-
 <h1>department</h1>
 <dl>
   <dt><b>Description</b></dt>
@@ -25,8 +24,7 @@
 </dd>
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>N/A</dd>
   
-  <dd><ins><font color="brown">Notes: </font></ins>N/A
-	</dd>
+  <dd><ins><font color="brown">Notes: </font></ins>Record information that is listed on Certificate of Approval </dd>
   
   <dd><font color="blue"><i>Field Changes: </i></font>N/A</dd>
 </dl>
@@ -35,17 +33,6 @@
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/name/@displayLabel="Major Department or Program"</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/schema:department</dd>
 </dl>
-<dl>
-	<dt>IMI to MODS</dt>
-		<dd>&lt;name displayLabel="Major Department or Program" type="corporate"&gt;&lt;namePart&gt;{{jsonize(cells["department"].value).replace('null', '')}}&lt;/namePart&gt;&lt;role&gt;&lt;roleTerm&gt;Major Department or Progra&lt;/roleTerm&gt;&lt;/role&gt;&lt;/name&gt;</dd>
-</dl>
-<dl>
-	<dt>IMI to RDF</dt>
-		<dd>&lt;schema:department&gt;{{jsonize(cells["department"].value).replace('null', '')}} 
-&lt;/schema:department&gt;</dd>
-</dl>
-</dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
-</dl>
+<p><font color="red"><i>Last Updated: </i></font>10/27/2020</p>
 </body>
 </html>
