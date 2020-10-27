@@ -13,8 +13,8 @@
 <h1>title_alternative</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">ARMINDA Use:</font></ins>  [Propose to change the title of this column to it reflects items in this column. Propose to add "alternative titles" to this column, and keep it so specific. ]</dd>
-  <dd><ins><font color="brown">Obligation:</font></ins> Optional</dd>
+  <dd><ins><font color="brown">ARMINDA Use:</font></ins>An alternative title of the described resource including abbreviations and translations </dd>
+  <dd><ins><font color="brown">Obligation:</font></ins> Required, if applicable</dd>
   <dd><ins><font color="brown">Repeatable:</font></ins> Yes</dd>
   <dd><ins><font color="brown">Public Field:</font></ins> Yes</dd>
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>Free text</dd>
@@ -41,7 +41,7 @@
 		<dd>&lt;dc:alternative&gt;{{jsonize(cells["title_alternative"].value).replace('null', '')}} &lt;/dc:alternative&gt;</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/22/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/27/2020</p>
 </dl>
 </body>
 </html>
