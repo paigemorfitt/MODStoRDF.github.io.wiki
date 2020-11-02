@@ -27,34 +27,158 @@
  <table>
   <tr>
     <th>IMI Column</th>
+	<th>Front-end name</th>
     <th>Obligation</th>
     <th>Repeatability</th>
 	<th>Public Field</th>
 	<th>Field Changes</th>
   </tr>
   <tr>
-    <th>abstract</th>
-    <th></th>
-    <th></th>
-	<th></th>
-	<th></th>
-  </tr>
-  <tr>
     <th>box</th>
-    <th></th>
-    <th></th>
-	<th></th>
-	<th></th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
   <tr>
-    <th>MODS/city</th>
-    <th></th>
-    <th></th>
-	<th></th>
-	<th></th>
+    <th>cmodel</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>date_display</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>date_encoded</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>date_issued</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>date_sort</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>issue</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>item_identifier</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>OBJ</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>pages</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>parent</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>PID</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>publication_date</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>rights_statement</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>rowNumber</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>seq_number</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>title</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>volume</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
 </table>  
-	<p><font color="red"><i>Last Updated: </i></font>8/25/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>11/02/2020</p>
 </dl>
 </body>
 </html>
