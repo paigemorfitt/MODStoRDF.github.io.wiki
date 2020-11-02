@@ -15,8 +15,8 @@
 <p><a href="migration-questions.html">See migration questions</a></p>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">ARMINDA Use:</font></ins>Brief summary of the content of the resource</dd>
-  <dd><ins><font color="brown">Obligation: </font></ins> Required</dd>
+  <dd><ins><font color="brown">ARMINDA Use:</font></ins>A summary of the resource, primarily used with scholarship objects</dd>
+  <dd><ins><font color="brown">Obligation: </font></ins> Required, if applicable</dd>
   <dd><ins><font color="brown">Repeatable: </font></ins>Yes</dd>
   <dd><ins><font color="brown">Public Field: </font></ins>Yes</dd>
   <dd><ins><font color="brown">Syntax/Formatting: </font></ins>
@@ -28,7 +28,8 @@
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
 		<li>Use complete sentences</li>
-		</ul>
+		<li>Some contents moved to IMI/description</li>
+	</ul>
 	</dd>
   <dd><font><ins>Field Changes:</ins> </font>Rename to "creators"</dd>
 </dl>
@@ -37,7 +38,6 @@
 	  <dd> <ins><font color="brown">MODS XPath: </font></ins>
 		<li>/mods/abstract</li>
 		<li>/mods/abstract/@displayLabel="Abstract"</li>
-		<li>/mods/abstract/@displayLabel="Description"</li>
 	  </dd>
 		<dd> <ins><font color="brown">RDF XPath: </font></ins>
 		<li>/rdf:RDF/rdf:Description/dc:abstract</li>
@@ -51,7 +51,7 @@
 	<dt>IMI to RDF</dt>
 		<dd>&lt;dc:abstract&gt;{{jsonize(cells["abstract"].value).replace('null', '')}}	&lt;/dc:abstract&gt;</dd>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/02/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>11/02/2020</p>
 </dl>
 </body>
 </html>
