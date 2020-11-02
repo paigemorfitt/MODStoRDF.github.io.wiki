@@ -31,155 +31,255 @@
 <table>
   <tr>
     <th>IMI Column</th>
+	<th>Front-end name</th>
     <th>Obligation</th>
     <th>Repeatability</th>
 	<th>Public Field</th>
 	<th>Field Changes</th>
   </tr>
   <tr>
-	<td><a href="abstract.html">abstract</a>(under review)</td>
-    <td></td>
-    <td></td>
-	<td></td>
-	<td></td>
-  </tr>
-  <tr>
-	<td><a href="access_condition.html">access_condition</a></td>
-    <td>Required, if applicable</td>
-    <td>No</td>
-	<td>Yes</td>
-	<td></td>
-  </tr>
-  <tr>
-    <td><a href="IMI.advisor.html">advisor1*</a></td>
-    <td>Required, if applicable</td>
-    <td>Yes</td>
-	<td>Yes</td>
-	<td>Rename from advisor1 to advisor</td>
-  </tr>
-  <tr>
-    <td><a href="authors.html">authors*</a></td>
-    <td>Required, if applicable</td>
-    <td>Yes</td>
-	<td>Yes</td>
-	<td>Rename from authors to creators</td>
-  </tr>
-  <tr>
-    <td><a href="context_key.html">context_key*</a></td>
+	<td><a href="">[filename field]</a></td>
+	<th>Front-end name</th>
     <td>Required</td>
-    <td>No</td>
-	<td>No</td>
-	<td>Rename from context_key to identifier_unique</td>
-  </tr>
-  <tr>
-    <td><a href="context_key.html">contributor</a></td>
-    <td>Required, if applicable</td>
     <td>Yes</td>
 	<td>Yes</td>
-	<td></td>
+	<td>(under review)</td>
   </tr>
   <tr>
-    <td><a href="department.html">department</a></td>
-    <td>Required, if applicable</td>
-    <td>Yes</td>
-	<td>Yes</td>
-	<td></td>
-   </tr>
-  <tr>
-    <td><a href="extent.html">extent</a></td>
-    <td>Required, if applicable</td>
-    <td>No</td>
-	<td>Yes</td>
-	<td>New field. </td>
+    <th>abstract</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
   <tr>
-	<td><a href="genre.html">genre</a></td>
-    <td>Required, if applicable</td>
-    <td>Yes</td>
-	<td>Yes</td>
-	<td>New field. Comprised of pagecount, and duration</td>
+    <th>access_condition</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
   <tr>
-    <td><a href="graduation_year.html">graduation_year</a></td>
-    <td>Required, if applicable</td>
-    <td>No</td>
-	<td>No</td>
-	<td>Renamed field. - Renamed from graduation_year to year_graduation</td>
-  </tr>
-   <tr>
-	<td><a href="keywords.html">keywords</a></td>
-    <td>Recommended</td>
-    <td>Yes</td>
-	<td>Yes</td>
-	<td>Rename from keywords to subject_keywords.</td>
+    <th>advisors</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
   <tr>
-	<td><a href="language.html">language</a></td>
-    <td>Required, if applicable</td>
-    <td>Yes</td>
-	<td>Yes</td>
-	<td></td>
+    <th>bucket</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
   <tr>
-	<td><a href="mods_date_created_keydate.html">mods_date_created_keydate</a></td>
-    <td>Required, if applicable</td>
-    <td>No</td>
-	<td>No</td>
-	<td>Renamed from mods_date_created_keydate to date_sort</td>
+    <th>cmodel</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
   <tr>
-	<td><a href="mods_display_date.html">mods_display_date</a></td>
-    <td>Required, if applicable</td>
-    <td>No</td>
-	<td>Yes</td>
-	<td>Rename from mods_display_date to date_display</td>
+    <th>coverage_spatial</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
   <tr>
-	<td><a href="nonenglish_title.html">nonenglish_title</a></td>
-    <td>Optional</td>
-    <td>Yes</td>
-	<td>Yes</td>
-	<td>Renamed from nonenglish_title to title_alternative </td>
+    <th>creators</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
   <tr>
-	<td><a href="oai_harvester_date.html">oai_harvester_date</a></td>
-    <td>Required, if applicable</td>
-    <td>No</td>
-	<td>No</td>
-	<td>Renamed from oai_harvester_date to date_encoded</td>
+    <th>date_display</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
   <tr>
-	<td><a href="rights.html">rights*</a></td>
-    <td>Required</td>
-    <td>No</td>
-	<td>Yes</td>
-	<td>Rename from rights to rights_contact</td>
+    <th>date_encoded</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
   <tr>
-	<td><a href="rights_statement.html">rights_statement</a></td>
-    <td>Required</td>
-    <td>No</td>
-	<td>Yes</td>
-	<td></td>
+    <th>date_sort</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
   <tr>
-	<td><a href="title.html">title</a></td>
-    <td>Required</td>
-    <td>No</td>
-	<td>Yes</td>
-	<td></td>
+    <th>department</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
   <tr>
-	<td><a href="work_type.html">work_type</a></td>
-    <td>Required</td>
-    <td>No</td>
-	<td>Yes</td>
-	<td></td>
+    <th>embargo_date</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
-</table>
-<p>*Column to be renamed ; ** New column</p>
+  <tr>
+    <th>extent</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>genre</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>identifier_unique</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>language</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>license_file</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>line_num</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>obj_file</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>parent</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>permanent_url</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>PID</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>rights_contact</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>rights_statement</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>subject_keywords</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>title</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>title_alternative</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>work_type</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>year_graduation</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+<p>*Column renamed ; ** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/25/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>11/02/2020</p>
 </dl>
 </body>
 </html>
