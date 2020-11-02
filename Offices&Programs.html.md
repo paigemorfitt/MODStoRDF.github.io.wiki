@@ -28,79 +28,393 @@
  <table>
   <tr>
     <th>IMI Column</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
     <th>Repeatability</th>
 	<th>Public Field</th>
 	<th>Field Changes</th>
   </tr>
   <tr>
-    <th>abstract</th>
-    <th></th>
-	<th></th>
-	<th></th>
+    <th>[filename field]</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
   <tr>
-    <th>abstract_format</th>
-    <th></th>
-	<th></th>
-	<th>May be removed post migration</th>
+    <th>bucket</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
   <tr>
-    <th>broad_date</th>
-    <th></th>
-	<th></th>
-	<th></th>
+    <th>cmodel</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
   </tr>
   <tr>
-    <th>catalog_id</th>
-    <th></th>
-	<th></th>
-	<th></th>
-  </tr>   
-</table> 
- 
+    <th>creators</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>date_display</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>date_encoded</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>date_sort</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>description</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>extent</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>genre</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>identifier_unique</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>license_file</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>line_num</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>obj_file</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>parent</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>permanent_url</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>PID</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>rights_contact</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>rights_statement</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>source</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>title</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>work_type</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+</table>
  <h2 id="sheehan">Sheehan Gallery</h2>
  <table>
   <tr>
     <th>IMI Column</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
     <th>Repeatability</th>
 	<th>Public Field</th>
 	<th>Field Changes</th>
   </tr>
   <tr>
-    <th>abstract</th>
-    <th></th>
-	<th></th>
-	<th></th>
-  </tr>
-  <tr>
-    <th>abstract_format</th>
-    <th></th>
-	<th></th>
-	<th>May be removed post migration</th>
-  </tr>
-  <tr>
-    <th>accession_number</th>
-    <th></th>
-	<th></th>
-	<th></th>
-  </tr>
-  <tr>
-    <th>authors</th>
-    <th></th>
-	<th></th>
-	<th></th>
-  </tr>   
-</table> 
- <h2 id="harperjoy">Harper Joy</h2>
- <table>
-  <tr>
-    <th>IMI Column</th>
+    <th>[filename field]</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
     <th>Repeatability</th>
 	<th>Public Field</th>
 	<th>Field Changes</th>
   </tr>
-</table> 
-<p><font color="red"><i>Last Updated: </i></font>8/25/2020</p>
+  <tr>
+    <th>bucket</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>campus_location</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>cmodel</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>creators</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>date_display</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>date_encoded</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>date_sort</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>description</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>genre</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>identifier_unique</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>license_file</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>line_num</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>obj_file</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>origin</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>parent</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>permanent_url</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>PID</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>provenance</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>rights_contact</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>rights_statement</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>source</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>title</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+  <tr>
+    <th>work_type</th>
+	<th>Front-end name</th>
+    <th>Obligation</th>
+    <th>Repeatability</th>
+	<th>Public Field</th>
+	<th>Field Changes</th>
+  </tr>
+</table>
+<p><font color="red"><i>Last Updated: </i></font>11/02/2020</p>
 </dl>
 </body>
 </html>
