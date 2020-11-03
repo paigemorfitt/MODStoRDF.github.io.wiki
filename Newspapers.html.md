@@ -20,7 +20,7 @@
 	<th><a href="Theses.html">Theses</a></th>
     <th><a href="Scholarship.html">Scholarship</a></th>
     <th><a href="Offices&Programs.html">Offices & Programs</a></th>
-	<th><a href="Newspapers.html">Newspapers</a></th>
+	<th>Newspapers</th>
   </tr>
  </table>
 <p>Field reflect what is currently being used in Newspapers. No clean up has happened so far. </p>
