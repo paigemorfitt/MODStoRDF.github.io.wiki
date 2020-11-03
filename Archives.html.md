@@ -34,260 +34,260 @@
 	<th>Field Changes</th>
   </tr>
   <tr>
-	<td><a href="">[filename field]</a></td>
-	<th>Front-end name</th>
+	<td>[filename field]</td>
+	<td>Front-end name</td>
     <td>Required</td>
     <td>Yes</td>
 	<td>Yes</td>
 	<td>(under review)</td>
   </tr>
   <tr>
-    <th>abstract</th>
-	<th>Abstract</th>
-    <th>Required</th>
-    <th>Yes</th>
-	<th>Yes</th>
-	<th></th>
+    <td>abstract</td>
+	<td>Abstract</td>
+    <td>Required</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>access_condition</th>
-	<th></th>
-    <th>Required, if applicable</th>
-    <th>No</th>
-	<th>Yes</th>
-	<th></th>
+    <td>access_condition</td>
+	<td></td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>bucket</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>bucket</td>
+	<td></td>
+    <td></td>
+    <td></td>
+	<td></td>
+	<td>Former name "issue"</td>
   </tr>
   <tr>
-    <th>cmodel</th>
-	<th></th>
-    <th>Required</th>
-    <th>No</th>
-	<th>No</th>
-	<th></th>
+    <td>cmodel</td>
+	<td></td>
+    <td>Required</td>
+    <td>No</td>
+	<td>No</td>
+	<td></td>
   </tr>
   <tr>
-    <th>coverage_spatial</th>
-	<th>Coverage</th>
-    <th>Recommended, if applicable</th>
-    <th>Yes</th>
-	<th>Yes</th>
-	<th></th>
+    <td>coverage_spatial</td>
+	<td>Coverage</td>
+    <td>Recommended, if applicable</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>creators</th>
-	<th>Creator(s)</th>
-    <th>Required, if applicable</th>
-    <th>Yes</th>
-	<th>Yes</th>
-	<th>Former name "authors"</th>
+    <td>creators</td>
+	<td>Creator(s)</td>
+    <td>Required, if applicable</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td>Former name "authors"</td>
   </tr>
   <tr>
-    <th>date_display</th>
-	<th>Display Date</th>
-    <th>Required, if applicable</th>
-    <th>No</th>
-	<th>Yes</th>
-	<th>Former name "mods_display_date</th>
+    <td>date_display</td>
+	<td>Display Date</td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td>Former name "mods_display_date</td>
   </tr>
   <tr>
-    <th>date_encoded</th>
-	<th>N/A</th>
-    <th>Required, if applicable</th>
-    <th>No</th>
-	<th>No</th>
-	<th>Former name "oai_harvester_date"</th>
+    <td>date_encoded</td>
+	<td></td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>No</td>
+	<td>Former name "oai_harvester_date"</td>
   </tr>
   <tr>
-    <th>date_sort</th>
-	<th>N/A</th>
-    <th>Required, if applicable</th>
-    <th>No</th>
-	<th>No</th>
-	<th>Former name "mods_date_created_keydate"</th>
+    <td>date_sort</td>
+	<td></td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>No</td>
+	<td>Former name "mods_date_created_keydate"</td>
   </tr>
   <tr>
-    <th>description</th>
-	<th>Description</th>
-    <th>Required</th>
-    <th>Yes</th>
-	<th>Yes</th>
-	<th></th>
+    <td>description</td>
+	<td>Description</td>
+    <td>Required</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>embargo_date</th>
-	<th>Embargo Period</th>
-    <th>Required, if applicable</th>
-    <th>No</th>
-	<th>Yes</th>
-	<th></th>
+    <td>embargo_date</td>
+	<td>Embargo Period</td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>extent</th>
-	<th>Extent</th>
-    <th>Required, if applicable</th>
-    <th>No</th>
-	<th>Yes</th>
-	<th></th>
+    <td>extent</td>
+	<td>Extent</td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>genre</th>
-	<th>Genre</th>
-    <th>Required, if applicable</th>
-    <th>Yes</th>
-	<th>Yes</th>
-	<th></th>
+    <td>genre</td>
+	<td>Genre</td>
+    <td>Required, if applicable</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>identifier_unique</th>
-	<th></th>
-    <th>Required</th>
-    <th>No</th>
-	<th>No</th>
-	<th>Former name "context_key"</th>
+    <td>identifier_unique</td>
+	<td></td>
+    <td>Required</td>
+    <td>No</td>
+	<td>No</td>
+	<td>Former name "context_key"</td>
   </tr>
   <tr>
-    <th>language</th>
-	<th>Language</th>
-    <th>Required, if applicable</th>
-    <th>Yes</th>
-	<th>Yes</th>
-	<th></th>
+    <td>language</td>
+	<td>Language</td>
+    <td>Required, if applicable</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>license_file</th>
-	<th>Required</th>
-    <th>No</th>
-    <th>No</th>
-	<th>No</th>
-	<th></th>
+    <td>license_file</td>
+	<td></td>
+    <td>Required</td>
+    <td>No</td>
+	<td>No</td>
+	<td></td>
   </tr>
   <tr>
-    <th>line_num</th>
-	<th></th>
-    <th>Required</th>
-    <th>No</th>
-	<th>No</th>
-	<th></th>
+    <td>line_num</td>
+	<td></td>
+    <td>Required</td>
+    <td>No</td>
+	<td>No</td>
+	<td></td>
   </tr>
   <tr>
-    <th>obj_file</th>
-	<th></th>
-    <th>Required</th>
-    <th>No</th>
-	<th>No</th>
-	<th></th>
+    <td>obj_file</td>
+	<td></td>
+    <td>Required</td>
+    <td>No</td>
+	<td>No</td>
+	<td></td>
   </tr>
   <tr>
-    <th>parent</th>
-	<th></th>
-    <th>Required</th>
-    <th>No</th>
-	<th>No</th>
-	<th></th>
+    <td>parent</td>
+	<td></td>
+    <td>Required</td>
+    <td>No</td>
+	<td>No</td>
+	<td></td>
   </tr>
   <tr>
-    <th>permanent_url</th>
-	<th>Permanent URL</th>
-    <th>Required</th>
-    <th>No</th>
-	<th>Yes</th>
-	<th></th>
+    <td>permanent_url</td>
+	<td>Permanent URL</td>
+    <td>Required</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>PID</th>
-	<th></th>
-    <th>Required</th>
-    <th>No</th>
-	<th>No</th>
-	<th></th>
+    <td>PID</td>
+	<td></td>
+    <td>Required</td>
+    <td>No</td>
+	<td>No</td>
+	<td></td>
   </tr>
   <tr>
-    <th>production_info</th>
-	<th>Production Info</th>
-    <th>Required, if applicable</th>
-    <th>No</th>
-	<th>Yes</th>
-	<th></th>
+    <td>production_info</td>
+	<td>Production Info</td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>publisher</th>
-	<th>Publisher</th>
-    <th>Recommended, if applicable</th>
-    <th>Yes</th>
-	<th>Yes</th>
-	<th></th>
+    <td>publisher</td>
+	<td>Publisher</td>
+    <td>Recommended, if applicable</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>rights_contact</th>
-	<th>Access Rights</th>
-    <th>Required</th>
-    <th>No</th>
-	<th>Yes</th>
-	<th>Former name "rights"</th>
+    <td>rights_contact</td>
+	<td>Access Rights</td>
+    <td>Required</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td>Former name "rights"</td>
   </tr>
   <tr>
-    <th>rights_statement</th>
-	<th>Rights Statement</th>
-    <th>Required</th>
-    <th>No</th>
-	<th>Yes</th>
-	<th>N/A</th>
+    <td>rights_statement</td>
+	<td>Rights Statement</td>
+    <td>Required</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td>N/A</td>
   </tr>
   <tr>
-    <th>source</th>
-	<th>Source</th>
-    <th>Required, if applicable</th>
-    <th>No</th>
-	<th>Yes</th>
-	<th>N/A</th>
+    <td>source</td>
+	<td>Source</td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td>N/A</td>
   </tr>
   <tr>
-    <th>subject_keywords</th>
-	<th>Subject Headings</th>
-    <th>Recommended</th>
-    <th>Yes</th>
-	<th>Yes</th>
-	<th>Former name "keywords"</th>
+    <td>subject_keywords</td>
+	<td>Subject Headings</td>
+    <td>Recommended</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td>Former name "keywords"</td>
   </tr>
   <tr>
-    <th>title</th>
-	<th></th>
-    <th>Required</th>
-    <th>No</th>
-	<th>Yes</th>
-	<th></th>
+    <td>title</td>
+	<td></td>
+    <td>Required</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>title_alternative</th>
-	<th>Alternative Title</th>
-    <th>Required, if applicable</th>
-    <th>Yes</th>
-	<th>Yes</th>
-	<th>Former name "nonenglish_title"</th>
+    <td>title_alternative</td>
+	<td>Alternative Title</td>
+    <td>Required, if applicable</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td>Former name "nonenglish_title"</td>
   </tr>
   <tr>
-    <th>url_external</th>
-	<th>View Files</th>
-    <th>Required, if applicable</th>
-    <th>No</th>
-	<th>Yes</th>
-	<th>Former name "download_url"</th>
+    <td>url_external</td>
+	<td>View Files</td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td>Former name "download_url"</td>
   </tr>
   <tr>
-    <th>work_type</th>
-	<th>Type of Work</th>
-    <th>Required</th>
-    <th>No</th>
-	<th>Yes</th>
-	<th></th>
+    <td>work_type</td>
+	<td>Type of Work</td>
+    <td>Required</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
 </table>
 
