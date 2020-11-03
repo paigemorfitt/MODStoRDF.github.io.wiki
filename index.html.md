@@ -38,7 +38,7 @@
   <tr>
     <td><a href="abstract.html">abstract</a></td>
     <td><a href="mods.abstract.html">abstract</a></td>
-    <td><a href="rdf.abstract">dc:abstract </a>(under review)</td>
+    <td><a href="rdf.abstract">dc:abstract </a></td>
   </tr>
    <tr>
     <td><a href="access_condition.html">access_condition</a></td>
@@ -56,8 +56,8 @@
     <td>N/A</td>
   </tr>
   <tr>
-    <td>bucket (under review)</td>
-    <td>relatedItem/note</td>
+    <td><a href="bucket.html">bucket</a></td>
+    <td><a href="relateditem_note.html">relatedItem/note</a></td>
     <td>N/A</td>
   </tr>
   <tr>
@@ -272,7 +272,7 @@
 </table>
 <p>** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/27/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>11/03/2020</p>
 </dl>
 </body>
 </html>
