@@ -1,8 +1,6 @@
 <!DOCTYPE html>
 <html>
-<head>
 
-</head>
 <body>
 
 <table style="width:100%">
@@ -19,7 +17,7 @@
    <tr>
     <th><a href="Archives.html">Archives</a></th>
 	<th><a href="Theses.html">Theses</a></th>
-    <th><a href="Scholarship.html">Scholarship</a></th>
+    <th>Scholarship</th>
     <th><a href="Offices&Programs.html">Offices & Programs</a></th>
 	<th><a href="Newspapers.html">Newspapers</a></th>
   </tr>
@@ -37,287 +35,287 @@
 	<th>Field Changes</th>
   </tr>
   <tr>
-	<td><a href="">[filename field]</a></td>
-	<th>Front-end name</th>
+	<td>[filename field]</td>
+	<td>Front-end name</td>
     <td>Required</td>
     <td>Yes</td>
 	<td>Yes</td>
 	<td>(under review)</td>
   </tr>
   <tr>
-    <th>abstract</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>abstract</td>
+	<td>Abstract</td>
+    <td>Required</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>access_condition</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>access_condition</td>
+	<td></td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>advisors</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>advisors</td>
+	<td>Advisor(s)</td>
+    <td>Required, if applicable</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td>Former name "advisor1"</td>
+  </tr>
+   <tr>
+    <td>bucket</td>
+	<td></td>
+    <td></td>
+    <td></td>
+	<td></td>
+	<td>Former name "issue"</td>
+  </tr>
+<tr>
+    <td>cmodel</td>
+	<td></td>
+    <td>Required</td>
+    <td>No</td>
+	<td>No</td>
+	<td></td>
   </tr>
   <tr>
-    <th>bucket</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>contributors</td>
+	<td>Contributor(s)</td>
+    <td>Required, if applicable</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>cmodel</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>coverage_spatial</td>
+	<td>Coverage</td>
+    <td>Recommended, if applicable</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>contributors</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>creators</td>
+	<td>Creator(s)</td>
+    <td>Required, if applicable</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td>Former name "authors"</td>
   </tr>
   <tr>
-    <th>coverage_spatial</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>date_display</td>
+	<td>Display Date</td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td>Former name "mods_display_date</td>
   </tr>
   <tr>
-    <th>creators</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>date_encoded</td>
+	<td></td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>No</td>
+	<td>Former name "oai_harvester_date"</td>
   </tr>
   <tr>
-    <th>date_display</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>date_sort</td>
+	<td></td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>No</td>
+	<td>Former name "mods_date_created_keydate"</td>
   </tr>
   <tr>
-    <th>date_encoded</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>department</td>
+	<td>Major Department or Program</td>
+    <td>Required, if applicable</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>date_sort</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>description</td>
+	<td>Description</td>
+    <td>Required</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>department</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>embargo_date</td>
+	<td>Embargo Period</td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>description</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>extent</td>
+	<td>Extent</td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>embargo_date</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>funding_source</td>
+	<td>Funding</td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>extent</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>genre</td>
+	<td>Genre</td>
+    <td>Required, if applicable</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>funding_source</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>identifier_unique</td>
+	<td></td>
+    <td>Required</td>
+    <td>No</td>
+	<td>No</td>
+	<td>Former name "context_key"</td>
   </tr>
   <tr>
-    <th>genre</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>language</td>
+	<td>Language</td>
+    <td>Required, if applicable</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>identifier_unique</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>license_file</td>
+	<td></td>
+    <td>Required</td>
+    <td>No</td>
+	<td>No</td>
+	<td></td>
   </tr>
   <tr>
-    <th>language</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>line_num</td>
+	<td></td>
+    <td>Required</td>
+    <td>No</td>
+	<td>No</td>
+	<td></td>
   </tr>
   <tr>
-    <th>license_file</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>obj_file</td>
+	<td></td>
+    <td>Required</td>
+    <td>No</td>
+	<td>No</td>
+	<td></td>
   </tr>
   <tr>
-    <th>line_num</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>parent</td>
+	<td></td>
+    <td>Required</td>
+    <td>No</td>
+	<td>No</td>
+	<td></td>
   </tr>
   <tr>
-    <th>obj_file</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>permanent_url</td>
+	<td>Permanent URL</td>
+    <td>Required</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>parent</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>PID</td>
+	<td></td>
+    <td>Required</td>
+    <td>No</td>
+	<td>No</td>
+	<td></td>
   </tr>
   <tr>
-    <th>permanent_url</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>publisher</td>
+	<td>Publisher</td>
+    <td>Recommended, if applicable</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>PID</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>rights_contact</td>
+	<td>Access Rights</td>
+    <td>Required</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td>Former name "rights"</td>
   </tr>
   <tr>
-    <th>publisher</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>rights_statement</td>
+	<td>Rights Statement</td>
+    <td>Required</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td>N/A</td>
   </tr>
   <tr>
-    <th>rights_contact</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>subject_keywords</td>
+	<td>Subject Headings</td>
+    <td>Recommended</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td>Former name "keywords"</td>
   </tr>
   <tr>
-    <th>rights_statement</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>title</td>
+	<td></td>
+    <td>Required</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>subject_keywords</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>title_alternative</td>
+	<td>Alternative Title</td>
+    <td>Required, if applicable</td>
+    <td>Yes</td>
+	<td>Yes</td>
+	<td>Former name "nonenglish_title"</td>
   </tr>
   <tr>
-    <th>title</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>work_type</td>
+	<td>Type of Work</td>
+    <td>Required</td>
+    <td>No</td>
+	<td>Yes</td>
+	<td></td>
   </tr>
   <tr>
-    <th>title_alternative</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>year_conference</td>
+	<td>Conference Year</td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>No</td>
+	<td>Former name "conference_year"</td>
   </tr>
   <tr>
-    <th>work_type</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
+    <td>year_graduation</td>
+	<td>Graduation Year</td>
+    <td>Required, if applicable</td>
+    <td>No</td>
+	<td>No</td>
+	<td>Former name "graduation_year"</td>
   </tr>
-  <tr>
-    <th>year_conference</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
-  </tr>
-  <tr>
-    <th>year_graduation</th>
-	<th>Front-end name</th>
-    <th>Obligation</th>
-    <th>Repeatability</th>
-	<th>Public Field</th>
-	<th>Field Changes</th>
-  </tr>
-<p>*Column renamed ; ** New column</p>
-<p><font color="red"><i>Last Updated: </i></font>11/02/2020</p>
+</table>
+<p><font color="red"><i>Last Updated: </i></font>11/03/2020</p>
 </dl>
 </body>
 </html>
