@@ -1,9 +1,5 @@
 <!DOCTYPE html>
 <html>
-<head>
-
-
-</head>
 <body>
 
 <table style="width:100%">
@@ -293,10 +289,8 @@
 	<th>Yes</th>
 	<th></th>
   </tr>
+</table>
 
-
-
-<p>*Column renamed ; ** New column</p>
 <dl>
 	<p><font color="red"><i>Last Updated: </i></font>11/03/2020</p>
 </dl>
