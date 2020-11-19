@@ -133,9 +133,9 @@
 	<td></td>
   </tr>
   <tr>
-    <td><a href="description.html">description</a>(under construction)</td>
+    <td><a href="description.html">description</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td><a href="RDF.description.html">dc:description</a>(under construction)</td>
+    <td><a href="RDF.description.html">dc:description</a></td>
 	<td>contains html</td>
   </tr>
   <tr>
