@@ -13,7 +13,7 @@
 
 
 
-<h1>[here]</h1>
+<h1>dc:description</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">Definition: </font></ins>An account of the resource. <a href="http://purl.org/dc/terms/description">(reference)</a></dd>
@@ -22,7 +22,7 @@
   <dd><ins><font color="brown">Range: </font></ins> N/A</dd>
   <dd><ins><font color="brown">XPath:</font></ins>
 	<ul>
-		<li>/mods/abstract/@displayLabel</li>
+		<li>/rdf:RDF/rdf:Description/dc:description</li>
 	</ul>
   </dd>
   <dd><ins><font color="brown">IMI Columns: </font></ins>
