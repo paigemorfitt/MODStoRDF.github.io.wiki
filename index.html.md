@@ -98,7 +98,7 @@
   </tr>
   <tr>
     <td><a href="coverage_spatial.html">coverage_spatial</a></td>
-    <td><a href="mods.subject-geographic.html">subject</a></td>
+    <td><a href="mods.subject-geographic.html">subject/geographic</a></td>
     <td><a href="rdf.spatial.html">dc:spatial</a></td>
 	<td>is repeatable</td>
   </tr>
