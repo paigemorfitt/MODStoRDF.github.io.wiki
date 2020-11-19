@@ -151,6 +151,12 @@
 	<td>is repeatable</td>
   </tr>
     <tr>
+    <td><a href="filepath.html">filepath</a></td>
+    <td><a href="mods.identifier.html">identifier</a></td>
+    <td><a href="RDF.isversionof.html">dc:isVersionOf</a></td>
+	<td></td>
+  </tr>
+    <tr>
     <td><a href="funding_source.html">funding_sources</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="RDF.relators-spn.html">relators:spn</a></td>
