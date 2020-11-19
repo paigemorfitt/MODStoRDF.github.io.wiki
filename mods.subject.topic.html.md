@@ -38,7 +38,7 @@
   </dd>
   <dd><ins><font color="brown">IMI Columns: </font></ins>
 	<ul>
-		<li>keywords</li>
+		<li>subject_keywords</li>
 		</ul>
 	</dd>
 	<p><font color="red"><i>Last Updated: </i></font>10/02/2020</p>
