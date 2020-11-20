@@ -130,7 +130,7 @@
     <td><a href="department.html">department</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="RDF.department.html">schema:department</a></td>
-	<td></td>
+	<td>is repeatable</td>
   </tr>
   <tr>
     <td><a href="description.html">description</a></td>
@@ -148,7 +148,7 @@
     <td><a href="extent.html">extent**</a></td>
     <td><a href="mods.physicalDescription-extent.html">physicalDescription/extent</a></td>
     <td><a href="rdf.extent.html">dc:extent</a></td>
-	<td>is repeatable</td>
+	<td></td>
   </tr>
     <tr>
     <td><a href="filepath.html">filepath</a></td>
@@ -166,7 +166,7 @@
     <td><a href="genre.html">genre**</a></td>
     <td><a href="mods.genre.html">genre</a></td>
     <td><a href="rdf.genre.html">schema:genre</a></td>
-	<td></td>
+	<td>is repeatable</td>
   </tr>
      <tr>
     <td><a href="context_key.html">identifier_unique</a></td>
@@ -235,7 +235,7 @@
 	<td></td>
   </tr>
   <tr>
-    <td><a href="production_info.html">production_info</a></td>
+    <td><a href="production_info.html">production_info</a>(under review)</td>
     <td><a href="mods.abstract.html">N/A</a></td>
     <td><a href="rdf.p60127.html">N/A</a></td>
 	<td></td>
@@ -326,7 +326,7 @@
 </table>
 <p>** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>11/19/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>11/20/2020</p>
 </dl>
 </body>
 </html>
