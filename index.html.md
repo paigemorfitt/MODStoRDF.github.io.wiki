@@ -255,7 +255,7 @@
    <tr>
     <td><a href="rights.html">rights_contact</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
-    <td><a href="rdf.accessibilityControl.html">schema:accessibilityControl</a></td>
+    <td><a href="rdf.accessibilityControl.html">schema:accessibilityControl</a>contains html</td>
 	<td></td>
   </tr>
     <td><a href="rights_statement.html">rights_statement</a></td>
