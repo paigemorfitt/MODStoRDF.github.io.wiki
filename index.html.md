@@ -139,7 +139,7 @@
 	<td>contains html</td>
   </tr>
   <tr>
-    <td><a href="embargo_date.html">embargo_date</a>(under review)</td>
+    <td><a href="embargo_date.html">embargo_date</a></td>
     <td><a href="mods.originInfo-dateValid.html">originInfo/dateValid</a></td>
     <td><a href="rdf.availabilityStarts.html">schema:avalibilityStarts</a></td>
 	<td></td>
@@ -153,7 +153,7 @@
     <tr>
     <td><a href="filepath.html">filepath</a></td>
     <td><a href="mods.identifier.html">identifier</a></td>
-    <td><a href="RDF.isversionof.html">dc:isVersionOf</a></td>
+    <td><a href="RDF.rdau.p60487.html">rdau:P60487</a></td>
 	<td></td>
   </tr>
     <tr>
