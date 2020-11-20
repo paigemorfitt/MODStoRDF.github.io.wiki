@@ -255,8 +255,8 @@
    <tr>
     <td><a href="rights.html">rights_contact</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
-    <td><a href="rdf.accessibilityControl.html">schema:accessibilityControl</a>contains html</td>
-	<td></td>
+    <td><a href="rdf.accessibilityControl.html">schema:accessibilityControl</a></td>
+	<td>contains html</td>
   </tr>
     <td><a href="rights_statement.html">rights_statement</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
@@ -326,7 +326,7 @@
 </table>
 <p>** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>11/20/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>11//2020</p>
 </dl>
 </body>
 </html>
