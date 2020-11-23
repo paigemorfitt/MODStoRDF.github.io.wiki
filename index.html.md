@@ -173,7 +173,19 @@
     <td><a href="MODS.identifier.html">identifier</a></td>
     <td><a href="RDF.identifier.html">dc:identifier</a></td>
 	<td></td>
-  </tr>  
+  </tr>
+  <tr>
+    <td><a href="line_num.html">issue</a></td>
+    <td>(uncer construction)</td>
+    <td>(under construction</td>
+	<td></td>
+  </tr>
+  <tr>
+    <td><a href="line_num.html">item_identifier</a></td>
+    <td>(uncer construction)</td>
+    <td>(under construction</td>
+	<td></td>
+  </tr>
    <tr>
     <td><a href="language.html">language</a></td>
     <td><a href="mods.language.languageTerm.html">language/languageTerm</a></td>
