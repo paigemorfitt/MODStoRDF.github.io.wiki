@@ -9,7 +9,7 @@
     <th><a href="#">RDF Fields</a></th>
   </tr>
 </table>
-<h1>oai_harvester_date</h1>
+<h1>date_encoded</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins> Encoded date of creation or publication of the original object with qualifiers and date ranges when applicable</dd>
