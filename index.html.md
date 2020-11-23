@@ -151,7 +151,7 @@
 	<td></td>
   </tr>
     <tr>
-    <td><a href="filepath.html">filepath</a></td>
+    <td><a href="filepath.html">filepath**</a></td>
     <td><a href="mods.identifier.html">identifier</a></td>
     <td><a href="RDF.rdau.p60487.html">rdau:P60487</a></td>
 	<td></td>
@@ -326,7 +326,7 @@
 </table>
 <p>** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>11//2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>11/23/2020</p>
 </dl>
 </body>
 </html>
