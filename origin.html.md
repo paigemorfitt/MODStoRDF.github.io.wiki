@@ -18,7 +18,7 @@
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins>Provides place names associated with the creation or issuance of a resource. </dd>
   <dd><ins><font color="brown">Obligation:</font></ins> Required, if applicable</dd>
-  <dd><ins><font color="brown">Repeatable:</font></ins> No*</dd>
+  <dd><ins><font color="brown">Repeatable:</font></ins> Yes, if applicable*</dd>
   <dd><ins><font color="brown">Public Field:</font></ins>Yes</dd>
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
 	<ul>
@@ -29,7 +29,7 @@
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
 		<li>Field applies to Sheehan collection</li>
-		<li>*unless addressed with a committee</li>
+		<li>*Repeatability only for special cases in Sheehan Gallery Collection</li>
 		</ul>
 	</dd>
   <dd><font color="blue"><i>Field Changes: </i></font>N/A</dd>
@@ -48,7 +48,7 @@
 		<dd>&lt;part&gt;&lt;extent unit="pages"&gt;&lt;total&gt;%value%&lt;/total&gt;&lt;/extent&gt;&lt;/part&gt;</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/09/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/24/2020</p>
 </dl>
 
 </body>
