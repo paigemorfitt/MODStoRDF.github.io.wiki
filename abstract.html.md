@@ -17,7 +17,7 @@
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins>A summary of the resource, primarily used with scholarship objects</dd>
   <dd><ins><font color="brown">Obligation: </font></ins> Required, if applicable</dd>
-  <dd><ins><font color="brown">Repeatable: </font></ins>Yes</dd>
+  <dd><ins><font color="brown">Repeatable: </font></ins>No</dd>
   <dd><ins><font color="brown">Public Field: </font></ins>Yes</dd>
   <dd><ins><font color="brown">Syntax/Formatting: </font></ins>
 	<ul>
@@ -52,7 +52,7 @@
 	<dt>IMI to RDF</dt>
 		<dd>&lt;dc:abstract&gt;{{jsonize(cells["abstract"].value).replace('null', '')}}	&lt;/dc:abstract&gt;</dd>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>11/19/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>11/24/2020</p>
 </dl>
 </body>
 </html>
