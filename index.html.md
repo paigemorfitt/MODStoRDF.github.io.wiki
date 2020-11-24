@@ -220,7 +220,7 @@
     <td><a href="origin.html">origin</a></td>
     <td><a href="mods.originInfo-place-placeTerm.html">originInfo/place/placeTerm</a></td>
     <td><a href="rdf.p60523.html">rdau:P60523</a></td>
-	<td></td>
+	<td>is repeatable</td>
   </tr>
   <tr>
     <td><a href="pages.html">pages</a></td>
@@ -244,12 +244,6 @@
     <td><a href="pid.html">PID</a></td>
     <td>N/A</td>
     <td>N/A</td>
-	<td></td>
-  </tr>
-  <tr>
-    <td><a href="production_info.html">production_info</a>(under review)</td>
-    <td><a href="mods.abstract.html">N/A</a></td>
-    <td><a href="rdf.p60127.html">N/A</a></td>
 	<td></td>
   </tr>
    <tr>
