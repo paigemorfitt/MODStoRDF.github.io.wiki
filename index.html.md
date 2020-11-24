@@ -353,7 +353,7 @@
 	<td></td>
   </tr>
   <tr>
-    <td><a href="RecordSeriesID.html">MODS?RecordSeriesID</a></td>
+    <td><a href="RecordSeriesID.html">MODS/RecordSeriesID</a></td>
     <td>(under construction)</td>
     <td>(under construction)</td>
 	<td></td>
