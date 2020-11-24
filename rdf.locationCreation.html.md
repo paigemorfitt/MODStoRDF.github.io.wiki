@@ -13,7 +13,7 @@
 
 
 
-<h1>schema:locationCreation</h1>
+<h1>schema:locationCreated</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">Definition: </font></ins>The location where the CreativeWork was created, which may not be the same as the location depicted in the CreativeWork.<a href="https://schema.org/locationCreated">(reference)</a></dd>
