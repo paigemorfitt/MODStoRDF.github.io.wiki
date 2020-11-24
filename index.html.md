@@ -257,6 +257,11 @@
     <td><a href="mods.note.html">note</a></td>
     <td><a href="rdf.p60583.html">rdau:P60583</a></td>
 	<td></td>
+  <tr>
+    <td><a href="publication_date.html">publication_date</a></td>
+    <td>(under construction)</td>
+    <td>(under construction)</td>
+	<td></td>
   </tr>
    <tr>
     <td><a href="publisher.html">publisher</a></td>
@@ -273,6 +278,12 @@
     <td><a href="rights_statement.html">rights_statement</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
     <td><a href="rdf.rights.html">dc:rights</a></td>
+	<td></td>
+  </tr>
+  <tr>
+    <td><a href="pid.html">rowNumber</a></td>
+    <td>N/A</td>
+    <td>N/A</td>
 	<td></td>
   </tr>
   <tr>
@@ -335,10 +346,22 @@
     <td><a href="rdf.rdau.p60514.html">rdau:P60514</td>
 	<td></td>
   </tr>
+  <tr>
+    <td><a href="RecordSeries.html">MODS/RecordSeries</a></td>
+    <td>(under construction)</td>
+    <td>(under construction)</td>
+	<td></td>
+  </tr>
+  <tr>
+    <td><a href="RecordSeriesID.html">MODS?RecordSeriesID</a></td>
+    <td>(under construction)</td>
+    <td>(under construction)</td>
+	<td></td>
+  </tr>
 </table>
 <p>** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>11/23/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>11/24/2020</p>
 </dl>
 </body>
 </html>
