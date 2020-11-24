@@ -45,7 +45,7 @@
 </dl>
 <dl>
 	<dt>IMI to RDF</dt>
-		<dd>&lt;part&gt;&lt;extent unit="pages"&gt;&lt;total&gt;%value%&lt;/total&gt;&lt;/extent&gt;&lt;/part&gt;</dd>
+		<dd>&lt;reg:p60523&gt;{{jsonize(cells["origin"].value).replace('null', '')}}&lt;/reg:p60523&gt;</dd>
 </dl>
 </dl>
 	<p><font color="red"><i>Last Updated: </i></font>10/24/2020</p>
