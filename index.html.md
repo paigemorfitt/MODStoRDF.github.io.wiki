@@ -75,7 +75,7 @@
   <tr>
     <td><a href="city.html">city</a></td>
     <td><a href="mods.originInfo-place-placeTerm.html">originInfo/place/placeTerm</a></td>
-    <td><a href="rdf.locationCreation.html">schema:locationCreation</a></td>
+    <td><a href="rdf.locationCreation.html">schema:locationCreated</a></td>
 	<td></td>
   </tr>
    <tr>
@@ -153,7 +153,7 @@
     <tr>
     <td><a href="filepath.html">filepath**</a></td>
     <td><a href="mods.identifier.html">identifier</a></td>
-    <td><a href="RDF.rdau.p60487.html">rdau:P60487</a></td>
+    <td><a href="RDF.rdau.p40077.html">rdau:P40077</a></td>
 	<td></td>
   </tr>
     <tr>
@@ -354,6 +354,12 @@
   </tr>
   <tr>
     <td><a href="RecordSeriesID.html">MODS/RecordSeriesID</a></td>
+    <td>(under construction)</td>
+    <td>(under construction)</td>
+	<td></td>
+  </tr>
+  <tr>
+    <td><a href="RecordSeriesID.html">MODS/placeTerm/@authority="marccountry"</a></td>
     <td>(under construction)</td>
     <td>(under construction)</td>
 	<td></td>
