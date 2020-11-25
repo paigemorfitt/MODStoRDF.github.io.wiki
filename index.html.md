@@ -181,7 +181,7 @@
 	<td></td>
   </tr>
   <tr>
-    <td><a href="line_num.html">item_identifier</a></td>
+    <td><a href="item_identifier.html">item_identifier</a></td>
     <td><a href="MODS.identifier.html">identifier</a></td>
     <td><a href="RDF.schema.identifier.html">schema:identifier</a></td>
 	<td></td>
