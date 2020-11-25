@@ -37,7 +37,7 @@
 <dl>
     <dt><b>XPath</b></dt>
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/identifier/</dd>
-		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/reg:p40077</dd>
+		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/schema:identifier</dd>
 </dl>
 	<p><font color="red"><i>Last Updated: </i></font>11/25/2020</p>
 </dl>
