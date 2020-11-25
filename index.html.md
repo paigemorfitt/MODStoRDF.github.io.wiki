@@ -182,8 +182,8 @@
   </tr>
   <tr>
     <td><a href="line_num.html">item_identifier</a></td>
-    <td>(uncer construction)</td>
-    <td>(under construction</td>
+    <td><a href="MODS.identifier.html">identifier</a></td>
+    <td><a href="RDF.schema.identifier.html">schema:identifier</a></td>
 	<td></td>
   </tr>
    <tr>
