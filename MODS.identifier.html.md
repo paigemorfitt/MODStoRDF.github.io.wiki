@@ -28,6 +28,8 @@
 		<li>/mods/identifier/@displayLabel="Old Catalog Number"</li>
 		<li>/mods/identifier/@displayLabel="Permanent URL"</li>
 		<li>/mods/identifier/@displayLabel="Recommended Citation"</li>
+		<li>/mods/identifier/@type="filepath"</li>
+		<li>/mods/identifier/@type="item identifier"</li>
 	</ul>
   </dd>
   <dd><ins><font color="brown">SOLR:</font></ins>
@@ -49,10 +51,11 @@
 		<li>permanent_url</li>
 		<li>custom_citation</li>
 		<li>recommended_citation</li>
-		<li>filepath</>
+		<li>filepath</li>
+		<li>item_identifier</li>
 		</ul>
 	</dd>
-	<p><font color="red"><i>Last Updated: </i></font>11/19/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>11/25/2020</p>
 </dl>
 
 </body>
