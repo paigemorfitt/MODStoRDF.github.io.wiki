@@ -24,8 +24,8 @@
 		<li>Transcribe the title as accurately as possible</li>
 		<li>Avoid unnecessary punctuation (brackets, periods, quotations, etc)</li>
 		<li>*Non-english titles conventions may vary</li>
-		<li>If no title provided, provide content of item [see master spreadsheet guidelines for specific details]
-		</li>
+		<li>If no title provided, provide content of item [see master spreadsheet guidelines for specific details]</li>
+		<li>Contains HTML, and accents</li>
 	</ul>
   </dd>
   <dd><font color="blue"><i>Field Changes: </i></font> N/A </dd>
@@ -45,7 +45,7 @@
 		<dd>&lt;dc:title&gt;{{jsonize(cells["title"].value).replace('null', '')}}&lt;/dc:title&gt;</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>11/25/2020</p>
 </dl>
 </body>
 </html>
