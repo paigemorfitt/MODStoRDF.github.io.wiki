@@ -175,7 +175,7 @@
 	<td></td>
   </tr>
   <tr>
-    <td><a href="issue.html">issue</a></td>
+    <td><a href="part.issue.html">issue</a></td>
     <td><a href="mods.part-detail-number.html">part/detail/number</a></td>
     <td><a href="RDF.isPartOf.html">dc:isPartOf</a></td>
 	<td></td>
