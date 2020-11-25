@@ -34,7 +34,7 @@
 <dl>
     <dt><b>XPath</b></dt>
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/titleInfo/title</dd>
-		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dc:title back</dd>
+		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dc:title</dd>
 </dl>
 <dl>
 	<dt>IMI to MODS</dt>
