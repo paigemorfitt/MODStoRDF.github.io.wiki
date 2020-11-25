@@ -20,7 +20,6 @@
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
 	<ul>
 		<li>Free text</li>
-
 	</ul>
   </dd>
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>Whitman College Standard Statement</dd>
