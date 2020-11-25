@@ -11,7 +11,7 @@
   </tr>
 </table>
 
-<h1>[here]</h1>
+<h1>IMI/issue</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins>Indicate issue number sequential order of volume</dd>
