@@ -29,25 +29,26 @@
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
 		<li>Possibly required for newspaper module</li>
+		<li>same as line_number</li>
 		</ul>
 	</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>10/12/2020</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font></dd>
 </dl>
 <dl>
 <dl>
     <dt><b>XPath</b></dt>
-	  <dd> <ins><font color="brown">MODS XPath </font></ins> [here]</dd>
-		<dd> <ins><font color="brown">RDF XPath</font></ins>[here]</dd>
+	  <dd> <ins><font color="brown">MODS XPath </font></ins> N/A</dd>
+		<dd> <ins><font color="brown">RDF XPath</font></ins>N/A</dd>
 <dl>
 	<dt>IMI to MODS</dt>
-		<dd>[here]</dd>
+		<dd>N/A</dd>
 </dl>
 <dl>
 	<dt>IMI to RDF</dt>
-		<dd>[here]</dd>
+		<dd>N/A</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>[here]</p>
+	<p><font color="red"><i>Last Updated: </i></font>11/25/2020</p>
 </dl>
 
 </body>
