@@ -25,11 +25,14 @@
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>
   		<li>Library of Congress Subject Headings (LCSH)</li>
 		<li>Medical Subejct Headings (MeSH)</li>
-		<li>Localized Subject List </li>
+		<li>Whitman College localized Subject list</li>
   </dd>
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
 		<li>Field will be used within bounds of staff ability/size of collection</li>
+		<li>Contains content from fromer fields:  IMI/lc_subject, IMI/coverage_spatial, and IMI/subject_area. </li>
+		<li>Contains HTML, accents, and special characters</li>
+		<li>Subject headings will be input into IMI Spreadsheet with no space between separating symbol (either comma or semicolon)</li>
 		</ul>
 	</dd>
   <dd><font color="blue"><i>Field Changes: </i></font>Previous name: keywords</dd>
@@ -51,7 +54,7 @@
 		<dd>&lt;dc:subject&gt;{{jsonize(cells["subject_keywords"].value).replace('null', '')}}&lt;/dc:subject&gt;</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>11/25/2020</p>
 </dl>
 
 </body>
