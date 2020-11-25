@@ -25,7 +25,7 @@
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>Whitman College Standard Statement</dd>
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
-		<li>Contact information should consist of department-level email for department that manages rights/permissions for a given collectio</li>
+		<li>Contact information should consist of department-level email for department that manages rights/permissions for a given collection.</li>
 		</ul>
 	</dd>
   <dd><font color="blue"><i>Field Changes: </i></font>Previous name : rights</dd>
