@@ -16,7 +16,7 @@
 <h1>IMI/seq_number</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">ARMINDA Use:</font></ins>Sequential number for newspapers, required for newspaper module. </dd>
+  <dd><ins><font color="brown">ARMINDA Use:</font></ins>Sequential number that IMI ingest module needs in order to keep the CSV in order, used for newspapers..  </dd>
   <dd><ins><font color="brown">Obligation:</font></ins> Required</dd>
   <dd><ins><font color="brown">Repeatable:</font></ins> No</dd>
   <dd><ins><font color="brown">Public Field:</font></ins>No</dd>
@@ -29,7 +29,7 @@
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
 		<li>Possibly required for newspaper module</li>
-		<li>same as line_number</li>
+		<li>same as IMI/line_number</li>
 		</ul>
 	</dd>
   <dd><font color="blue"><i>Field Changes: </i></font></dd>
