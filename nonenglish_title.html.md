@@ -9,7 +9,6 @@
     <th><a href="#">RDF Fields</a></th>
   </tr>
 </table>
-
 <h1>title_alternative</h1>
 <dl>
   <dt><b>Description</b></dt>
@@ -19,13 +18,14 @@
   <dd><ins><font color="brown">Public Field:</font></ins> Yes</dd>
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>Free text</dd>
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>N/A</dd>
-  
-  <dd><ins><font color="brown">Notes: </font></ins>N/A</dd>
-  
+  <dd><ins><font color="brown">Notes: </font></ins>
+		<ul>
+			<li>An alternative title of the described resource including abbreviations and translations</li>
+			<li>Contains HTML, and accents</li>
+		</ul>
+  </dd>
   <dd><font color="blue"><i>Field Changes: </i></font> Previous name : nonenglish_title</dd>
- 
   </dt>
-
 </dl>
 <dl>
     <dt><b>XPath</b></dt>
@@ -41,7 +41,7 @@
 		<dd>&lt;dc:alternative&gt;{{jsonize(cells["title_alternative"].value).replace('null', '')}} &lt;/dc:alternative&gt;</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/27/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>11/25/2020</p>
 </dl>
 </body>
 </html>
