@@ -40,7 +40,11 @@
 			<li>/mods/part/detail/@type="issue"</li>
 		</ul>
 	  </dd>
-		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/dc:isPartOf</dd>
+		<dd> <ins><font color="brown">RDF XPath</font></ins>
+		<ul>
+		<li>/rdf:RDF/dc:isPartOf</li>
+		</ul>
+		</dd>
 </dl>
 	<p><font color="red"><i>Last Updated: </i></font>11/25/2020</p>
 </dl>
