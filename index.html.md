@@ -175,9 +175,9 @@
 	<td></td>
   </tr>
   <tr>
-    <td><a href="line_num.html">issue</a></td>
-    <td>(uncer construction)</td>
-    <td>(under construction</td>
+    <td><a href="issue.html">issue</a></td>
+    <td><a href="mods.part-detail-number.html">part/detail/number</a></td>
+    <td><a href="RDF.isPartOf.html">dc:isPartOf</a></td>
 	<td></td>
   </tr>
   <tr>
@@ -199,7 +199,7 @@
 	<td></td>
   </tr>
   <tr>
-    <td><a href="line_num.html">line_num</a></td>
+    <td><a href="line_num.html">line_num</a>(under construction)</td>
     <td>N/A</td>
     <td>N/A</td>
 	<td></td>
@@ -361,7 +361,7 @@
 </table>
 <p>** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>11/24/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>11/25/2020</p>
 </dl>
 </body>
 </html>
