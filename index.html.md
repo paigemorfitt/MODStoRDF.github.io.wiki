@@ -68,8 +68,8 @@
   </tr>
   <tr>
     <td><a href="campus_location.html">campus_location</a></td>
-    <td><a href="mods.location-physicalLocation.html">location/physicalLocation</a></td>
-    <td><a href="rdf.contentLocation.html">schema:contentLocation</a></td>
+    <td><a href="mods.location-physicalLocation.html">N/A</a></td>
+    <td><a href="rdf.contentLocation.html">N/A</a></td>
 	<td></td>
   </tr>
   <tr>
@@ -275,7 +275,7 @@
 	<td></td>
   </tr>
   <tr>
-    <td><a href="pid.html">rowNumber</a></td>
+    <td><a href="rowNumber.html">rowNumber</a></td>
     <td>N/A</td>
     <td>N/A</td>
 	<td></td>
@@ -361,7 +361,7 @@
 </table>
 <p>** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>11/25/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/2/2020</p>
 </dl>
 </body>
 </html>
