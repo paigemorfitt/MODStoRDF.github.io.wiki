@@ -353,25 +353,25 @@
 	<td></td>
   </tr>
   <tr>
-    <td><a href="RecordSeriesID.html">MODS/placeTerm/@authority="marccountry"</a></td>
+    <td><a href="RecordSeriesID.html">[MODS/@authority="marccounty" ]*</a></td>
     <td>(under construction)</td>
     <td>(under construction)</td>
 	<td></td>
   </tr>
   <tr>
-    <td><a href="">MODS/relatedItem/@type="succeeding"/originInfo/issuance</a></td>
+    <td><a href="">[MODS/@type="suceeding"/isssuance]*</a></td>
     <td>(under construction)</td>
     <td>(under construction)</td>
 	<td></td>
   </tr>
   <tr>
-    <td><a href="">MODS/relatedItem/@type="succeeding"/originInfo/dateIssued</a></td>
+    <td><a href="">[MODS/@type="succeeding"/dateIssued]*</a></td>
     <td>(under construction)</td>
     <td>(under construction)</td>
 	<td></td>
   </tr>
   <tr>
-    <td><a href="">MODS/relatedItem/@type="succeeding"/originInfo/frequency</a></td>
+    <td><a href="">[MODS/@type="succeeding"/frequency]*</a></td>
     <td>(under construction)</td>
     <td>(under construction)</td>
 	<td></td>
@@ -383,7 +383,7 @@
 	<td></td>
   </tr>
 </table>
-<p>** New column</p>
+<p>** New column, * names shortened</p>
 <dl>
 	<p><font color="red"><i>Last Updated: </i></font>12/4/2020</p>
 </dl>
