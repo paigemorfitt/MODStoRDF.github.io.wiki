@@ -358,10 +358,34 @@
     <td>(under construction)</td>
 	<td></td>
   </tr>
+  <tr>
+    <td><a href="">MODS/relatedItem/@type="succeeding"/originInfo/issuance</a></td>
+    <td>(under construction)</td>
+    <td>(under construction)</td>
+	<td></td>
+  </tr>
+  <tr>
+    <td><a href="">MODS/relatedItem/@type="succeeding"/originInfo/dateIssued</a></td>
+    <td>(under construction)</td>
+    <td>(under construction)</td>
+	<td></td>
+  </tr>
+  <tr>
+    <td><a href="">MODS/relatedItem/@type="succeeding"/originInfo/frequency</a></td>
+    <td>(under construction)</td>
+    <td>(under construction)</td>
+	<td></td>
+  </tr>
+  <tr>
+    <td><a href="">MODS/originInfo/issuance</a></td>
+    <td>(under construction)</td>
+    <td>(under construction)</td>
+	<td></td>
+  </tr>
 </table>
 <p>** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/2/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/4/2020</p>
 </dl>
 </body>
 </html>
