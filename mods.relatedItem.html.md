@@ -38,7 +38,6 @@
 		<li>source</li>
 		</ul>
 	</dd>
-	<p><fo
 	<p><font color="red"><i>Last Updated: </i></font>10/05/2020</p>
 </dl>
 
