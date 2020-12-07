@@ -37,8 +37,9 @@
 	<ul>
 		<li>source</li>
 		</ul>
+	<p>Note: a non-IMI field also contains similar solr as IMI/source
 	</dd>
-	<p><font color="red"><i>Last Updated: </i></font>10/05/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/7/2020</p>
 </dl>
 
 </body>
