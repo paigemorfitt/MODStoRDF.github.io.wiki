@@ -341,51 +341,51 @@
 	<td></td>
   </tr>
   <tr>
-    <td><a href="RecordSeries.html">MODS/RecordSeries</a></td>
-    <td>(under construction)</td>
+    <td><a href="RecordSeries.html">[MODS/RecordSeries]</a></td>
+    <td><a href="mods.relatedItem.html">relatedItem/part/text</a></td>
+    <td><a href="rdf.rdau.p60101.html">rdau:P60101</a></td>
+	<td></td>
+  </tr>
+  <tr>
+    <td><a href="RecordSeriesID.html">[MODS/RecordSeriesID]</a></td>
+    <td>location/holdingSimple/copyInformation</td>
+    <td><a href="rdf.rdau.P60348.html">rdau:P60348</a></td>
+	<td></td>
+  </tr>
+  <tr>
+    <td>N/A</td>
+    <td>MODS/@authority="marccounty"</td>
+    <td><a href="">(under construction)</a></td>
+	<td></td>
+  </tr>
+  <tr>
+    <td><a href="">N/A</a></td>
+    <td>[MODS/@type="suceeding"/isssuance]*<</td>
     <td>(under construction)</td>
 	<td></td>
   </tr>
   <tr>
-    <td><a href="RecordSeriesID.html">MODS/RecordSeriesID</a></td>
-    <td>(under construction)</td>
-    <td>(under construction)</td>
-	<td></td>
-  </tr>
-  <tr>
-    <td><a href="RecordSeriesID.html">[MODS/@authority="marccounty" ]*</a></td>
-    <td>(under construction)</td>
+    <td><a href="">N/A</a></td>
+    <td>[MODS/@type="succeeding"/dateIssued]*</td>
     <td>(under construction)</td>
 	<td></td>
   </tr>
   <tr>
-    <td><a href="">[MODS/@type="suceeding"/isssuance]*</a></td>
-    <td>(under construction)</td>
-    <td>(under construction)</td>
-	<td></td>
-  </tr>
-  <tr>
-    <td><a href="">[MODS/@type="succeeding"/dateIssued]*</a></td>
-    <td>(under construction)</td>
+    <td><a href="">N/A</a></td>
+    <td>[MODS/@type="succeeding"/frequency]*</td>
     <td>(under construction)</td>
 	<td></td>
   </tr>
   <tr>
-    <td><a href="">[MODS/@type="succeeding"/frequency]*</a></td>
-    <td>(under construction)</td>
-    <td>(under construction)</td>
-	<td></td>
-  </tr>
-  <tr>
-    <td><a href="">MODS/originInfo/issuance</a></td>
-    <td>(under construction)</td>
+    <td><a href="">N/A</a></td>
+    <td>MODS/originInfo/issuance</td>
     <td>(under construction)</td>
 	<td></td>
   </tr>
 </table>
 <p>** New column, * names shortened</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/4/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/7/2020</p>
 </dl>
 </body>
 </html>
