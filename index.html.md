@@ -341,13 +341,13 @@
 	<td></td>
   </tr>
   <tr>
-    <td><a href="RecordSeries.html">[MODS/RecordSeries]</a></td>
+    <td>[MODS/RecordSeries]</td>
     <td><a href="mods.relatedItem.html">relatedItem/part/text</a></td>
     <td><a href="rdf.rdau.p60101.html">rdau:P60101</a></td>
 	<td></td>
   </tr>
   <tr>
-    <td><a href="RecordSeriesID.html">[MODS/RecordSeriesID]</a></td>
+    <td>[MODS/RecordSeriesID]</td>
     <td>location/holdingSimple/copyInformation</td>
     <td><a href="rdf.rdau.P60348.html">rdau:P60348</a></td>
 	<td></td>
@@ -355,31 +355,49 @@
   <tr>
     <td>N/A</td>
     <td>MODS/@authority="marccounty"</td>
-    <td><a href="">(under construction)</a></td>
+    <td><a href="">rdau:P60163</a></td>
 	<td></td>
   </tr>
   <tr>
-    <td><a href="">N/A</a></td>
-    <td>[MODS/@type="suceeding"/isssuance]*<</td>
-    <td>(under construction)</td>
+    <td>N/A</td>
+    <td>MODS/relatedItem/@type="succeeding"/originInfo/issuance</td>
+    <td>rdau:P30051</td>
 	<td></td>
   </tr>
   <tr>
-    <td><a href="">N/A</a></td>
-    <td>[MODS/@type="succeeding"/dateIssued]*</td>
-    <td>(under construction)</td>
+    <td>N/A</td>
+    <td>MODS/relatedItem/@type="succeeding"/originInfo/dateIssued/@point="start"</td>
+    <td>schema:startDate</td>
 	<td></td>
   </tr>
   <tr>
-    <td><a href="">N/A</a></td>
-    <td>[MODS/@type="succeeding"/frequency]*</td>
-    <td>(under construction)</td>
+    <td>N/A</td>
+    <td>MODS/relatedItem/@type="succeeding"/originInfo/dateIssued/@point="end"</td>
+    <td>schema:endDate</td>
 	<td></td>
   </tr>
   <tr>
-    <td><a href="">N/A</a></td>
+    <td>N/A</td>
+    <td>MODS/relatedItem/@type="succeeding"/originInfo/frequency</td>
+    <td>rdau:P60583</td>
+	<td></td>
+  </tr>
+  <tr>
+    <td>N/A</td>
     <td>MODS/originInfo/issuance</td>
-    <td>(under construction)</td>
+    <td>rdau;P60049</td>
+	<td></td>
+  </tr>
+  <tr>
+    <td>N/A</td>
+    <td>MODS/Publication Date/point="start"</td>
+    <td>rdau:P60998</td>
+	<td></td>
+  </tr>
+  <tr>
+    <td>N/A</td>
+    <td>MODS/Publication Date/point="end"</td>
+    <td>rdau:61000</td>
 	<td></td>
   </tr>
 </table>
