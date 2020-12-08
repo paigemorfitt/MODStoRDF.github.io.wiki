@@ -19,15 +19,23 @@
   <dd><ins><font color="brown">Range: </font></ins> LinguisticSystem</dd>
   <dd><ins><font color="brown">XPath:</font></ins>
 	<ul>
-		<li>/rdf:RDF/rdf:Description/dc:language</li>
+		<li>/mods/language/languageTerm </li>
+	</ul>
+  </dd>
+  <dd><ins><font color="brown">solr field: </font></ins>
+	<ul>
+		<li>mods_language_languageTerm_code_authority_iso639-2b_ms </li>
+		<li>mods_language_languageTerm_code_ms</li>
+		<li>mods_language_languageTerm_text_ms</li>
 	</ul>
   </dd>
   <dd><ins><font color="brown">IMI Columns: </font></ins>
 	<ul>
 		<li>language</li>
-		</ul>
+		<li>contains non-IMI fields</li>
+	</ul>
 	</dd>
-	<p><font color="red"><i>Last Updated: </i></font>10/02/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/8/2020</p>
 </dl>
 </body>
 </html>
