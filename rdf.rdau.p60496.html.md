@@ -22,15 +22,20 @@
   <dd><ins><font color="brown">Range: </font></ins> N/A</dd>
   <dd><ins><font color="brown">XPath:</font></ins>
 	<ul>
-		<li>/rdf:RDF/rdf:Description/reg:p60496</li>
+		<li>/mods/accessCondition</li>
 	</ul>
+  </dd>
+ <dd><ins><font color="brown">solr field: </font></ins>
+	<ul>
+		<li>mods_accessCondition_Access_Statement_ms</li>
+		<li>mods_accessCondition_ms</li>
   </dd>
   <dd><ins><font color="brown">IMI Columns: </font></ins>
 	<ul>
 		<li>access_condition</li>
 		</ul>
 	</dd>
-	<p><font color="red"><i>Last Updated: </i></font>8/21/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/8/2020</p>
 </dl>
 
 </body>
