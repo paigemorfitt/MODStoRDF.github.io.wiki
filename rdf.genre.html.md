@@ -10,9 +10,6 @@
     <th><a href="RDF.html">RDF Fields</a></th>
   </tr>
 </table>
-
-
-
 <h1>schema:genre</h1>
 <dl>
   <dt><b>Description</b></dt>
@@ -26,12 +23,19 @@
 		<li>/rdf:RDF/rdf:Description/schema:genre</li>
 	</ul>
   </dd>
+  <dd><ins><font color="brown">solr field: </font></ins>
+	<ul>
+		<li>mods_genre_authority_lctgm_ms</li>
+		<li>mods_genre_authority_marcgt_ms</li>
+		<li>mods_genre_ms</li>
+		</ul>
+	</dd>
   <dd><ins><font color="brown">IMI Columns: </font></ins>
 	<ul>
 		<li>genre</li>
 		</ul>
 	</dd>
-	<p><font color="red"><i>Last Updated: </i></font>9/22/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/8/2020</p>
 </dl>
 
 </body>
