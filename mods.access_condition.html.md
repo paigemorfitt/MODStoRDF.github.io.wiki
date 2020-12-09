@@ -33,19 +33,19 @@
   <dd><ins><font color="brown">IMI Columns</font></ins>
 	<ul>
 		<li>access_condition</li>
-		<li>copyright_notes</li>
-		<li>image_captain</li>
-		<li>create_openurl</li>
-		<li>distribution_license</li>
+		<li>copyright_notes (defunct)</li>
+		<li>image_captain (defunct)</li>
+		<li>create_openurl(defunct)</li>
+		<li>distribution_license(defunct)</li>
 		<li>rights</li>
 		<li>rights_statement</li>
-		<li>state</li>
-		<li>terms_of_use</li>
+		<li>state(defunct)</li>
+		<li>terms_of_use(defunct)</li>
 		</ul>
 	</dd>
 </dl>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/29/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/9/2020</p>
 </dl>
 
 </body>
