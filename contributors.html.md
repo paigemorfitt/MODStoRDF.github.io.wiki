@@ -10,7 +10,6 @@
     <th><a href="#">RDF Fields</a></th>
   </tr>
 </table>
-
 <h1>IMI/contributors</h1>  
 <dl>
   <dt><b>Description</b></dt>
@@ -18,6 +17,7 @@
   <dd><ins><font color="brown">Obligation:</font></ins>  Required, if applicable</dd>
   <dd><ins><font color="brown">Repeatable:</font></ins> Yes</dd>
   <dd><ins><font color="brown">Public Field:</font></ins> Yes</dd>
+  <dd><ins><font color="brown">Front-end Name: </font></ins> Contributor(s)</dd>
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
 	<ul>
 		<li>Free text /  RDA 19.2</li>
@@ -25,7 +25,7 @@
 		<li>For multiple authors, separate with semicolon with no space trailing.</li>
 	</ul>
 </dd>
-  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>LCNAF, VIAF, my.whitman</dd>
+  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>LCNAF, VIAF, my.whitman, local names</dd>
   
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
@@ -41,26 +41,22 @@
 		<li>Specific roles are added in parentheses if needed/desired</li>
 		</ul>
 	</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>N/A</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>IMI name made plural</dd>
 </dl>
 <dl>
-    <dt><b>XPath</b></dt>
+    <dt><b>Location</b></dt>
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/name/@displayLabel="Contributor(s)"</dd>
-		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/madsrdf:ctb</dd>
+		<dd> <ins><font color="brown">RDF XPath</font></ins>/[foaf:name]/[relators:ctb]</dd>
+		<dd> <ins><font color="brown">Solr field(s) </font></ins>
+			<li>mods_name_personal_displayLabel_ms</li>
+			<li>mods_name_personal_contributor(s)_ms</li>
+			<li>mods_name_personal_contributor(s)_displayLabel_ms</li>
+			<li>mods_name_personal_contributor(s)_namePart_ms</li>
+			<li>mods_name_personal_contributor(s)_role_roleTerm_ms</li>
+		</dd>
 </dl>
 <dl>
-	<dt>IMI to MODS</dt>
-		<dd>&lt;name displayLabel="Contributor(s)" type="personal"&gt; 
-&lt;namePart&gt;{{jsonize(cells["contributors"].value).replace('null', '')}} 
-&lt;/namePart&gt;&lt;role&gt;&lt;roleTerm&gt;Contributor(s)&lt;/roleTerm&gt;&lt;/role&gt;&lt;/name&gt;</dd>
-</dl>
-<dl>
-	<dt>IMI to RDF</dt>
-		<dd>&lt;madsrdf:ctb&gt;{{jsonize(cells["contributors"].value).replace('null', '')}} 
-&lt;/madsrdf:ctb&gt;</dd>
-</dl>
-</dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/9/2020</p>
 </dl>
 </body>
 </html>
