@@ -45,7 +45,7 @@
 </dl>
 <dl>
     <dt><b>Location</b></dt>
-	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/name/@displayLabel="Contributor(s)"</dd>
+	  <dd> <ins><font color="brown">MODS XPath </font></ins>/mods/name/namePart</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/[foaf:name]/[relators:ctb]</dd>
 		<dd> <ins><font color="brown">Solr field(s) </font></ins>
 			<li>mods_name_personal_displayLabel_ms</li>
