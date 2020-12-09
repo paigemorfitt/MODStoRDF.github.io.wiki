@@ -18,7 +18,7 @@
   <dd><ins><font color="brown">Label:</font></ins>Contributor</dd>
   <dd><ins><font color="brown">Domain: </font></ins>N/A</dd>
   <dd><ins><font color="brown">Range: </font></ins>N/A</dd>
-  <dd><ins><font color="brown">XPath: </font></ins>/rdf:RDF/rdf:Description/madsrdf:ctb</dd>
+  <dd><ins><font color="brown">XPath: </font></ins>[foaf:name]/[relators:ctb]</dd>
   <dd><ins><font color="brown">IMI Columns</font></ins>
 	<ul>
 		<li>contributor</li>
@@ -26,7 +26,7 @@
 	</dd>
 </dl>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/29/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/9/2020</p>
 </dl>
 
 
