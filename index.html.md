@@ -51,7 +51,7 @@
    <tr>
     <td><a href="IMI.advisor.html">advisors</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td><a href="rdf.relators-ths.html">relators:ths</a></td>
+    <td><a href="rdf.relators-ths.html">foaf:name / relators:ths</a></td>
 	<td>is repeatable</td>
   </tr>
    <tr>
@@ -81,7 +81,7 @@
    <tr>
     <td><a href="authors.html">creators</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td><a href="rdf.relators-aut.html">relators:aut</a></td>
+    <td><a href="rdf.relators-aut.html">foaf:name / relators:aut</a></td>
 	<td>is repeatable</td>
   </tr>
   <tr>
@@ -93,7 +93,7 @@
   <tr>
     <td><a href="contributors.html">contributors</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td><a href="rdf.relators-ctb.html">relators:ctb</a></td>
+    <td><a href="rdf.relators-ctb.html">foaf:name / relators:ctb</a></td>
 	<td>is repeatable</td>
   </tr>
   <tr>
@@ -159,7 +159,7 @@
     <tr>
     <td><a href="funding_source.html">funding_sources</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td><a href="RDF.relators-spn.html">relators:spn</a></td>
+    <td><a href="RDF.relators-spn.html">foaf:name / relators:spn</a></td>
 	<td></td>
   </tr>
   <tr>
@@ -249,7 +249,7 @@
    <tr>
     <td><a href="provenance.html">provenance</a></td>
     <td><a href="mods.note.html">note</a></td>
-    <td><a href="rdf.p60583.html">rdau:P60583</a></td>
+    <td><a href="">dc:provenance</a></td>
 	<td></td>
   <tr>
     <td><a href="publication_date.html">publication_date</a></td>
@@ -260,7 +260,7 @@
    <tr>
     <td><a href="publisher.html">publisher</a></td>
     <td><a href="mods.originInfo-publisher.html">originInfo/publisher</a></td>
-    <td><a href="RDF.relators-pbl.html">relators:pbl</a></td>
+    <td><a href="RDF.relators-pbl.html">foaf:name / relators:pbl</a></td>
 	<td>is repeatable</td>
   </tr> 
    <tr>
@@ -379,7 +379,7 @@
   <tr>
     <td>N/A</td>
     <td>MODS/relatedItem/@type="succeeding"/originInfo/frequency</td>
-    <td>rdau:P60583</td>
+    <td><a href="rdf.p60583.html">rdau:P60583</a></td>
 	<td></td>
   </tr>
   <tr>
@@ -401,9 +401,9 @@
 	<td></td>
   </tr>
 </table>
-<p>** New column, * names shortened</p>
+<p>** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/7/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/9/2020</p>
 </dl>
 </body>
 </html>
