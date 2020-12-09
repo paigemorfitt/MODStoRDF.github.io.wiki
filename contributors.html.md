@@ -41,7 +41,7 @@
 		<li>Specific roles are added in parentheses if needed/desired</li>
 		</ul>
 	</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>IMI name made plural</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>former IMI field name : contributor</dd>
 </dl>
 <dl>
     <dt><b>Location</b></dt>
