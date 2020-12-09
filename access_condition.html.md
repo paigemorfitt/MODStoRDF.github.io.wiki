@@ -39,8 +39,9 @@
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/accessCondition/@type="Access Statement"</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/reg:p60496</dd>
 		<dd> <ins><font color="brown">SOLR field(s)</font></ins>
-				<li>"mods_accessCondition_Access_Statement_ms</li>
 				<li>mods_accessCondition_ms</li>
+				<li>mods_accessCondition_ms</li>
+				<li>mods_accessCondition_Access_Statement_ms</li>
 		</dd>
 </dl>
 	<p><font color="red"><i>Last Updated: </i></font>12/9/2020</p>
