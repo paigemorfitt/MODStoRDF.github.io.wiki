@@ -39,14 +39,6 @@
   <dd><ins><font color="brown">XPath</font></ins></dd>
 	<ul>
 		<li>/mods/originInfo/dateOther</li>
-		<li>/mods/originInfo/@displayLabel="Display Date";</li>
-		<li>/mods/originInfo/@displayLabel="OAI Harvester Date";</li>
-		<li>/mods/originInfo/@displayLabel="Graduation Year";</li>
-		<li>/mods/originInfo/dateOther/@type="conference_year";</li>
-		<li>/mods/originInfo/@displayLabel="Broad Date";</li>
-		<li>/mods/originInfo/@displayLabel="Date Created (circa)";</li>
-		<li>/mods/originInfo/dateOther/@type="publication_date";</li>
-		<li>/mods/originInfo/@displayLabel="Broad Date"</li>
 		<li>
 	</ul>
   </dd>
@@ -79,20 +71,20 @@
   </dd> 
   <dd><ins><font color="brown">IMI Columns</font></ins>
 	<ul>
-		<li>mods_display_date</li>
-		<li>oai_harvester_date</li>
-		<li>graduation_year</li>
-		<li>conference_year</li>
-		<li>broad_date</li>
+		<li>date_display</li>
+		<li>date_encoded</li>
+		<li>year_graduation</li>
+		<li>year_conference</li>
+		<li>broad_date (defunct)</li>
 		<li>broad_creation_date</li>
 		<li>date_created</li>
 		<li>publication_date</li>
-		<li>broad_date</li>
+		<li>broad_date(defunct)</li>
 		</ul>
 	</dd>
 </dl>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/24/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/10/2020</p>
 </dl>
 
 </body>
