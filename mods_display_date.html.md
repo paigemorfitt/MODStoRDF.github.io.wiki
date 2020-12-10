@@ -9,7 +9,7 @@
     <th><a href="#">RDF Fields</a></th>
   </tr>
 </table>
-<h1>IMI/mods_display_date</h1>
+<h1>IMI/date_display</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins>  Date of creation or publication of original object in human readable format for public viewing</dd>
@@ -24,7 +24,7 @@
 </dd>
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>N/A</dd>
   <dd><ins><font color="brown">Notes: </font></ins>Contains html, accents, and/or special characters</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>former IMI field name: mods_display_date to date_display</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>former IMI field name: mods_display_date</dd>
 </dl>
 <dl>
     <dt><b>Location</b></dt>
