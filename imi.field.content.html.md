@@ -7,7 +7,7 @@
 
 <table style="width:100%">
   <tr>
-    <th>Main page</th>
+    <th><a href="index.html">Main page</a></th>
 	<th><a href="IMI.html">IMI Columns</a></th>
     <th><a href="MODS.html">MODS Fields</a></th>
     <th><a href="RDF.html">RDF Fields</a></th>
@@ -18,21 +18,24 @@
 
 <dd><ins><font color="brown">Fields that are repeatable </font></ins>
 	<ul>
-	 <li>IMI/column -- MODS -- RDF</li>
+		 <li>IMI/contributors -- MODS/name/namePart -- RDF/[foaf:name]/[relators:ctb] </li>
+		 <li>IMI/creators -- MODS/name/namePart -- RDF/[foaf:name]/[relators:aut] </li>
 	</ul>
 </dd> 
 <dd><ins><font color="brown">Fields with a Controlled Vocabulary</font></ins>
 	<ul>
-	 <li>IMI/column -- MODS -- RDF</li>
+		 <li>IMI/contributors -- MODS/name/namePart -- RDF/[foaf:name]/[relators:ctb] </li>
+		 <li>IMI/creators -- MODS/name/namePart -- RDF/[foaf:name]/[relators:aut] </li>
 	</ul>
 </dd> 
 <dd><ins><font color="brown">Fields with html, accents, or other special characters</font></ins>
 	<ul>
-	 <li>IMI/column -- MODS -- RDF</li>
+		 <li>IMI/contributors -- MODS/name/namePart -- RDF/[foaf:name]/[relators:ctb] </li>
+		 <li>IMI/creators -- MODS/name/namePart -- RDF/[foaf:name]/[relators:aut] </li>
 	</ul>
 </dd> 
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/9/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/10/2020</p>
 </dl>
 </body>
 </html>
