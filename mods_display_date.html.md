@@ -35,7 +35,6 @@
 			<li>mods_originInfo_dateOther_ms: mods_originInfo_dateOther_ms(string)</li>
 			<li>mods_originInfo_displayLabel_ms: mods_originInfo_displayLabel_ms(string)</li>
 			<li>mods_originInfo_type_date_display_dateOther_ms: mods_originInfo_type_date_display_dateOther_ms(string)</li>
-
 		</ul>
 	</dd>
 </dl>
