@@ -44,27 +44,29 @@
 		<dd> <ins><font color="brown">MODS XPath </font></ins> /mods/name/@displayLabel="Creator(s)"</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>[foaf:name]/[relators:aut]</dd>
 		<dd> <ins><font color="brown">Solr Fields</font></ins>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-			<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-		</dd>
+			<ul>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+			</ul>
+	</dd>
 </dl>
 <dl>
 	<p><font color="red"><i>Last Updated: </i></font>12/10/2020</p>
