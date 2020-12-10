@@ -25,6 +25,12 @@
   <dd><ins><font color="brown">Subelements: </font></ins> N/A</dd>
 	<p><font color="red"><i>Last Updated: </i></font>10/12/2020</p>
 </dl>
-
+<table>
+   <tr>
+    <td><a href="language.html">language</a></td>
+    <td><a href="mods.language.languageTerm.html">language/languageTerm</a></td>
+    <td><a href="rdf.language.html">dcterms:language</a></td>
+  </tr>
+</table>
 </body>
 </html>
