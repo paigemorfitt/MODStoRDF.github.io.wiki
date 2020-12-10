@@ -70,11 +70,6 @@
     <td><a href="mods.originInfo-place-placeTerm.html">originInfo/place/placeTerm</a></td>
     <td><a href="rdf.locationCreation.html">schema:locationCreated</a></td>
   </tr>
-   <tr>
-    <td><a href="authors.html">creators</a></td>
-    <td><a href="mods.name.html">name/namePart</a></td>
-    <td><a href="rdf.relators-aut.html">foaf:name / relators:aut</a></td>
-  </tr>
   <tr>
     <td><a href="cmodel.html">cmodel</a></td>
     <td>N/A</td>
@@ -89,6 +84,11 @@
     <td><a href="coverage_spatial.html">coverage_spatial</a></td>
     <td><a href="mods.subject-geographic.html">subject/geographic</a></td>
     <td><a href="rdf.spatial.html">dc:spatial</a></td>
+  </tr>
+   <tr>
+    <td><a href="authors.html">creators</a></td>
+    <td><a href="mods.name.html">name/namePart</a></td>
+    <td><a href="rdf.relators-aut.html">foaf:name / relators:aut</a></td>
   </tr>
     <tr>
     <td><a href="mods_display_date.html">date_display</a></td>
