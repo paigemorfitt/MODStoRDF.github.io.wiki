@@ -48,11 +48,13 @@
 	  <dd> <ins><font color="brown">MODS XPath </font></ins>/mods/name/namePart</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/[foaf:name]/[relators:ctb]</dd>
 		<dd> <ins><font color="brown">Solr field(s) </font></ins>
+			<ul>
 			<li>mods_name_personal_displayLabel_ms</li>
 			<li>mods_name_personal_contributor(s)_ms</li>
 			<li>mods_name_personal_contributor(s)_displayLabel_ms</li>
 			<li>mods_name_personal_contributor(s)_namePart_ms</li>
 			<li>mods_name_personal_contributor(s)_role_roleTerm_ms</li>
+			</ul>
 		</dd>
 </dl>
 <dl>
