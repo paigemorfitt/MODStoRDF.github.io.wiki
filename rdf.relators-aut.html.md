@@ -18,15 +18,15 @@
   <dd><ins><font color="brown">Label:</font></ins>Author</dd>
     <dd><ins><font color="brown">Domain: </font></ins>N/A</dd>
   <dd><ins><font color="brown">Range: </font></ins>N/A</dd>
-  <dd><ins><font color="brown">XPath:</font></ins>/rdf:RDF/rdf:Description/madsrdf:aut</dd>
+  <dd><ins><font color="brown">XPath:</font></ins>[foaf:name/[relators:aut]</dd>
   <dd><ins><font color="brown">IMI Columns</font></ins>
 	<ul>
-		<li>authors</li>
+		<li>creators</li>
 	</ul>
 	</dd>
 </dl>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/29/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/10/2020</p>
 </dl>
 
 
