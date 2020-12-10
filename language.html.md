@@ -17,24 +17,33 @@
   <dd><ins><font color="brown">Obligation:</font></ins>  Required, if applicable</dd>
   <dd><ins><font color="brown">Repeatable:</font></ins> Yes</dd>
   <dd><ins><font color="brown">Public Field:</font></ins> Yes</dd>
-  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
-	<ul>
-		<li>English language name of language</li>
-	</ul>
+  <dd><ins><font color="brown">Front-end name:</font></ins> Language</dd>
+  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>English language name of language
 </dd>
-  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>MARC Standard language code list </dd>
+  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>MARC Standard language code list, or spoken language spelling of language </dd>
   
   <dd><ins><font color="brown">Notes: </font></ins>
-	<li> For multilingual material, include all languages, including English</li>
-	<li>For specific use case, see Mastersheet guidelines.</li>
-  </ul>
+	<ul>
+		<li>For multilingual material, include all languages, including English</li>
+		<li>For specific use case, see Mastersheet guidelines.</li>
+		<li>May use phonetic spelling of language if non-Latain characters are used</li>
+		<li>Newspapers indicate language of content, including English language</li>
+		<li>Newspapers metadata generated in TWIG.</li>
+	</ul>
 	</dd>
   <dd><font color="blue"><i>Field Changes: </i></font>N/A</dd>
 </dl>
 <dl>
-    <dt><b>XPath</b></dt>
-	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/language/languageTerm/@type="text"</dd>
-		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dc:language</dd>
+    <dt><b>Location</b></dt>
+		<dd> <ins><font color="brown">MODS XPath </font></ins> /mods/language/languageTerm/@type="text"</dd>
+		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dcterms:language</dd>
+		<dd> <ins><font color="brown">Solr Field(s)</font></ins>
+			<ul>
+				<li>mods_language_languageTerm_text_ms: mods_language_languageTerm_text_ms(string)</li>
+				<li>mods_language_languageTerm_code_ms: mods_language_languageTerm_code_ms(string)</li>
+				<li>mods_language_languageTerm_code_authority_iso639-2b_ms: mods_language_languageTerm_code_authority_iso639-2b_ms(string)</li>
+			</ul>
+		</dd>
 </dl>
 <dl>
 	<dt>IMI to MODS</dt>
@@ -42,10 +51,10 @@
 </dl>
 <dl>
 	<dt>IMI to RDF</dt>
-		<dd>&lt;dc:language&gt;{{jsonize(cells["language"].value).replace('null', '')}}&lt;/dc:language&gt;</dd>
+		<dd>&lt;dcterms:language&gt;{{jsonize(cells["language"].value).replace('null', '')}}&lt;/dcterms:language&gt;</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/10/2020</p>
 </dl>
 </body>
 </html>
