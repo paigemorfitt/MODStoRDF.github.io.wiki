@@ -10,9 +10,6 @@
     <th><a href="#">RDF Fields</a></th>
   </tr>
 </table>
-
-
-
 <h1>MODS/language</h1>
 <dl>
   <dt><b>Description</b></dt>
@@ -29,16 +26,13 @@
   <dd><ins><font color="brown">XPath:</font></ins>
 	<ul>
 		<li>/mods/language/languageTerm</li>
-		<li>/mods/language/languageTerm/@type="text"</li>
 	</ul>
   </dd>
   <dd><ins><font color="brown">SOLR:</font></ins>
 	<ul>
-		<li>mods_language_languageTerm_code_authority_iso639-2b_ms
-</li>
-		<li>mods_language_languageTerm_code_ms
-</li>
-		<li>mods_language_languageTerm_text_ms</li>
+		<li>mods_language_languageTerm_text_ms: mods_language_languageTerm_text_ms(string)</li>
+		<li>mods_language_languageTerm_code_ms: mods_language_languageTerm_code_ms(string)</li>
+		<li>mods_language_languageTerm_code_authority_iso639-2b_ms: mods_language_languageTerm_code_authority_iso639-2b_ms(string)</li>
 	</ul>
   </dd>
   <dd><ins><font color="brown">IMI Columns: </font></ins>
@@ -46,7 +40,7 @@
 		<li>language</li>
 		</ul>
 	</dd>
-	<p><font color="red"><i>Last Updated: </i></font>10/02/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>10/12/2020</p>
 </dl>
 
 </body>
