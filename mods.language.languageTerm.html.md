@@ -23,7 +23,6 @@
   <dd><ins><font color="brown">Definition: </font></ins>Contains the textual or coded form for the language of the content of the resource (or of the cataloging, in the case of :languageOfCataloging:)<a href="https://www.loc.gov/standards/mods/userguide/language.html#languageterm">(reference)</a>.</dd>
   <dd><ins><font color="brown">Attributes: </font></ins> authority; authorityURI; valueURI; lang; xml:lang; script; transliteration; altRepGroup; type</dd>
   <dd><ins><font color="brown">Subelements: </font></ins> N/A</dd>
-
 	<p><font color="red"><i>Last Updated: </i></font>10/12/2020</p>
 </dl>
 
