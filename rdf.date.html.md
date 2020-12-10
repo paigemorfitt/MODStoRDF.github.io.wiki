@@ -24,15 +24,15 @@
   <dd><ins><font color="brown">Range: </font></ins> Literal</dd>
   <dd><ins><font color="brown">XPath:</font></ins>
 	<ul>
-		<li>/rdf:RDF/rdf:Description/dc:date</li>
+		<li>/rdf:RDF/rdf:Description/dcterms:date</li>
 	</ul>
   </dd>
   <dd><ins><font color="brown">IMI Columns: </font></ins>
 	<ul>
-		<li>mods_display_date</li>
+		<li>date_display</li>
 		</ul>
 	</dd>
-	<p><font color="red"><i>Last Updated: </i></font>10/02/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/10/2020</p>
 </dl>
 
 </body>
