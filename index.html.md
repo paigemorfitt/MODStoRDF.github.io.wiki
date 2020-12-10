@@ -83,7 +83,7 @@
   <tr>
     <td><a href="coverage_spatial.html">coverage_spatial</a></td>
     <td><a href="mods.subject-geographic.html">subject/geographic</a></td>
-    <td><a href="rdf.spatial.html">dc:spatial</a></td>
+    <td><a href="rdf.spatial.html">dcterms:spatial</a></td>
   </tr>
    <tr>
     <td><a href="authors.html">creators</a></td>
@@ -93,7 +93,7 @@
     <tr>
     <td><a href="mods_display_date.html">date_display</a></td>
     <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
-    <td><a href="rdf.date.html">dc:date</a></td>
+    <td><a href="rdf.date.html">dcterms:date</a></td>
   </tr>
    <tr>
     <td><a href="oai_harvester_date.html">date_encoded</a></td>
@@ -103,12 +103,12 @@
    <tr>
     <td><a href="date-issued.html">date_issued</a></td>
     <td><a href="mods.originInfo-dateIssued.html">originInfo/dateIssued</a></td>
-    <td><a href="rdf.valid.html">dc:valid</a></td>
+    <td><a href="rdf.valid.html">dcterms:valid</a></td>
   </tr>
   <tr>
     <td><a href="mods_date_created_keydate.html">date_sort</a></td>
     <td><a href="mods.originInfo-dateCreated.html">originInfo/dateCreated</a></td>
-    <td><a href="rdf.created.html">dc:created</a></td>
+    <td><a href="rdf.created.html">dcterms:created</a></td>
   </tr>
   <tr>
     <td><a href="department.html">department</a></td>
@@ -118,7 +118,7 @@
   <tr>
     <td><a href="description.html">description</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td><a href="RDF.description.html">dc:description</a></td>
+    <td><a href="RDF.description.html">dcterms:description</a></td>
   </tr>
   <tr>
     <td><a href="embargo_date.html">embargo_date</a></td>
@@ -128,7 +128,7 @@
   <tr>
     <td><a href="extent.html">extent**</a></td>
     <td><a href="mods.physicalDescription-extent.html">physicalDescription/extent</a></td>
-    <td><a href="rdf.extent.html">dc:extent</a></td>
+    <td><a href="rdf.extent.html">dcterms:extent</a></td>
   </tr>
     <tr>
     <td><a href="filepath.html">filepath**</a></td>
@@ -153,7 +153,7 @@
   <tr>
     <td><a href="part.issue.html">issue</a></td>
     <td><a href="mods.part-detail-number.html">part/detail/number</a></td>
-    <td><a href="RDF.isPartOf.html">dc:isPartOf</a></td>
+    <td><a href="RDF.isPartOf.html">dcterms:isPartOf</a></td>
   </tr>
   <tr>
     <td><a href="item_identifier.html">item_identifier</a></td>
@@ -163,7 +163,7 @@
    <tr>
     <td><a href="language.html">language</a></td>
     <td><a href="mods.language.languageTerm.html">language/languageTerm</a></td>
-    <td><a href="rdf.language.html">dc:language</a></td>
+    <td><a href="rdf.language.html">dcterms:language</a></td>
   </tr>
   <tr>
     <td><a href="license_file.html">license_file</a></td>
@@ -231,7 +231,7 @@
   </tr>
     <td><a href="rights_statement.html">rights_statement</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
-    <td><a href="rdf.rights.html">dc:rights</a></td>
+    <td><a href="rdf.rights.html">dcterms:rights</a></td>
   </tr>
   <tr>
     <td><a href="rowNumber.html">rowNumber</a></td>
@@ -246,22 +246,22 @@
   <tr>
     <td><a href="source.html">source</a></td>
     <td><a href="mods.relatedItem.html">relatedItem/part/text</a></td>
-    <td><a href="rdf.dc-source.html">dc:source</a></td>
+    <td><a href="rdf.dc-source.html">dcterms:source</a></td>
   </tr>
     <tr>
     <td><a href="keywords.html">subject_keywords</a></td>
     <td><a href="mods.subject.topic.html">subject/topic</a></td>
-    <td><a href="rdf.subject.html">dc:subject</a></td>
+    <td><a href="rdf.subject.html">dcterms:subject</a></td>
   </tr>
   <tr>
     <td><a href="title.html">title</a></td>
     <td><a href="mods.titleInfo.title.html">titleInfo/title</a></td>
-    <td><a href="rdf.title.html">dc:title</a></td>
+    <td><a href="rdf.title.html">dcterms:title</a></td>
   </tr>
     <tr>
     <td><a href="nonenglish_title.html">title_alternative</a></td>
     <td><a href="mods.titleInfo.title.html">titleInfo/title</a></td>
-    <td><a href="rdf.alternative.html">dc:alternative</a></td>
+    <td><a href="rdf.alternative.html">dcterms:alternative</a></td>
   </tr>
   <tr>
     <td><a href="download_url.html">url_external</a></td>
@@ -276,7 +276,7 @@
   <tr>
     <td><a href="work_type.html">work_type</a></td>
     <td><a href="mods.typeOfResource.html">typeOfResource</a></td>
-    <td><a href="rdf.type.html">dc:type</a></td>
+    <td><a href="rdf.type.html">dcterms:type</a></td>
   </tr>
   <tr>
     <td><a href="conference_year.html">year_conference</a></td>
@@ -341,7 +341,7 @@
 </table>
 <p>** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/9/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/10/2020</p>
 </dl>
 </body>
 </html>
