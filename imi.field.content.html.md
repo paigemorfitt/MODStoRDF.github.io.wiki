@@ -20,18 +20,22 @@
 	<ul>
 		 <li>IMI/contributors -- MODS/name/namePart -- RDF/[foaf:name]/[relators:ctb] </li>
 		 <li>IMI/creators -- MODS/name/namePart -- RDF/[foaf:name]/[relators:aut] </li>
+		 <li>IMI/language -- MODS/language/languageTerm -- RDF/dcterms:language </li>
 	</ul>
 </dd> 
 <dd><ins><font color="brown">Fields with a Controlled Vocabulary</font></ins>
 	<ul>
 		 <li>IMI/contributors -- MODS/name/namePart -- RDF/[foaf:name]/[relators:ctb] </li>
 		 <li>IMI/creators -- MODS/name/namePart -- RDF/[foaf:name]/[relators:aut] </li>
+		 <li>IMI/language -- MODS/language/languageTerm -- RDF/dcterms:language </li>
 	</ul>
 </dd> 
 <dd><ins><font color="brown">Fields with html, accents, or other special characters</font></ins>
 	<ul>
 		 <li>IMI/contributors -- MODS/name/namePart -- RDF/[foaf:name]/[relators:ctb] </li>
-		 <li>IMI/creators -- MODS/name/namePart -- RDF/[foaf:name]/[relators:aut] </li>
+		 <li>IMI/creators -- MODS/name/namePart -- RDF/[foaf:name]/[relators:aut]</li>
+		  <li>IMI/date_display -- MODS/originInfo/dateOther -- RDF/dcterms:date</li>
+		  <li>IMI/language -- MODS/language/languageTerm -- RDF/dcterms:language </li>
 	</ul>
 </dd> 
 <dl>
