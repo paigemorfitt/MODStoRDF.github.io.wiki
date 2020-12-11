@@ -55,10 +55,10 @@
 </dl>
 	<p><font color="red"><i>Last Updated: </i></font>12/11/2020</p>
 </dl>
-   <tr>
-    <td><a href="provenance.html">provenance</a></td>
-    <td><a href="mods.note.html">note</a></td>
-    <td><a href="">dc:provenance</a></td>
-  <tr>
+<dl>
+	<dd><b>Related Fields</b></dd>
+    <dd><a href="mods.note.html">note</a></dd>
+    <dd><a href="rdf.dcterms.provenance.html">dcterms:provenance</a></dd>
+</dl>
 </body>
 </html
