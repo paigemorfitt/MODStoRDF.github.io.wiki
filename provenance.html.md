@@ -57,8 +57,10 @@
 </dl>
 <dl>
 	<dd><b>Related Fields</b></dd>
-    <dd><a href="mods.note.html">note</a></dd>
-    <dd><a href="rdf.dcterms.provenance.html">dcterms:provenance</a></dd>
+	<table>
+    <td><a href="mods.note.html">MODS/note</a></td>
+    <td><a href="rdf.dcterms.provenance.html">RDF/dcterms:provenance</a></td>
+	</table>
 </dl>
 </body>
 </html
