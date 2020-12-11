@@ -29,6 +29,7 @@
 	<ul>
 		<li>date_display</li>
 		<li>date_encoded</li>
+		<li>publication_date</li>
 		<li>year_graduation</li>
 		<li>year_conference</li>
 		<li>broad_date (defunct)</li>
