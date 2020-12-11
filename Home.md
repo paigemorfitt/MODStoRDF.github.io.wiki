@@ -92,7 +92,7 @@
   </tr>
     <tr>
     <td><a href="mods_display_date.html">date_display</a></td>
-    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
     <td><a href="rdf.date.html">dcterms:date</a></td>
   </tr>
    <tr>
@@ -216,7 +216,7 @@
     <dd><a href="rdf.dcterms.provenance.html">dcterms:provenance</a></dd>
   <tr>
     <td><a href="publication_date.html">publication_date</a></td>
-    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
     <td><a href="rdf.issue.html">dcterms:issue</a></td>
   </tr>
    <tr>
@@ -280,12 +280,12 @@
   </tr>
   <tr>
     <td><a href="conference_year.html">year_conference</a></td>
-    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
     <td><a href="rdf.rdau.p60526.html">rdau:P60526</a></td>
   </tr>
   <tr>
     <td><a href="graduation_year.html">year_graduation</a></td>
-    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
     <td><a href="rdf.rdau.p60514.html">rdau:P60514</td>
   </tr>
   <tr>
@@ -300,7 +300,7 @@
   </tr>
   <tr>
     <td>[MODS/@authority="marccounty"]</td>
-    <td>relatedItem/originInfo/frequency</td>
+    <td>place/placeTerm</td>
     <td><a href="">rdau:P60163</a></td>
   </tr>
   <tr>
@@ -330,12 +330,12 @@
   </tr>
   <tr>
     <td>[MODS/Publication Date Start]</td>
-    <td>displayLabel/dateOther</td>
+    <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
     <td>rdau:P60998</td>
   </tr>
   <tr>
     <td>[MODS/Publicaton Date End]</td>
-    <td>displayLabel/dateOther</td>
+    <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
     <td>rdau:61000</td>
   </tr>
 </table>
