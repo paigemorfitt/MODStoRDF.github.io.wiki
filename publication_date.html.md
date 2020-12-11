@@ -48,7 +48,7 @@
 <dl>
 	<dd><b>Related Fields</b></dd>
 		<table>
-			<td><a href="mods.originInfo-dateOther.html">MODS/originInfo/dateOther</a></td>
+			<td><a href="mods.originInfo_dateOther.html">MODS/originInfo/dateOther</a></td>
 			<td><a href="rdf.issue.html">RDF/dcterms:issue</a></td>
 		</table>
 </dl>
