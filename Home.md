@@ -97,7 +97,7 @@
   </tr>
    <tr>
     <td><a href="oai_harvester_date.html">date_encoded</a></td>
-    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
     <td><a href="rdf.p60324.html">rdau:P60324</a></td>
   </tr>  
    <tr>
