@@ -19,25 +19,17 @@
   <dd><ins><font color="brown">Definition: </font></ins>General textual information relating to a resource. <a href="http://www.loc.gov/standards/mods/userguide/note.html">(resource)</a></dd>
   <dd><ins><font color="brown">Attributes: </font></ins>lang; xml:lang; script; transliteration; altRepGroup; xlink:href; ID; displayLabel; typeURI; type</dd>
   <dd><ins><font color="brown">Subelements: </font></ins>N/A</dd>
-  <dd><ins><font color="brown">XPath:</font></ins>
-	<ul>
-		<li>/mods/note</li>
-		<li>/mods/note/@displayLabel="Provenance"</li>
-	</ul>
-  </dd>
-  <dd><ins><font color="brown">SOLR:</font></ins>
-	<ul>
-		<li>mods_note_displayLabel_ms</li>
-		<li>mods_note_ms</li>
-	</ul>
-  </dd>
   <dd><ins><font color="brown">IMI Columns: </font></ins>
 	<ul>
 		<li>provenance</li>
 		</ul>
 	</dd>
-	<p><font color="red"><i>Last Updated: </i></font>10/05/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/11/2020</p>
 </dl>
-
+<dl>
+	<dd><b>Related Fields</b></dd>
+    <dd><a href="provenance.html">provenance</a></dd>
+    <dd><a href="rdf.dcterms.provenance.html">dcterms:provenance</a></dd>
+</dl>
 </body>
 </html>
