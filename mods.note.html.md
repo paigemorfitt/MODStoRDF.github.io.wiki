@@ -28,8 +28,10 @@
 </dl>
 <dl>
 	<dd><b>Related Fields</b></dd>
-    <dd><a href="provenance.html">provenance</a></dd>
-    <dd><a href="rdf.dcterms.provenance.html">dcterms:provenance</a></dd>
+		<table>
+			<td><a href="provenance.html">IMI/provenance</a></td>
+			<td><a href="rdf.dcterms.provenance.html">RDF/dcterms:provenance</a></td>
+		</table>
 </dl>
 </body>
 </html>
