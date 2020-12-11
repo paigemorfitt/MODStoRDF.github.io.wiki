@@ -35,7 +35,6 @@
 		<li>broad_date (defunct)</li>
 		<li>broad_creation_date (defunct)</li>
 		<li>date_created(defunct)</li>
-		<li>publication_date</li>
 		<li>broad_date(defunct)</li>
 		</ul>
 	</dd>
