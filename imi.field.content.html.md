@@ -21,6 +21,7 @@
 		 <li>IMI/contributors -- MODS/name/namePart -- RDF/[foaf:name]/[relators:ctb] </li>
 		 <li>IMI/creators -- MODS/name/namePart -- RDF/[foaf:name]/[relators:aut] </li>
 		 <li>IMI/language -- MODS/language/languageTerm -- RDF/dcterms:language </li>
+		 <li>IMI/subject_keywords -- MODS/subject/topic -- RDF/dcterms:subject </li>
 	</ul>
 </dd> 
 <dd><ins><font color="brown">Fields with a Controlled Vocabulary</font></ins>
@@ -28,18 +29,21 @@
 		 <li>IMI/contributors -- MODS/name/namePart -- RDF/[foaf:name]/[relators:ctb] </li>
 		 <li>IMI/creators -- MODS/name/namePart -- RDF/[foaf:name]/[relators:aut] </li>
 		 <li>IMI/language -- MODS/language/languageTerm -- RDF/dcterms:language </li>
+		 <li>IMI/subject_keywords -- MODS/subject/topic -- RDF/dcterms:subject </li>
 	</ul>
 </dd> 
 <dd><ins><font color="brown">Fields with html, accents, or other special characters</font></ins>
 	<ul>
-		 <li>IMI/contributors -- MODS/name/namePart -- RDF/[foaf:name]/[relators:ctb] </li>
-		 <li>IMI/creators -- MODS/name/namePart -- RDF/[foaf:name]/[relators:aut]</li>
-		  <li>IMI/date_display -- MODS/originInfo/dateOther -- RDF/dcterms:date</li>
-		  <li>IMI/language -- MODS/language/languageTerm -- RDF/dcterms:language </li>
+		<li>IMI/contributors -- MODS/name/namePart -- RDF/[foaf:name]/[relators:ctb] </li>
+		<li>IMI/creators -- MODS/name/namePart -- RDF/[foaf:name]/[relators:aut]</li>
+		<li>IMI/date_display -- MODS/originInfo/dateOther -- RDF/dcterms:date</li>
+		<li>IMI/language -- MODS/language/languageTerm -- RDF/dcterms:language </li>
+		<li>IMI/provenance -- MODS/note -- RDF/dcterms:provenance </li>
+		<li>IMI/subject_keywords -- MODS/subject/topic -- RDF/dcterms:subject </li>
 	</ul>
 </dd> 
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/10/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/11/2020</p>
 </dl>
 </body>
 </html>
