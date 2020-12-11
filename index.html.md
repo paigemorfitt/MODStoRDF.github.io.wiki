@@ -213,11 +213,11 @@
    <tr>
     <td><a href="provenance.html">provenance</a></td>
     <td><a href="mods.note.html">note</a></td>
-    <td><a href="">dc:provenance</a></td>
+    <dd><a href="rdf.dcterms.provenance.html">dcterms:provenance</a></dd>
   <tr>
     <td><a href="publication_date.html">publication_date</a></td>
-    <td>(under construction)</td>
-    <td>(under construction)</td>
+    <td><a href="mods.originInfo-dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="rdf.issue.html">dcterms:issue</a></td>
   </tr>
    <tr>
     <td><a href="publisher.html">publisher</a></td>
@@ -299,49 +299,48 @@
     <td><a href="rdf.rdau.P60348.html">rdau:P60348</a></td>
   </tr>
   <tr>
-    <td>N/A</td>
-    <td>MODS/@authority="marccounty"</td>
+    <td>[MODS/@authority="marccounty"]</td>
+    <td>relatedItem/originInfo/frequency</td>
     <td><a href="">rdau:P60163</a></td>
   </tr>
   <tr>
-    <td>N/A</td>
-    <td>MODS/relatedItem/@type="succeeding"/originInfo/issuance</td>
+    <td>[MODS/Succeeding Issueance]</td>
+    <td>relatedItem/originInfo/issuance</td>
     <td>rdau:P30051</td>
   </tr>
   <tr>
-    <td>N/A</td>
-    <td>MODS/relatedItem/@type="succeeding"/originInfo/dateIssued/@point="start"</td>
+    <td>[MODS/dateIssued Start]</td>
+    <td>relatedItem/originInfo/dateIssued</td>
     <td>schema:startDate</td>
   </tr>
   <tr>
-    <td>N/A</td>
-    <td>MODS/relatedItem/@type="succeeding"/originInfo/dateIssued/@point="end"</td>
+    <td>[MODS/dateIssued End]</td>
+    <td>relatedItem/originInfo/dateIssued</td>
     <td>schema:endDate</td>
   </tr>
   <tr>
-    <td>N/A</td>
-    <td>MODS/relatedItem/@type="succeeding"/originInfo/frequency</td>
+    <td>[MODS/Suceeding Frequency]</td>
+    <td>relatedItem/originInfo/frequency</td>
     <td><a href="rdf.p60583.html">rdau:P60583</a></td>
   </tr>
   <tr>
-    <td>N/A</td>
-    <td>MODS/originInfo/issuance</td>
+    <td>[MODS/issuance]</td>
+    <td>originInfo/issuance</td>
     <td>rdau;P60049</td>
   </tr>
   <tr>
-    <td>N/A</td>
-    <td>MODS/Publication Date/point="start"</td>
+    <td>[MODS/Publication Date Start]</td>
+    <td>displayLabel/dateOther</td>
     <td>rdau:P60998</td>
   </tr>
   <tr>
-    <td>N/A</td>
-    <td>MODS/Publication Date/point="end"</td>
+    <td>[MODS/Publicaton Date End]</td>
+    <td>displayLabel/dateOther</td>
     <td>rdau:61000</td>
   </tr>
 </table>
-<p>** New column</p>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/10/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/11/2020</p>
 </dl>
 </body>
 </html>
