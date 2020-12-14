@@ -16,27 +16,22 @@
 <h1>MODS/typeOfResources</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">Definition: </font></ins>A term that specifies the characteristics and general type of content of the resource.<a href="http://www.loc.gov/standards/mods/userguide/typeofresource.html"></a></dd>
+  <dd><ins><font color="brown">Definition: </font></ins>A term that specifies the characteristics and general type of content of the resource.<a href="http://www.loc.gov/standards/mods/userguide/typeofresource.html">(reference)</a></dd>
   <dd><ins><font color="brown">Attributes: </font></ins>authority; authorityURI; valueURI; lang; xml:lang; script; transliteration; altRepGroup; displayLabel; usage; collection; manuscript</dd>
   <dd><ins><font color="brown">Subelements: </font></ins>N/A</dd>
-  <dd><ins><font color="brown">XPath:</font></ins>
-	<ul>
-		<li>[here]</li>
-	</ul>
-  </dd>
-  <dd><ins><font color="brown">SOLR:</font></ins>
-	<ul>
-		<li>/mods/typeOfResource</li>
-		<li>/mods/typeOfResource/@displayLabel="Type of Work"</li>
-	</ul>
-  </dd>
   <dd><ins><font color="brown">IMI Columns: </font></ins>
 	<ul>
 		<li>work_type</li>
 		</ul>
 	</dd>
-	<p><font color="red"><i>Last Updated: </i></font>10/05/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/5/2020</p>
 </dl>
-
+<dl>
+<dd><b>Related Fields</b></dd>
+	<table>
+		<td><a href="work_type.html">IMI/work_type</a></td>
+		<td><a href="rdf.type.html">RDF/dcterms:type</a></td>
+	</table>
+</dl>
 </body>
 </html>
