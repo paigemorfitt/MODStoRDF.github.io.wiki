@@ -10,29 +10,37 @@
   </tr>
 </table>
 
-<h1>work_type</h1>
+<h1>IMI/work_type</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">ARMINDA Use:</font></ins> Basic conceptual indication of the kind of object being described, using broad terms. </dd>
-  <dd><ins><font color="brown">Obligation:</font></ins> Required
+  <dd><ins><font color="brown">Obligation:</font></ins> Required</dd>
   <dd><ins><font color="brown">Repeatable:</font></ins> No</dd>
-  <dd><ins><font color="brown">Public Field:</font></ins> Yes</dd>
+  <dd><ins><font color="brown">Public Field:</font></ins> No</dd>
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>Free text</dd>
-  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>MODS Type of Resource</dd>
+  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>LCSH Resource Types</dd>
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
-		<li>This information should relate to the original object, not the digitized surrogate </li>
+		<li>This information should relate to the original object, not the digitized surrogate</li>
 		<li>If more than one present, record each value in new field</li>
 		<li>Expectation: one type is sufficient for most object, however specific collections may have more guidance on particular cases</li>
 		<li>If a term does not fit, bring to Metadata Working Group</li>
+		<li>Born-digital uses this field for theming</li>
+		<li>Newspaper generates field in TWIG</li>
 	</ul>
   </dd>
-  <dd><font color="blue"><i>Field Changes: </i></font> N/A </dd>
+  <dd><font color="blue"><i>Field Changes: </i></font> Absorbed content from IMI/type_of_work</dd>
 </dl>
 <dl>
-    <dt><b>XPath</b></dt>
-	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/typeOfResource/@displayLabel="Type of Work"</dd>
-		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dc:type</dd>
+    <dt><b>Location</b></dt>
+	<dd> <ins><font color="brown">MODS XPath </font></ins> /mods/typeOfResource </dd>
+	<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dcterms:type</dd>
+	<dd> <ins><font color="brown">Solr Field(s)</font></ins>
+		<ul>
+			<li>mods_typeOfResource_ms: mods_typeOfResource_ms(string)</li>
+			<li>mods_typeOfResource_displayLabel_ms: mods_typeOfResource_displayLabel_ms(string)</li>
+		</ul>
+	</dd>
 </dl>
 <dl>
 	<dt>IMI to MODS</dt>
@@ -40,10 +48,17 @@
 </dl>
 <dl>
 	<dt>IMI to RDF</dt>
-		<dd>&lt;dc:type&gt;{{jsonize(cells["work_type"].value).replace('null', '')}}&lt;/dc:type&gt;</dd>
+		<dd>&lt;dcterms:type&gt;{{jsonize(cells["work_type"].value).replace('null', '')}}&lt;/dcterms:type&gt;</dd>
 </dl>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/19/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/14/2020</p>
+</dl>
+<dl>
+<dd><b>Related Fields</b></dd>
+	<table>
+		<td><a href="mods.typeOfResource.html">MODS/typeOfResource</a></td>
+		<td><a href="rdf.type.html">RDF/dcterms:type</a></td>
+	</table>
 </dl>
 </body>
 </html>
