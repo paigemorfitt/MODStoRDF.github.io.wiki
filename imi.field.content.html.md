@@ -30,6 +30,8 @@
 		 <li>IMI/creators -- MODS/name/namePart -- RDF/[foaf:name]/[relators:aut] </li>
 		 <li>IMI/language -- MODS/language/languageTerm -- RDF/dcterms:language </li>
 		 <li>IMI/subject_keywords -- MODS/subject/topic -- RDF/dcterms:subject </li>
+		 <li>IMI/work_type -- MODS/typeOfResource -- RDF/dcterms:type </li>
+		 <li>IMI/[MODS/RecordSeries] -- MODS/relatedItem/part/text -- RDF/rdau:P60101 </li>
 	</ul>
 </dd> 
 <dd><ins><font color="brown">Fields with html, accents, or other special characters</font></ins>
@@ -43,7 +45,7 @@
 	</ul>
 </dd> 
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/11/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/14/2020</p>
 </dl>
 </body>
 </html>
