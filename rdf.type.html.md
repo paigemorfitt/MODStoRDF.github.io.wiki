@@ -13,7 +13,7 @@
 
 
 
-<h1>dc:type</h1>
+<h1>dcterms:type</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">Definition: </font></ins>The nature or genre of the resource.<a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/type">(reference)</a></dd>
@@ -21,18 +21,19 @@
   <dd><ins><font color="brown">Label: </font></ins>Type</dd>
   <dd><ins><font color="brown">Domain: </font></ins>N/A</dd>
   <dd><ins><font color="brown">Range: </font></ins> N/A</dd>
-  <dd><ins><font color="brown">XPath:</font></ins>
-	<ul>
-		<li>/rdf:RDF/rdf:Description/dc:type</li>
-	</ul>
-  </dd>
   <dd><ins><font color="brown">IMI Columns: </font></ins>
 	<ul>
 		<li>work_type</li>
 		</ul>
 	</dd>
-	<p><font color="red"><i>Last Updated: </i></font>10/06/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/14/2020</p>
 </dl>
-
+<dl>
+<dd><b>Related Fields</b></dd>
+	<table>
+		<td><a href="work_type.html">IMI/work_type</a></td>
+		<td><a href="mods.typeOfResource.html">MODS/typeOfResource</a></td>
+	</table>
+</dl>
 </body>
 </html>
