@@ -45,10 +45,14 @@
 <dl>
 	<dd><b>Related Fields</b></dd>
 		<table>
-			<td><a href="source.html">IMI/source</a></td>
-			<td><a href="rdf.dc.source.html">RDF/dcterms:source</a></td>
-			<td><a href="MODS.recordseries.html">IMI/[MODS/RecordSeries]</a></td>
-			<td><a href="rdf.rdau.p60101.html">RDF/rdau:P60101</a></td>
+			<tr>
+				<td><a href="source.html">IMI/source</a></td>
+				<td><a href="rdf.dc.source.html">RDF/dcterms:source</a></td>
+			</tr>
+			<tr>
+				<td><a href="MODS.recordseries.html">IMI/[MODS/RecordSeries]</a></td>
+				<td><a href="rdf.rdau.p60101.html">RDF/rdau:P60101</a></td>
+			</tr>
 		</table>
 </dl>
 </body>
