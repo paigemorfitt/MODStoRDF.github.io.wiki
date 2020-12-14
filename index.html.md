@@ -122,7 +122,7 @@
   </tr>
   <tr>
     <td><a href="embargo_date.html">embargo_date</a></td>
-    <td><a href="mods.originInfo-dateValid.html">originInfo/dateValid</a></td>
+    <td><a href="mods.originInfo_dateValid.html">originInfo/dateValid</a></td>
     <td><a href="rdf.availabilityStarts.html">schema:avalibilityStarts</a></td>
   </tr>
   <tr>
@@ -217,7 +217,7 @@
   <tr>
     <td><a href="publication_date.html">publication_date</a></td>
     <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
-    <td><a href="rdf.issue.html">dcterms:issue</a></td>
+    <td><a href="rdf.issued.html">dcterms:issued</a></td>
   </tr>
    <tr>
     <td><a href="publisher.html">publisher</a></td>
@@ -245,8 +245,8 @@
   </tr>
   <tr>
     <td><a href="source.html">source</a></td>
-    <td><a href="mods.relatedItem.html">relatedItem/part/text</a></td>
-    <td><a href="rdf.dc-source.html">dcterms:source</a></td>
+    <td><a href="mods.relatedItem.part.text.html">relatedItem/part/text</a></td>
+    <td><a href="rdf.dc.source.html">dcterms:source</a></td>
   </tr>
     <tr>
     <td><a href="keywords.html">subject_keywords</a></td>
@@ -289,8 +289,8 @@
     <td><a href="rdf.rdau.p60514.html">rdau:P60514</td>
   </tr>
   <tr>
-    <td>[MODS/RecordSeries]</td>
-    <td><a href="mods.relatedItem.html">relatedItem/part/text</a></td>
+    <td><a href="MODS.recordseries.html">[MODS/RecordSeries]</a></td>
+    <td><a href="mods.relatedItem.part.text.html">relatedItem/part/text</a></td>
     <td><a href="rdf.rdau.p60101.html">rdau:P60101</a></td>
   </tr>
   <tr>
@@ -330,17 +330,17 @@
   </tr>
   <tr>
     <td>[MODS/Publication Date Start]</td>
-    <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="mods.originInfo-dateIssued.html">originInfo/dateIssued</a></td>
     <td>rdau:P60998</td>
   </tr>
   <tr>
     <td>[MODS/Publicaton Date End]</td>
-    <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="mods.originInfo-dateIssued.html">originInfo/dateIssued</a></td>
     <td>rdau:61000</td>
   </tr>
 </table>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/11/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/14/2020</p>
 </dl>
 </body>
 </html>
