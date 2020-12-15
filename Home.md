@@ -122,7 +122,7 @@
   </tr>
   <tr>
     <td><a href="embargo_date.html">embargo_date</a></td>
-    <td><a href="mods.originInfo-dateValid.html">originInfo/dateValid</a></td>
+    <td><a href="mods.originInfo_dateValid.html">originInfo/dateValid</a></td>
     <td><a href="rdf.availabilityStarts.html">schema:avalibilityStarts</a></td>
   </tr>
   <tr>
@@ -217,7 +217,7 @@
   <tr>
     <td><a href="publication_date.html">publication_date</a></td>
     <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
-    <td><a href="rdf.issue.html">dcterms:issue</a></td>
+    <td><a href="rdf.issued.html">dcterms:issued</a></td>
   </tr>
    <tr>
     <td><a href="publisher.html">publisher</a></td>
@@ -245,8 +245,8 @@
   </tr>
   <tr>
     <td><a href="source.html">source</a></td>
-    <td><a href="mods.relatedItem.html">relatedItem/part/text</a></td>
-    <td><a href="rdf.dc-source.html">dcterms:source</a></td>
+    <td><a href="mods.relatedItem.part.text.html">relatedItem/part/text</a></td>
+    <td><a href="rdf.dc.source.html">dcterms:source</a></td>
   </tr>
     <tr>
     <td><a href="keywords.html">subject_keywords</a></td>
@@ -289,24 +289,24 @@
     <td><a href="rdf.rdau.p60514.html">rdau:P60514</td>
   </tr>
   <tr>
-    <td>[MODS/RecordSeries]</td>
-    <td><a href="mods.relatedItem.html">relatedItem/part/text</a></td>
+    <td><a href="MODS.recordseries.html">[MODS/RecordSeries]</a></td>
+    <td><a href="mods.relatedItem.part.text.html">relatedItem/part/text</a></td>
     <td><a href="rdf.rdau.p60101.html">rdau:P60101</a></td>
   </tr>
   <tr>
-    <td>[MODS/RecordSeriesID]</td>
-    <td>location/holdingSimple/copyInformation</td>
+    <td><a href="MODS.recordseriesid.html">[MODS/RecordSeriesID]</a></td>
+    <td><a href="mods.location.holdingsimple.copyinformation.sublocation.html">location/holdingSimple/copyInformation/subLocation</a></td>
     <td><a href="rdf.rdau.P60348.html">rdau:P60348</a></td>
   </tr>
   <tr>
-    <td>[MODS/@authority="marccounty"]</td>
-    <td>place/placeTerm</td>
-    <td><a href="">rdau:P60163</a></td>
+    <td><a href="MODS.marccounty.html">[MODS/@authority="marccounty"]<a/a></td>
+    <td><a href="mods.place.placeterm.html">place/placeTerm</a></td>
+    <td><a href="rdf.rdau.p60163.html">rdau:P60163</a></td>
   </tr>
   <tr>
-    <td>[MODS/Succeeding Issueance]</td>
-    <td>relatedItem/originInfo/issuance</td>
-    <td>rdau:P30051</td>
+    <td><a href="MODS.succeedingIssuance.html">[MODS/Succeeding Issuance]</a></td>
+    <td><a href="mods.relatedItem.originInfo.issuance.html">relatedItem/originInfo/issuance</a></td>
+    <td><a href="rdf.rdau.p60051.html">rdau:P60051</a></td>
   </tr>
   <tr>
     <td>[MODS/dateIssued Start]</td>
@@ -330,17 +330,17 @@
   </tr>
   <tr>
     <td>[MODS/Publication Date Start]</td>
-    <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="mods.originInfo-dateIssued.html">originInfo/dateIssued</a></td>
     <td>rdau:P60998</td>
   </tr>
   <tr>
     <td>[MODS/Publicaton Date End]</td>
-    <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="mods.originInfo-dateIssued.html">originInfo/dateIssued</a></td>
     <td>rdau:61000</td>
   </tr>
 </table>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/11/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/15/2020</p>
 </dl>
 </body>
 </html>
