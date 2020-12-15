@@ -309,34 +309,34 @@
     <td><a href="rdf.rdau.p60051.html">rdau:P60051</a></td>
   </tr>
   <tr>
-    <td>[MODS/dateIssued Start]</td>
-    <td>relatedItem/originInfo/dateIssued</td>
-    <td>schema:startDate</td>
+    <td><a href="MODS.dateIssued.Start.html">[MODS/dateIssued Start]</a></td>
+    <td><a href="mods.relatedItem.originInfo.dateIssued.html">relatedItem/originInfo/dateIssued</a></td>
+    <td><a href="rdf.schemal.startdate.html">schema:startDate</a></td>
   </tr>
   <tr>
-    <td>[MODS/dateIssued End]</td>
-    <td>relatedItem/originInfo/dateIssued</td>
-    <td>schema:endDate</td>
+    <td><a href="MODS.dateIssued.End.html">[MODS/dateIssued End]</a></td>
+    <td><a href="mods.relatedItem.originInfo.dateIssued.html">relatedItem/originInfo/dateIssued</a></td>
+    <td><a href="rdf.schema.endDate.html">schema:endDate</a></td>
   </tr>
   <tr>
-    <td>[MODS/Suceeding Frequency]</td>
-    <td>relatedItem/originInfo/frequency</td>
+    <td><a href="MODS.succeeding.frequency.html">[MODS/Suceeding Frequency]</a></td>
+    <td><a href="mods.relatedItem.originInfo.frequency.html">relatedItem/originInfo/frequency</a></td>
     <td><a href="rdf.p60583.html">rdau:P60583</a></td>
   </tr>
   <tr>
-    <td>[MODS/issuance]</td>
-    <td>originInfo/issuance</td>
-    <td>rdau;P60049</td>
+    <td><a href="MODS.issuance.html">[MODS/issuance]</a></td>
+    <td><a href="mods.originInfo.issuance.html">originInfo/issuance</a></td>
+    <td><a href="rdf.p60049.tml">rdau:P60049</a></td>
   </tr>
   <tr>
-    <td>[MODS/Publication Date Start]</td>
+    <td><a href="MODS.publicationDateStart.html">[MODS/Publication Date Start]</a></td>
     <td><a href="mods.originInfo-dateIssued.html">originInfo/dateIssued</a></td>
-    <td>rdau:P60998</td>
+    <td><a href="rdf.p60998.html">rdau:P60998</a></td>
   </tr>
   <tr>
-    <td>[MODS/Publicaton Date End]</td>
+    <td><a href="MODS.publicationDateEnd.html">[MODS/Publicaton Date End]<a/></td>
     <td><a href="mods.originInfo-dateIssued.html">originInfo/dateIssued</a></td>
-    <td>rdau:61000</td>
+    <td><a href="rdf.p61000.html">rdau:61000</a></td>
   </tr>
 </table>
 <dl>
