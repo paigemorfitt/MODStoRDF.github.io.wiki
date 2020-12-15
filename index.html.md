@@ -213,7 +213,8 @@
    <tr>
     <td><a href="provenance.html">provenance</a></td>
     <td><a href="mods.note.html">note</a></td>
-    <dd><a href="rdf.dcterms.provenance.html">dcterms:provenance</a></dd>
+    <td><a href="rdf.dcterms.provenance.html">dcterms:provenance</a></td>
+	</tr>
   <tr>
     <td><a href="publication_date.html">publication_date</a></td>
     <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
