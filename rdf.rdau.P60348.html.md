@@ -13,7 +13,7 @@
 
 
 
-<h1>P60348</h1>
+<h1>rdau:P60348</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">Definition: </font></ins>"Relates a resource to a system of arranging materials in an archival resource or a collection.."<a href="www.rdaregistry.info/Elements/u/#P60348">(resource)</a></dd>
