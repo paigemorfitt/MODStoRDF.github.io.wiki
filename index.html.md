@@ -294,19 +294,19 @@
     <td><a href="rdf.rdau.p60101.html">rdau:P60101</a></td>
   </tr>
   <tr>
-    <td>[MODS/RecordSeriesID]</td>
-    <td>location/holdingSimple/copyInformation</td>
+    <td><a href="MODS.recordseriesid.html">[MODS/RecordSeriesID]</a></td>
+    <td><a href="mods.location.holdingsimple.copyinformation.sublocation.html">location/holdingSimple/copyInformation/subLocation</a></td>
     <td><a href="rdf.rdau.P60348.html">rdau:P60348</a></td>
   </tr>
   <tr>
-    <td>[MODS/@authority="marccounty"]</td>
-    <td>place/placeTerm</td>
-    <td><a href="">rdau:P60163</a></td>
+    <td><a href="MODS.marccounty.html">[MODS/@authority="marccounty"]<a/a></td>
+    <td><a href="mods.place.placeterm.html">place/placeTerm</a></td>
+    <td><a href="rdf.rdau.p60163.html">rdau:P60163</a></td>
   </tr>
   <tr>
-    <td>[MODS/Succeeding Issueance]</td>
-    <td>relatedItem/originInfo/issuance</td>
-    <td>rdau:P30051</td>
+    <td><a href="MODS.succeedingIssuance.html">[MODS/Succeeding Issueance]</a></td>
+    <td><a href="mods.relatedItem.originInfo.issuance.html">relatedItem/originInfo/issuance</a></td>
+    <td><a href="rdf.rdau.p30051.html">rdau:P30051</a></td>
   </tr>
   <tr>
     <td>[MODS/dateIssued Start]</td>
@@ -340,7 +340,7 @@
   </tr>
 </table>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/14/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/15/2020</p>
 </dl>
 </body>
 </html>
