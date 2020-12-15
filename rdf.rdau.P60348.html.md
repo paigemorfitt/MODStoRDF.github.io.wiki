@@ -20,18 +20,19 @@
   <dd><ins><font color="brown">Label: </font></ins> is part of resource</dd>
   <dd><ins><font color="brown">Domain: </font></ins> N/A</dd>
   <dd><ins><font color="brown">Range: </font></ins> N/A</dd>
-  <dd><ins><font color="brown">XPath:</font></ins>
-	<ul>
-		<li>(under construction)</li>
-	</ul>
-  </dd>
   <dd><ins><font color="brown">IMI Columns: </font></ins>
 	<ul>
-		<li>N/A</li>
+		<li>[MODS/RecordSeriesID]</li>
 		</ul>
 	</dd>
-	<p><font color="red"><i>Last Updated: </i></font>12/7/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/15/2020</p>
 </dl>
-
+<dl>
+	<dd><b>Related Fields</b></dd>
+		<table>
+			<td><a href="MODS.recordseriesid.html">IMI/[MODS/RecordSeriesID]</a></td>
+			<td><a href="mods.location.holdingsimple.copyinformation.sublocation.html">MODS/location/holdingSimple/copyInformation/subLocation</a></td>
+		</table>
+</dl>
 </body>
 </html>
