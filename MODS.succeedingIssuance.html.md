@@ -29,7 +29,7 @@
 		<li>For necessary purposes, in the case that no remediation / reingest of Newspapers happens, the majority of Newspaper fields will be treated as new fields. </li>
 	</ul>
 </dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>12/15/2020</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>This field is not an official IMI field. It will not become an official IMI field until approved by Metadata Working Group</dd>
 </dl>
 <dl>
 <dl>
