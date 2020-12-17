@@ -315,7 +315,7 @@
     <td><a href="rdf.schemal.startdate.html">schema:startDate</a></td>
   </tr>
   <tr>
-    <td><a href="MODS.dateIssued.End.html">[MODS/dateIssued End]</a></td>
+    <td><a href="MODS.dateIssued.End.html">[MODS/dateIssued.End]</a></td>
     <td><a href="mods.relatedItem.originInfo.dateIssued.html">relatedItem/originInfo/dateIssued</a></td>
     <td><a href="rdf.schema.endDate.html">schema:endDate</a></td>
   </tr>
