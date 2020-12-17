@@ -232,7 +232,7 @@
   </tr>
     <td><a href="rights_statement.html">rights_statement</a></td>
     <td><a href="mods.access_condition.html">accessCondition</a></td>
-    <td><a href="rdf.rights.html">dcterms:rights</a></td>
+    <td><a href="rdf.rdau.P60339.html">rdau:P60339</a></td>
   </tr>
   <tr>
     <td><a href="rowNumber.html">rowNumber</a></td>
@@ -300,7 +300,7 @@
     <td><a href="rdf.rdau.P60348.html">rdau:P60348</a></td>
   </tr>
   <tr>
-    <td><a href="MODS.marccounty.html">[MODS/@authority="marccounty"]<a/a></td>
+    <td><a href="MODS.marccounty.html">[MODS/@authority="marccounty"]</a></td>
     <td><a href="mods.place.placeterm.html">place/placeTerm</a></td>
     <td><a href="rdf.rdau.p60163.html">rdau:P60163</a></td>
   </tr>
@@ -310,7 +310,7 @@
     <td><a href="rdf.rdau.p60051.html">rdau:P60051</a></td>
   </tr>
   <tr>
-    <td><a href="MODS.dateIssued.Start.html">[MODS/dateIssued Start]</a></td>
+    <td><a href="MODS.dateIssued.Start.html">[MODS/dateIssued.Start]</a></td>
     <td><a href="mods.relatedItem.originInfo.dateIssued.html">relatedItem/originInfo/dateIssued</a></td>
     <td><a href="rdf.schemal.startdate.html">schema:startDate</a></td>
   </tr>
