@@ -5,51 +5,52 @@
 <table style="width:100%">
   <tr>
     <th><a href="index.html">Main page</a></th>
-	<th>IMI Columns</th>
+	<th><a href="IMI.html">IMI Columns</a></th>
     <th><a href="MODS.html">MODS Fields</a></th>
-    <th><a href="#">RDF Fields</a></th>
+    <th><a href="RDF.html">RDF Fields</a></th>
   </tr>
 </table>
 
-<h1>rights_statement</h1>
+<h1>IMI/rights_statement</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">ARMINDA Use:</font></ins>URL that indicates copyright and/or creative commons status. Can include free-text explanation of rights.  </dd>
+  <dd><ins><font color="brown">ARMINDA Use:</font></ins>URL that indicates copyright and/or creative commons status supplemented with optional explanatory text. Can include free-text explanation of rights.  </dd>
   <dd><ins><font color="brown">Obligation:</font></ins>Required</dd>
   <dd><ins><font color="brown">Repeatable:</font></ins>No</dd>
   <dd><ins><font color="brown">Public Field:</font></ins>Yes</dd>
-  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
-	<ul>
-		<li>Free-text</li>
-	</ul>
-  </dd>
-  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>RightsStatement.org; CreativeCommons.org</dd>
+  <dd><ins><font color="brown">Front-end Name:</font></ins>Rights Statement</dd>
+  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>Free-text</dd>
+  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>Must contain a url from  RightsStatements.org or CreativeCommons.org</dd>
   <dd><ins><font color="brown">Notes: </font></ins>
-	<ul>
-		<li>At minimum, provide, link.</li>
-		<li>Additional information added if necessary. For specific use case, see Mastersheet guidelines</li>
+		<ul>
+			<li>At minimum, provide, link.</li>
+			<li>Standardized statement varies from collection to collection. For specific use case, see Mastersheet guidelines</li>
 		</ul>
 	</dd>
   <dd><font color="blue"><i>Field Changes: </i></font>N/A</dd>
 </dl>
 <dl>
 <dl>
-    <dt><b>XPath</b></dt>
-	  <dd> <ins><font color="brown">MODS XPath </font></ins>/mods/accessCondition/@displayLabel="Rights Statement"	/mods/accessCondition/@displayLabel="Rights Statement"</dd>
-		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/schema:license</dd>
-<dl>
-	<dt>IMI to MODS</dt>
-		<dd>&lt;accessCondition displayLabel="Rights Statement"&gt;{{jsonize(cells["rights_statement"].value).replace('null', '')}} 
-&lt;/accessCondition&gt;</dd>
+    <dt><b>Location</b></dt>
+		<dd> <ins><font color="brown">MODS XPath </font></ins>/mods/accessCondition</dd>
+		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/reg:P60339</dd>
+		<dd> <ins><font color="brown">Solr Field(s)</font></ins>
+			<ul>
+				<li>mods_accessCondition_displayLabel_ms: mods_accessCondition_displayLabel_ms(string)</li>
+				<li>mods_accessCondition_ms: mods_accessCondition_ms(string)</li>
+				<li>mods_accessCondition_Rights_Statement_ms: mods_accessCondition_Rights_Statement_ms(string)</li>
+			</ul>
+		</dd>
+</dl>
+	<p><font color="red"><i>Last Updated: </i></font>12/17/2020</p>
 </dl>
 <dl>
-	<dt>IMI to RDF</dt>
-		<dd>&lt;schema:license&gt;{{jsonize(cells["rights_statement"].value).replace('null', '')}} 
-&lt;/schema:license&gt;</dd>
+	<dd><b>Related Fields</b></dd>
+		<table>
+			<td><a href="rights_statement.html">IMI/rights_statement</a></td>
+			<td><a href="mods.access_condition.html">MODS/accessCondition</a></td>
+			<td><a href="rdf.rdau.P60339.html">RDF/rdau:P60339</a></td>
+		</table>
 </dl>
-</dl>
-	<p><font color="red"><i>Last Updated: </i></font>8/10/2020</p>
-</dl>
-
 </body>
 </html>
