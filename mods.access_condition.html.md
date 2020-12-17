@@ -14,39 +14,28 @@
 <h1>MODS/accessCondition</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">Definition: </font></ins>Information about restrictions imposed on access to a resource.<a href="https://www.loc.gov/standards/mods/userguide/accesscondition.html"> (resource) </a>
-</dd>
+  <dd><ins><font color="brown">Definition: </font></ins>Information about restrictions imposed on access to a resource.<a href="https://www.loc.gov/standards/mods/userguide/accesscondition.html"> (resource) </a></dd>
   <dd><ins><font color="brown">Attributes: </font></ins> type; displayLabel; altRepGroup; altFormat; contentType; xlink; lang; xml:lang; script; transliteration</dd>
   <dd><ins><font color="brown">Subelements: </font></ins> N/A</dd>
-  <dd><ins><font color="brown">XPath</font></ins></dd>
-		<li>mods/accessCondition/@type="Access Statement"</li>
-		<li>/mods/accessCondition</li>
-	</ul>
-  </dd>
-  <dd><ins><font color="brown">SOLR</font></ins>
-		<ul>
-			<li>mods_accessCondition_ms<\li>
-			<li>mods_accessCondition_displayLabel_ms</li>
-			<li>mods_accessCondition_Access_Statement_ms</li>
-		</ul>
-  </dd>
-  <dd><ins><font color="brown">IMI Columns</font></ins>
-	<ul>
-		<li>access_condition</li>
-		<li>copyright_notes (defunct)</li>
-		<li>image_captain (defunct)</li>
-		<li>create_openurl(defunct)</li>
-		<li>distribution_license(defunct)</li>
-		<li>rights</li>
-		<li>rights_statement</li>
-		<li>state(defunct)</li>
-		<li>terms_of_use(defunct)</li>
-		</ul>
-	</dd>
+<dl>
+	<p><font color="red"><i>Last Updated: </i></font>12/17/2020</p>
 </dl>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/9/2020</p>
+	<dd><b>Related Fields</b></dd>
+		<table>
+		   <tr>
+				<td><a href="access_condition.html">IMI/access_condition</a></td>
+				<td><a href="rdf.rdau.p60496.html">RDF/rdau:P60496</a></td>
+			</tr>
+			<tr>
+				<td><a href="rights.html">IMI/rights_contact</a></td>
+				<td><a href="rdf.accessibilityControl.html">RDF/schema:accessibilityControl</a></td>
+			</tr>
+			<tr>
+				<td><a href="rights_statement.html">IMI/rights_statement</a></td>
+				<td><a href="rdf.rdau.P60339.html">RDF/rdau:P60339</a></td>
+			</tr>
+		</table>
 </dl>
-
 </body>
 </html>
