@@ -7,7 +7,7 @@
     <th><a href="index.html">Main page</a></th>
 	<th><a href="IMI.html">IMI Columns</a></th>
     <th><a href="MODS.html">MODS Fields</a></th>
-    <th><a href="RDF.html">RDF Fields</a></th>>
+    <th><a href="RDF.html">RDF Fields</a></th>
   </tr>
 </table>
 
