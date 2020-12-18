@@ -330,13 +330,13 @@
     <td><a href="rdf.genre.html">schema:genre</a></td>
   </tr>
   <tr>
-    <td><a href="MODS.publicationDateStart.html">[MODS/Publication Date Start]</a></td>
-    <td><a href="mods.originInfo-dateIssued.html">originInfo/dateIssued</a></td>
+    <td><a href="IMI.MODS.publicationDateStart.html">[MODS/Publication Date Start]</a></td>
+    <td><a href="mods.originInfo.dateIssued.html">originInfo/dateIssued</a></td>
     <td><a href="rdf.p60998.html">rdau:P60998</a></td>
   </tr>
   <tr>
     <td><a href="MODS.publicationDateEnd.html">[MODS/Publicaton Date End]<a/></td>
-    <td><a href="mods.originInfo-dateIssued.html">originInfo/dateIssued</a></td>
+    <td><a href="mods.originInfo.dateIssued.html">originInfo/dateIssued</a></td>
     <td><a href="rdf.p61000.html">rdau:61000</a></td>
   </tr>
 </table>
