@@ -19,7 +19,7 @@
   <dd><ins><font color="brown">Repeatable:</font></ins> No</dd>
   <dd><ins><font color="brown">Public Field:</font></ins>No</dd>
   <dd><ins><font color="brown">Syntax/Formatting:</font></ins>Free text</dd>
-  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>[here]</dd>
+  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>MODS Issuance </dd>
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
 		<li>Possible requirement for newspaper module.</li>
