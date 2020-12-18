@@ -305,7 +305,7 @@
     <td><a href="rdf.rdau.p60163.html">rdau:P60163</a></td>
   </tr>
   <tr>
-    <td><a href="MODS.succeedingIssuance.html">[MODS/Succeeding Issuance]</a></td>
+    <td><a href="MODS.succeedingIssuance.html">[MODS/relatedItem/originInfo/issuance]</a></td>
     <td><a href="mods.relatedItem.originInfo.issuance.html">relatedItem/originInfo/issuance</a></td>
     <td><a href="rdf.rdau.p60051.html">rdau:P60051</a></td>
   </tr>
@@ -325,7 +325,7 @@
     <td><a href="rdf.p60583.html">rdau:P60583</a></td>
   </tr>
   <tr>
-    <td><a href="MODS.issuance.html">[MODS/issuance]</a></td>
+    <td><a href="MODS.issuance.html">[MODS/originInfo/issuance]</a></td>
     <td><a href="mods.originInfo.issuance.html">originInfo/issuance</a></td>
     <td><a href="rdf.p60049.tml">rdau:P60049</a></td>
   </tr>
@@ -341,7 +341,7 @@
   </tr>
 </table>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/15/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/18/2020</p>
 </dl>
 </body>
 </html>
