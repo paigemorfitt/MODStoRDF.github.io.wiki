@@ -37,6 +37,18 @@
 	</dd>
 	<p><font color="red"><i>Last Updated: </i></font>12/8/2020</p>
 </dl>
-
+<dl>
+	<dd><b>Related Fields</b></dd>
+		<table>
+			<tr>
+				<td><a href="MODS.succeedingIssuance.html">IMI/[MODS/relatedItem/originInfo/issuance]</a></td>
+				<td><a href="rdf.rdau.p60051.html">RDF/rdau:P60051</a></td>
+			</tr>
+			  <tr>
+				<td><a href="genre.html">IMI/genre</a></td>
+				<td><a href="mods.genre.html">MODS/genre</a></td>
+		  </tr>
+		</table>
+</dl>
 </body>
 </html>
