@@ -5,9 +5,9 @@
 <table style="width:100%">
   <tr>
     <th><a href="index.html">Main page</a></th>
-	<th>IMI Columns</th>
+	<th><a href="IMI.html">IMI Columns</a></th>
     <th><a href="MODS.html">MODS Fields</a></th>
-    <th><a href="#">RDF Fields</a></th>
+    <th><a href="RDF.html">RDF Fields</a></th>
   </tr>
 </table>
 
@@ -39,7 +39,7 @@
 <p><font color="red"><i>Last Updated: </i></font>12/15/2020</p>
 	<dd><b>Related Fields</b></dd>
 		<table>
-			<td><a href="MODS.succeedingIssuance.html">IMI/[MODS/Succeeding Issueance]</a></td>
+			<td><a href="MODS.succeedingIssuance.html">IMI/[MODS/relatedItem/originInfo/issuance]</a></td>
 			<td><a href="rdf.rdau.p60051.html">RDF/rdau:P60051</a></td>
 		</table>
 </dl>
