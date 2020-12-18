@@ -325,7 +325,7 @@
     <td><a href="rdf.p60583.html">rdau:P60583</a></td>
   </tr>
   <tr>
-    <td><a href="MODS.originInfo.issuance.html">[MODS/originInfo/issuance]</a></td>
+    <td><a href="IMI.MODS.originInfo.issuance.html">[MODS/originInfo/issuance]</a></td>
     <td><a href="mods.originInfo.issuance.html">originInfo/issuance</a></td>
     <td><a href="rdf.genre.html">schema:genre</a></td>
   </tr>
