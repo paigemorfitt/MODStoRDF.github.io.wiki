@@ -33,7 +33,7 @@
 <p><font color="red"><i>Last Updated: </i></font>12/18/2020</p>
 	<dd><b>Related Fields</b></dd>
 		<table>
-			<td><a href="mods.genre.html">MODS/genre</a></td>
+			<td><a href="IMI.MODS.originInfo.issuance.html">IMI/[MODS/originInfo/issuance]</a></td>
 			<td><a href="rdf.genre.html">RDF/schema:genre</a></td>
 		</table>
 </dl>
