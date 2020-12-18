@@ -11,40 +11,29 @@
   </tr>
 </table>
 
-<h1>IMI/[MODS/originInfo/issuance]</h1>
+
+
+</dl>
+<h1>MODS/originInfo</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">ARMINDA Use:</font></ins>[nature of publication content]</dd>
-  <dd><ins><font color="brown">Obligation:</font></ins> Required</dd>
-  <dd><ins><font color="brown">Repeatable:</font></ins> No</dd>
-  <dd><ins><font color="brown">Public Field:</font></ins>No</dd>
-  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>Free text</dd>
-  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>MODS Issuance </dd>
-  <dd><ins><font color="brown">Notes: </font></ins>
-	<ul>
-		<li>Possible requirement for newspaper module.</li>
-		<li>Potential required field for newspapers.</li>
-		<li>Unsure how content added to.</li>
-		<li>MODS: collection-level metadata</li>
-		<li>For necessary purposes, in the case that no remediation / reingest of Newspapers happens, the majority of Newspaper fields will be treated as new fields.</li>
-		<li>CV based on MODS restrictions (www.loc.gov/standards/mods/userguide/origininfo.html#issuance)</li>
-	</ul>
-</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>This field is not an official IMI field. It will not become an official IMI field until approved by Metadata Working Group</dd>
+  <dd><ins><font color="brown">Definition: </font></ins>Information about the origin of the resource, including place of origin or publication, publisher/originator, and dates associated with the resource.<a href="http://www.loc.gov/standards/mods/userguide/origininfo.html">(resource)</a></dd>
+  <dd><ins><font color="brown">Attributes: </font></ins> lang; xml:lang; script; transliteration; altRepGroup; dislayLabel; eventType</dd>
+  <dd><ins><font color="brown">Subelements: </font></ins> place; publisher; dateIssued; dateCreated; dateCaptured; dateValid; dateModified; copyrightDate; dateOther; edition; issuance; frequency</dd>
+</dl>
+<h2>MODS/originInfo/issuance</h2>
+<dl>
+  <dt><b>Description</b></dt>
+  <dd><ins><font color="brown">Definition: </font></ins>A term that designates how the resource is issued.<a href="http://www.loc.gov/standards/mods/userguide/origininfo.html#issuance">(resource)</a></dd>
+  <dd><ins><font color="brown">Attributes: </font></ins> N/A</dd>
+  <dd><ins><font color="brown">Subelements: </font></ins>N/A</dd>
+  <dd><ins><font color="brown">Comments: </font></ins>may use one of the following vallows: monograph, single unit, multipart monograph, continuing, serial, integrating resource</dd>
 </dl>
 <dl>
-<dl>
-    <dt><b>XPath</b></dt>
-		<dd> <ins><font color="brown">MODS XPath </font></ins> /mods/originInfo/issuance</dd>
-		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/schema:genre</dd>
-		<dd> <ins><font color="brown">Solr Field(s)</font></ins>mods_originInfo_issuance_ms: mods_originInfo_issuance_ms(string)</dd>
-</dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/18/2020</p>
-</dl>
-<dl>
+<p><font color="red"><i>Last Updated: </i></font>12/18/2020</p>
 	<dd><b>Related Fields</b></dd>
 		<table>
-			<td><a href="mods.originInfo.issuance.html">MODS/originInfo/issuance</a></td>
+			<td><a href="mods.genre.html">MODS/genre</a></td>
 			<td><a href="rdf.genre.html">RDF/schema:genre</a></td>
 		</table>
 </dl>
