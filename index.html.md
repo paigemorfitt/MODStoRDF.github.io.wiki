@@ -126,12 +126,12 @@
     <td><a href="rdf.availabilityStarts.html">schema:avalibilityStarts</a></td>
   </tr>
   <tr>
-    <td><a href="extent.html">extent**</a></td>
+    <td><a href="extent.html">extent</a></td>
     <td><a href="mods.physicalDescription-extent.html">physicalDescription/extent</a></td>
     <td><a href="rdf.extent.html">dcterms:extent</a></td>
   </tr>
     <tr>
-    <td><a href="filepath.html">filepath**</a></td>
+    <td><a href="filepath.html">filepath</a></td>
     <td><a href="mods.identifier.html">identifier</a></td>
     <td><a href="RDF.rdau.p40077.html">rdau:P40077</a></td>
   </tr>
@@ -141,7 +141,7 @@
     <td><a href="RDF.relators-spn.html">foaf:name / relators:spn</a></td>
   </tr>
   <tr>
-    <td><a href="genre.html">genre**</a></td>
+    <td><a href="genre.html">genre</a></td>
     <td><a href="mods.genre.html">genre</a></td>
     <td><a href="rdf.genre.html">schema:genre</a></td>
   </tr>
@@ -305,7 +305,7 @@
     <td><a href="rdf.rdau.p60163.html">rdau:P60163</a></td>
   </tr>
   <tr>
-    <td><a href="MODS.succeedingIssuance.html">[MODS/relatedItem/originInfo/issuance]</a></td>
+    <td><a href="MODS.relatedItem.originInfo.issuance.html">[MODS/relatedItem/originInfo/issuance]</a></td>
     <td><a href="mods.relatedItem.originInfo.issuance.html">relatedItem/originInfo/issuance</a></td>
     <td><a href="rdf.rdau.p60051.html">rdau:P60051</a></td>
   </tr>
@@ -320,14 +320,14 @@
     <td><a href="rdf.schema.endDate.html">schema:endDate</a></td>
   </tr>
   <tr>
-    <td><a href="MODS.succeeding.frequency.html">[MODS/Suceeding Frequency]</a></td>
+    <td><a href="IMI.MODS.relatedItem.originInfo.frequency.html">[MODS/relatedItem/originInfo/frequency]</a></td>
     <td><a href="mods.relatedItem.originInfo.frequency.html">relatedItem/originInfo/frequency</a></td>
     <td><a href="rdf.p60583.html">rdau:P60583</a></td>
   </tr>
   <tr>
-    <td><a href="MODS.issuance.html">[MODS/originInfo/issuance]</a></td>
+    <td><a href="MODS.originInfo.issuance.html">[MODS/originInfo/issuance]</a></td>
     <td><a href="mods.originInfo.issuance.html">originInfo/issuance</a></td>
-    <td><a href="rdf.p60049.tml">rdau:P60049</a></td>
+    <td><a href="rdf.genre.html">schema:genre</a></td>
   </tr>
   <tr>
     <td><a href="MODS.publicationDateStart.html">[MODS/Publication Date Start]</a></td>
