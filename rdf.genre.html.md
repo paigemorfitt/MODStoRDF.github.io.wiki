@@ -18,33 +18,16 @@
   <dd><ins><font color="brown">Label: </font></ins> N/A</dd>
   <dd><ins><font color="brown">Domain: </font></ins> BroadcastChannel, CreativeWork, MusicGroup</dd>
   <dd><ins><font color="brown">Range: </font></ins> Text, URL</dd>
-  <dd><ins><font color="brown">XPath:</font></ins>
-	<ul>
-		<li>/rdf:RDF/rdf:Description/schema:genre</li>
-	</ul>
-  </dd>
-  <dd><ins><font color="brown">solr field: </font></ins>
-	<ul>
-		<li>mods_genre_authority_lctgm_ms</li>
-		<li>mods_genre_authority_marcgt_ms</li>
-		<li>mods_genre_ms</li>
-		</ul>
-	</dd>
-  <dd><ins><font color="brown">IMI Columns: </font></ins>
-	<ul>
-		<li>genre</li>
-		</ul>
-	</dd>
-	<p><font color="red"><i>Last Updated: </i></font>12/8/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/18/2020</p>
 </dl>
 <dl>
 	<dd><b>Related Fields</b></dd>
 		<table>
 			<tr>
-				<td><a href="MODS.succeedingIssuance.html">IMI/[MODS/relatedItem/originInfo/issuance]</a></td>
-				<td><a href="rdf.rdau.p60051.html">RDF/rdau:P60051</a></td>
+				<td><a href="IMI.MODS.originInfo.issuance.html">IMI/[MODS/originInfo/issuance]</a></td>
+				<td><a href="mods.originInfo.issuance.html">MODS/originInfo/issuance</a></td>
 			</tr>
-			  <tr>
+			 <tr>
 				<td><a href="genre.html">IMI/genre</a></td>
 				<td><a href="mods.genre.html">MODS/genre</a></td>
 		  </tr>
