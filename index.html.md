@@ -91,7 +91,7 @@
     <td><a href="rdf.relators-aut.html">foaf:name / relators:aut</a></td>
   </tr>
     <tr>
-    <td><a href="mods_display_date.html">date_display</a></td>
+    <td><a href="imi.date.display.html">date_display</a></td>
     <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
     <td><a href="rdf.date.html">dcterms:date</a></td>
   </tr>
@@ -338,6 +338,11 @@
     <td><a href="IMI.MODS.publicationDateEnd.html">[MODS/Publicaton Date End]<a/></td>
     <td><a href="mods.originInfo.dateIssued.html">originInfo/dateIssued</a></td>
     <td><a href="rdf.rdau.p61000.html">rdau:61000</a></td>
+  </tr>
+  <tr>
+    <td><a href="mods_display_date.html">[MODS/mods_display_date]</a></td>
+    <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="rdf.date.html">dcterms:date</a></td>
   </tr>
 </table>
 <dl>
