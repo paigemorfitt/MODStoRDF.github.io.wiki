@@ -38,7 +38,7 @@
   <tr>
     <td><a href="abstract.html">abstract</a></td>
     <td><a href="mods.abstract.html">abstract</a></td>
-    <td><a href="rdf.abstract">dc:abstract </a></td>
+    <td><a href="rdf.abstract.html">dcterms:abstract </a></td>
   </tr>
    <tr>
     <td><a href="access_condition.html">access_condition</a></td>
@@ -335,9 +335,9 @@
     <td><a href="rdf.p60998.html">rdau:P60998</a></td>
   </tr>
   <tr>
-    <td><a href="MODS.publicationDateEnd.html">[MODS/Publicaton Date End]<a/></td>
+    <td><a href="IMI.MODS.publicationDateEnd.html">[MODS/Publicaton Date End]<a/></td>
     <td><a href="mods.originInfo.dateIssued.html">originInfo/dateIssued</a></td>
-    <td><a href="rdf.p61000.html">rdau:61000</a></td>
+    <td><a href="rdf.rdau.p61000.html">rdau:61000</a></td>
   </tr>
 </table>
 <dl>
