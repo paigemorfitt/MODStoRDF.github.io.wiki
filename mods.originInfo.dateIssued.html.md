@@ -46,6 +46,10 @@
 				<td><a href="IMI.MODS.publicationDateStart.html">IMI/[MODS/Publication Date Start]</a></td>
 				<td><a href="rdf.p60998.html">RDF/rdau:P60998</a></td>
 			</tr>
+			<tr>
+				<td><a href="IMI.MODS.publicationDateEnd.html">IMI/[MODS/Publicaton Date End]<a/></td>
+				<td><a href="rdf.rdau.p61000.html">RDF/rdau:61000</a></td>
+			 </tr>
 		</table>
 </dl>
 </body>
