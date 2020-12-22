@@ -344,9 +344,24 @@
     <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
     <td><a href="rdf.dcterms.date.html">dcterms:date</a></td>
   </tr>
+  <tr>
+    <td>[MODS/mods_date_created_keydate]</td>
+    <td><a href="mods.originInfo-dateCreated.html">originInfo/dateCreated</a></td>
+    <td><a href="rdf.created.html">dcterms:created</a></td>
+  </tr>
+  <tr>
+    <td>[MODS/oai_harvester_date]</td>
+	<td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
+    <td><a href="rdf.p60324.html">rdau:P60324</a></td>
+  </tr>
+  <tr>
+    <td>[MODS/rights]</td>
+    <td><a href="mods.access_condition.html">accessCondition</a></td>
+    <td><a href="rdf.accessibilityControl.html">schema:accessibilityControl</a></td>
+  </tr>
 </table>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/18/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/22/2020</p>
 </dl>
 </body>
 </html>
