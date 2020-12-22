@@ -24,8 +24,6 @@
 		<li>Contains html, accents, and/or special characters</li>
 		<li>Possible requirement for newspaper module.</li>
 		<li>Potential required field for newspapers.</li>
-		<li>Unsure how content added to.</li>
-		<li>MODS: collection-level metadata</li>
 		<li>For necessary purposes, in the case that no remediation / reingest of Newspapers happens, the majority of Newspaper fields will be treated as new fields. </li>
 	</ul>
   </dd>
