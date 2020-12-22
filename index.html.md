@@ -106,9 +106,9 @@
     <td><a href="rdf.valid.html">dcterms:valid</a></td>
   </tr>
   <tr>
-    <td><a href="mods_date_created_keydate.html">date_sort</a></td>
-    <td><a href="mods.originInfo-dateCreated.html">originInfo/dateCreated</a></td>
-    <td><a href="rdf.created.html">dcterms:created</a></td>
+    <td><a href="imi.date.sort.html">date_sort</a></td>
+    <td><a href="mods.originInfo.dateCreated.html">originInfo/dateCreated</a></td>
+    <td><a href="rdf.dcterms.created.html">dcterms:created</a></td>
   </tr>
   <tr>
     <td><a href="department.html">department</a></td>
@@ -345,9 +345,9 @@
     <td><a href="rdf.dcterms.date.html">dcterms:date</a></td>
   </tr>
   <tr>
-    <td>[MODS/mods_date_created_keydate]</td>
-    <td><a href="mods.originInfo-dateCreated.html">originInfo/dateCreated</a></td>
-    <td><a href="rdf.created.html">dcterms:created</a></td>
+    <td><a href="imi.mods_date_created_keydate.html">[MODS/mods_date_created_keydate]</a></td>
+    <td><a href="mods.originInfo.dateCreated.html">originInfo/dateCreated</a></td>
+    <td><a href="rdf.dcterms.created.html">dcterms:created</a></td>
   </tr>
   <tr>
     <td>[MODS/oai_harvester_date]</td>
