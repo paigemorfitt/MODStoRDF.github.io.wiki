@@ -48,7 +48,7 @@
    <tr>
     <td><a href="IMI.advisor.html">advisors</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td><a href="rdf.relators-ths.html">foaf:name / relators:ths</a></td>
+    <td><a href="rdf.relators.ths.html">foaf:name / relators:ths</a>(under review)</td>
   </tr>
    <tr>
     <td><a href="box.html">box</a></td>
@@ -96,7 +96,7 @@
     <td><a href="rdf.dcterms.date.html">dcterms:date</a></td>
   </tr>
    <tr>
-    <td><a href="oai_harvester_date.html">date_encoded</a></td>
+    <td><a href="imi.date.encoded.html">date_encoded</a></td>
     <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
     <td><a href="rdf.p60324.html">rdau:P60324</a></td>
   </tr>  
@@ -350,9 +350,9 @@
     <td><a href="rdf.dcterms.created.html">dcterms:created</a></td>
   </tr>
   <tr>
-    <td>[MODS/oai_harvester_date]</td>
+    <td><a href="imi.mods_oai_harvester_date.html">[MODS/oai_harvester_date]</a></td>
 	<td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
-    <td><a href="rdf.p60324.html">rdau:P60324</a></td>
+    <td><a href="rdf.rdau.p60324.html">rdau:P60324</a></td>
   </tr>
   <tr>
     <td>[MODS/rights]</td>
@@ -361,7 +361,7 @@
   </tr>
 </table>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/22/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>12/23/2020</p>
 </dl>
 </body>
 </html>
