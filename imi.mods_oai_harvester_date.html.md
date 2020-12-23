@@ -44,7 +44,7 @@
 <dl>
 	<dd><b>Related Fields</b></dd>
 		<table>
-			<td><a href="imi.mods_oai_harvester_date.html">IMI/date_encoded</a></td>
+			<td><a href="imi.date.encoded.html">IMI/date_encoded</a></td>
 			<td><a href="mods.originInfo_dateOther.html">MODS/originInfo/dateOther</a></td>
 			<td><a href="rdf.rdau.p60527.html">RDF/rdau:P60527</a></td>
 		</table>
