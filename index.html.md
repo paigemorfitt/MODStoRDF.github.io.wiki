@@ -56,8 +56,8 @@
     <td>N/A</td>
   </tr>
   <tr>
-    <td><a href="bucket.html">bucket</a></td>
-    <td><a href="relateditem_note.html">relatedItem/note</a></td>
+    <td><a href="imi.bucket.html">bucket</a></td>
+    <td><a href="mods.relateditem_note.html">relatedItem/note</a></td>
     <td>N/A</td>
   </tr>
   <tr>
