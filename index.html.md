@@ -98,7 +98,7 @@
    <tr>
     <td><a href="imi.date.encoded.html">date_encoded</a></td>
     <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
-    <td><a href="rdf.p60324.html">rdau:P60324</a></td>
+    <td><a href="rdf.rdau.p60527.html">rdau:P60527</a></td>
   </tr>  
    <tr>
     <td><a href="date-issued.html">date_issued</a></td>
@@ -352,7 +352,7 @@
   <tr>
     <td><a href="imi.mods_oai_harvester_date.html">[MODS/oai_harvester_date]</a></td>
 	<td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
-    <td><a href="rdf.rdau.p60324.html">rdau:P60324</a></td>
+    <td><a href="rdf.rdau.p60527.html">rdau:P60527</a></td>
   </tr>
   <tr>
     <td>[MODS/rights]</td>
