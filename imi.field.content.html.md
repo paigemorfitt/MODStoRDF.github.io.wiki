@@ -26,16 +26,20 @@
 </dd> 
 <dd><ins><font color="brown">Fields with a Controlled Vocabulary</font></ins>
 	<ul>
+		<li>IMI/access_condition -- MODS/accessCondition -- RDF/rdau:P60496</li>
 		 <li>IMI/contributors -- MODS/name/namePart -- RDF/[foaf:name]/[relators:ctb] </li>
 		 <li>IMI/creators -- MODS/name/namePart -- RDF/[foaf:name]/[relators:aut] </li>
 		 <li>IMI/language -- MODS/language/languageTerm -- RDF/dcterms:language </li>
 		 <li>IMI/subject_keywords -- MODS/subject/topic -- RDF/dcterms:subject </li>
 		 <li>IMI/work_type -- MODS/typeOfResource -- RDF/dcterms:type </li>
 		 <li>IMI/[MODS/RecordSeries] -- MODS/relatedItem/part/text -- RDF/rdau:P60101 </li>
+		 <li>IMI/[MODS/RecordSeriesID] -- MODS/location/holdingSimple/copyInformation/subLocation -- RDF/rdau:P60348 </li>
+		 <li>IMI/[MODS/Suceeding Frequency] -- MODS/relatedItem/originInfo/frequency -- RDF/rdau:P60583 </li>
 	</ul>
 </dd> 
 <dd><ins><font color="brown">Fields with html, accents, or other special characters</font></ins>
 	<ul>
+		<li>IMI/abstract -- MODS/abstract -- RDF/dcterms:abstract </li>
 		<li>IMI/contributors -- MODS/name/namePart -- RDF/[foaf:name]/[relators:ctb] </li>
 		<li>IMI/creators -- MODS/name/namePart -- RDF/[foaf:name]/[relators:aut]</li>
 		<li>IMI/date_display -- MODS/originInfo/dateOther -- RDF/dcterms:date</li>
@@ -45,7 +49,8 @@
 	</ul>
 </dd> 
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/14/2020</p>
+<p><li>IMI/[here] -- MODS/[here] -- RDF/[[here]</li></p>
+	<p><font color="red"><i>Last Updated: </i></font>12/23/2020</p>
 </dl>
 </body>
 </html>
