@@ -5,9 +5,9 @@
 <table style="width:100%">
   <tr>
     <th><a href="index.html">Main page</a></th>
-	<th>IMI Columns</th>
+	<th><a href="IMI.html">IMI Columns</a></th>
     <th><a href="MODS.html">MODS Fields</a></th>
-    <th><a href="#">RDF Fields</a></th>
+    <th><a href="RDF.html">RDF Fields</a></th>
   </tr>
 </table>
 
@@ -19,40 +19,40 @@
   <dd><ins><font color="brown">Obligation: </font></ins> Required, if applicable</dd>
   <dd><ins><font color="brown">Repeatable: </font></ins>No</dd>
   <dd><ins><font color="brown">Public Field: </font></ins>Yes</dd>
-  <dd><ins><font color="brown">Syntax/Formatting: </font></ins>
-	<ul>
-		<li>Free-text</li>
-	</ul>
-  </dd>
+  <dd><ins><font color="brown">Public-facing name </font></ins>Abstract</dd>
+  <dd><ins><font color="brown">Syntax/Formatting: </font></ins>Free-text</dd>
   <dd><ins><font color="brown">Recommended Controlled Vocabulary: </font></ins>N/A</dd>
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
 		<li>Use complete sentences</li>
 		<li>Some contents moved to IMI/description</li>
-		<li>contains html</li>
+		<li>Contains html, accents, and/or special characters</li>
 	</ul>
 	</dd>
-  <dd><font><ins>Field Changes:</ins> </font>Rename to "creators"</dd>
+  <dd><font><ins>Former field name:</ins> </font>N/A</dd>
 </dl>
 <dl>
-    <dt><b>XPath</b></dt>
-	  <dd> <ins><font color="brown">MODS XPath: </font></ins>
-		<li>/mods/abstract</li>
-		<li>/mods/abstract/@displayLabel="Abstract"</li>
-	  </dd>
-		<dd> <ins><font color="brown">RDF XPath: </font></ins>
-		<li>/rdf:RDF/rdf:Description/dc:abstract</li>
-		</dd>
+    <dt><b>Location</b></dt>
+	 <dd> <ins><font color="brown">MODS XPath: </font></ins>/mods/abstract</dd>
+	<dd> <ins><font color="brown">RDF XPath: </font></ins>/rdf:RDF/rdf:Description/dc:abstract</dd>
+	<dd> <ins><font color="brown">Solr field: </font></ins>
+		<ul>	
+			<li>mods_abstract_displayLabel_ms: mods_abstract_displayLabel_ms(string)</li>
+			<li>mods_abstract_ms: mods_abstract_ms(string)</li>
+			<li>mods_abstract_abstract_displayLabel_ms: mods_abstract_abstract_displayLabel_ms(string)</li>
+			<li>mods_abstract_abstract_ms: mods_abstract_abstract_ms(string)</li>
+		</ul>
+	</dd>
+</dl>
+
+	<p><font color="red"><i>Last Updated: </i></font>1/11/2021</p>
 </dl>
 <dl>
-	<dt>IMI to MODS</dt>
-		<dd>&lt;abstract displayLabel="Abstract" type="html"&gt;	{{jsonize(cells["abstract"].value).replace('null', '')}}&lt;/abstract&gt;</dd>
-</dl>
-<dl>
-	<dt>IMI to RDF</dt>
-		<dd>&lt;dc:abstract&gt;{{jsonize(cells["abstract"].value).replace('null', '')}}	&lt;/dc:abstract&gt;</dd>
-</dl>
-	<p><font color="red"><i>Last Updated: </i></font>11/24/2020</p>
+	<dd><b>Related Fields</b></dd>
+		<table>
+			<td><a href="mods.abstract.html">MODS/abstract</a></td>
+			<td><a href="rdf.abstract.html">RDF/dcterms:abstract </a></td>
+		</table>
 </dl>
 </body>
 </html>
