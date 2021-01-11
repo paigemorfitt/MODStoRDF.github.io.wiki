@@ -44,7 +44,6 @@
 		</ul>
 	</dd>
 </dl>
-
 	<p><font color="red"><i>Last Updated: </i></font>1/11/2021</p>
 </dl>
 <dl>
