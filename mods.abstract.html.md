@@ -17,32 +17,21 @@
   <dd><ins><font color="brown">Definition: </font></ins>A summary of the content of the resource <a href="https://www.loc.gov/standards/mods/userguide/abstract.html"> (reference)</a></dd>
   <dd><ins><font color="brown">Attributes: </font></ins> type; displayLabel; shareable; altRepGroup; altFormat; contentType; xlink; lang; xml:lang; script; transliteration</dd>
   <dd><ins><font color="brown">Subelements:</font></ins> N/A</dd>
-  <dd><ins><font color="brown">XPath</font></ins></dd>
-		<ul>
-		<li>/mods/abstract/@displayLabel="Abstract"</li>
-		<li>/mods/abstract/@displayLabel="Description"</li>
-		<li>/mods/abstract</li>
-	</ul>
-  </dd>
-  <dd><ins><font color="brown">SOLR</font></ins>
-		<ul>
-			<li>mods_abstract_ms</li>
-			<li>mods_abstract_displayLabel_ms</li>
-			<li>mods_abstract_html_displayLabel_ms</li>
-		</ul>
-  </dd>
-  <dd><ins><font color="brown">IMI Columns</font></ins>
-	<ul>
-		<li>abstract[abstract]</li>
-		<li>abstract[description]</li>
-		<li>image_captain</li>
-		<li>production_info</li>
-		</ul>
-	</dd>
+<dl>
+	<p><font color="red"><i>Last Updated: </i></font>1/11/2021</p>
 </dl>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>7/17/2020</p>
+	<dd><b>Related Fields</b></dd>
+		<table>
+		<tr>
+			<td><a href="abstract.html">IMI/abstract</a></td>
+			<td><a href="rdf.abstract.html">RDF/dcterms:abstract </a></td>
+		</tr>
+		<tr>
+				<td><a href="description.html">IMI/description</a></td>
+				<td><a href="RDF.description.html">RDF/dcterms:description</a></td>
+		  </tr>
+		</table>
 </dl>
-
 </body>
 </html>
