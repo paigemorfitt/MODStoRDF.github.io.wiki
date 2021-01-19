@@ -65,13 +65,13 @@
 			</ul>
 		</dd>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/23/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>1/19/2021</p>
 </dl>
 <dl>
 	<dd><b>Related Fields</b></dd>
 		<table>
 			<td><a href="mods.name.html">MODS/name/namePart</a></td>
-			<td><a href="rdf.relators.ths.html">RDF/foaf:name/relators:ths</a></td>
+			<td><a href="rdf.relators.ths.html">RDF/dcterms:contributor/relators:ths</a></td>
 		</table>
 </dl>
 </body>
