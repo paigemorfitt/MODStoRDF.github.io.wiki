@@ -16,7 +16,7 @@
 
  <h1>Arminda information page</h1> 
   
-<p>Collections in Arminda. For information about IMI field content <a href="imi.field.content.html">click here</a> </p>
+<p>Collections in Arminda. For information about IMI field content <a href="imi.field.content.html">click here</a> For a list of fields that have been removed <a href="fields.removed.html">click here</a></p>
    <tr>
     <th><a href="Archives.html">Archives</a></th>
 	<th><a href="Theses.html">Theses</a></th>
@@ -48,7 +48,7 @@
    <tr>
     <td><a href="IMI.advisor.html">advisors</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td><a href="rdf.relators.ths.html">foaf:name / relators:ths</a>(under review)</td>
+    <td><a href="rdf.relators.ths.html">dcterms:contributor / relators:ths</a></td>
   </tr>
    <tr>
     <td><a href="box.html">box</a></td>
@@ -133,7 +133,7 @@
     <tr>
     <td><a href="filepath.html">filepath</a></td>
     <td><a href="mods.identifier.html">identifier</a></td>
-    <td><a href="RDF.rdau.p40077.html">rdau:P40077</a></td>
+    <td><a href="RDF.rdau.P61166.html">rdau:P61166</a></td>
   </tr>
     <tr>
     <td><a href="funding_source.html">funding_sources</a></td>
