@@ -20,14 +20,15 @@
   <dd><ins><font color="brown">Domain: </font></ins>N/A</dd>
   <dd><ins><font color="brown">Range: </font></ins>N/A</dd>
 </dl>
-<h1>RDF/foaf:name</h1>
+<h1>RDF/dcterms:contributor</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">Definition</font></ins>The name of something is a simple textual string. <a href="http://xmlns.com/foaf/spec/#term_name">(reference)</a> </dd>
-  <dd><ins><font color="brown">Domain: </font></ins>having this property implies being a Thing</dd>
-  <dd><ins><font color="brown">Range: </font></ins>N/A</dd>
+  <dd><ins><font color="brown">Definition</font></ins>An entity responsible for making contributions to the resource. <a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/contributor">(reference)</a> </dd>
+   <dd><ins><font color="brown">Comments: </font></ins>The guidelines for using names of persons or organizations as creators apply to contributors.</dd>
+  <dd><ins><font color="brown">Domain: </font></ins>N/A</dd>
+  <dd><ins><font color="brown">Range: </font></ins>Agent</dd>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/23/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>1/19/2021</p>
 </dl>
 <dl>
 	<dd><b>Related Fields</b></dd>
