@@ -20,43 +20,14 @@
 </dd>
   <dd><ins><font color="brown">Attributes: </font></ins>lang; xml:lang; script; transliteration; altRepGroup; displayLabel; typeURI; type; invalid</dd>
   <dd><ins><font color="brown">Subelements: </font></ins>N/A</dd>
-  <dd><ins><font color="brown">XPath:</font></ins>
-	<ul>
-		<li>/mods/identifier/@displayLabel="Accession Number"</li>
-		<li>/mods/identifier/@displayLabel="Local Handle"</li>
-		<li>/mods/identifier/@displayLabel="Maxey Catalog Number"</li>
-		<li>/mods/identifier/@displayLabel="Old Catalog Number"</li>
-		<li>/mods/identifier/@displayLabel="Permanent URL"</li>
-		<li>/mods/identifier/@displayLabel="Recommended Citation"</li>
-		<li>/mods/identifier/@type="filepath"</li>
-		<li>/mods/identifier/@type="item identifier"</li>
-	</ul>
-  </dd>
-  <dd><ins><font color="brown">SOLR:</font></ins>
-	<ul>
-		<li>mods_identifier_uri_displayLabel_ms</li>
-		<li>mods_identifier_uri_ms</li>
-		<li>mods_identifier_local_ms</li>
-		<li>mods_identifier_local_displayLabel_ms</li>
-		<li>mods_identifier_uri_ms</li>
-		<li>mods_identifier_uri_displayLabel_ms</li>
-	</ul>
-  </dd>
-  <dd><ins><font color="brown">IMI Columns: </font></ins>
-	<ul>
-		<li>accession_number</li>
-		<li>local_handel</li>
-		<li>catalog_id</li>
-		<li>old_cat_id</li>
-		<li>permanent_url</li>
-		<li>custom_citation</li>
-		<li>recommended_citation</li>
-		<li>filepath</li>
-		<li>item_identifier</li>
-		</ul>
-	</dd>
-	<p><font color="red"><i>Last Updated: </i></font>11/25/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>1/19/2021</p>
 </dl>
-
+<dl>
+	<dd><b>Related Fields</b></dd>
+		<table>
+			<td><a href="filepath.html">IMI/filepath</a></td>
+			<td><a href="RDF.rdau.P61166.html">RDF/rdau:P61166</a></td>
+		</table>
+</dl>
 </body>
 </html>
