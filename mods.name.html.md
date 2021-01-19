@@ -39,12 +39,12 @@
   <dd><ins><font color="brown">Attributes</font></ins>authority; authorityURI; valueURI; lang; xml:lang; script; transliteration; type</dd>
   <dd><ins><font color="brown">Subelements:</font></ins>N/A</dd>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/23/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>1/19/2021</p>
 <dl>
 	<dd><b>Related Fields</b></dd>
 		<table>
 			<td><a href="IMI.advisor.html">IMI/advisors</a></td>
-			<td><a href="rdf.relators.ths.html">RDF/foaf:name/relators:ths</a></td>
+			<td><a href="rdf.relators.ths.html">RDF/dctemrs:contributor/relators:ths</a></td>
 		</table>
 </dl>
 </body>
