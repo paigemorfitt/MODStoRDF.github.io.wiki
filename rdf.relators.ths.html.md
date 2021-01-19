@@ -12,7 +12,6 @@
 </table>
 
 <h1>RDF/relators:ths</h1>
-<p>Field under review (12/23/2020)</p>
 <dl>
   <dt><b>Description</b></dt>
   <<dd><ins><font color="brown">Definition</font></ins>A person under whose supervision a degree candidate develops and presents a thesis, mémoire, or text of a dissertation <a href="http://id.loc.gov/vocabulary/relators/ths.html">(reference)</a> </dd>
