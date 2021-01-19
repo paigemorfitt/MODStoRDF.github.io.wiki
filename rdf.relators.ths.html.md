@@ -14,7 +14,7 @@
 <h1>RDF/relators:ths</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <<dd><ins><font color="brown">Definition</font></ins>A person under whose supervision a degree candidate develops and presents a thesis, mémoire, or text of a dissertation <a href="http://id.loc.gov/vocabulary/relators/ths.html">(reference)</a> </dd>
+  <dd><ins><font color="brown">Definition</font></ins>A person under whose supervision a degree candidate develops and presents a thesis, mémoire, or text of a dissertation <a href="http://id.loc.gov/vocabulary/relators/ths.html">(reference)</a> </dd>
   <dd><ins><font color="brown">Label:</font></ins>Thesis advisor</dd>
   <dd><ins><font color="brown">Domain: </font></ins>N/A</dd>
   <dd><ins><font color="brown">Range: </font></ins>N/A</dd>
@@ -36,5 +36,6 @@
 			<td><a href="mods.name.html">MODS/name/namePart</a></td>
 		</table>
 </dl>
+<p><i>Comment: Use of relators:ths is loosely interpreted to accommodate individuals who are classified as 'sponsors' </i></p>
 </body>
 </html>
