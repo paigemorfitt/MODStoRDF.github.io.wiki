@@ -37,12 +37,5 @@
 			</tr>
 		</table>
 </dl>
-<dl>
-	<dd><b>Related Fields</b></dd>
-		<table>
-			<td><a href="access_condition.html">IMI/access_condition</a></td>
-			<td><a href="rdf.rdau.p60496.html">RDF/rdau:P60496</a></td>
-		</table>
-</dl>
 </body>
 </html>
