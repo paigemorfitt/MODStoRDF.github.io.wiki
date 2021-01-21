@@ -78,7 +78,7 @@
   <tr>
     <td><a href="contributors.html">contributors</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td><a href="rdf.relators-ctb.html">foaf:name / relators:ctb</a></td>
+    <td><a href="rdf.relators.ctb.html">foaf:name / relators:ctb</a></td>
   </tr>
   <tr>
     <td><a href="coverage_spatial.html">coverage_spatial</a></td>
