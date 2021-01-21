@@ -37,14 +37,11 @@
 	<dd> <ins><font color="brown">RDF XPath: </font></ins>/rdf:RDF/rdf:Description/dc:abstract</dd>
 	<dd> <ins><font color="brown">Solr field: </font></ins>
 		<ul>	
-			<li>mods_abstract_displayLabel_ms: mods_abstract_displayLabel_ms(string)</li>
-			<li>mods_abstract_ms: mods_abstract_ms(string)</li>
-			<li>mods_abstract_abstract_displayLabel_ms: mods_abstract_abstract_displayLabel_ms(string)</li>
-			<li>mods_abstract_abstract_ms: mods_abstract_abstract_ms(string)</li>
+			<li>mods_abstract_html_ms</li>
 		</ul>
 	</dd>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>1/11/2021</p>
+	<p><font color="red"><i>Last Updated: </i></font>1/21/2021</p>
 </dl>
 <dl>
 	<dd><b>Related Fields</b></dd>
