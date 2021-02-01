@@ -5,9 +5,9 @@
 <table style="width:100%">
   <tr>
     <th><a href="index.html">Main page</a></th>
-	<th>IMI Columns</th>
-    <th><a href="MODS.html">MODS Fields</a></th>
-    <th><a href="#">RDF Fields</a></th>
+	<th><a href="IMI.html">IMI Column</a></th>
+    <th><a href="MODS.html">MODS Field</a></th>
+    <th><a href="RDF.html">RDF Field</a></th>
   </tr>
 </table>
 
@@ -20,12 +20,9 @@
   <dd><ins><font color="brown">Obligation:</font></ins> Recommended, if applicable</dd>
   <dd><ins><font color="brown">Repeatable:</font></ins> Yes</dd>
   <dd><ins><font color="brown">Public Field:</font></ins>Yes</dd>
-  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
-	<ul>
-		<li>Free-text</li>
-	</ul>
-  </dd>
-  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>LCSH, GNIS, Getty Geographic Names, MARC GAC  , local geographic names list </dd>
+  <dd><ins><font color="brown">Front-end name:</font></ins>Coverage</dd>
+  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>Free-text</dd>
+  <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>LCSH, GNIS, Getty Geographic Names, MARC GAC, local geographic names list </dd>
   <dd><ins><font color="brown">Notes: </font></ins>
 	<ul>
 		<li>In tandem with IMI/keywords</li>
@@ -36,21 +33,25 @@
 </dl>
 <dl>
 <dl>
-    <dt><b>XPath</b></dt>
+    <dt><b>Location</b></dt>
 	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/subject/geographic</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/dc:spatial</dd>
-<dl>
-	<dt>IMI to MODS</dt>
-		<dd>"&lt;subject displayLabel=""Spatial Coverage""&gt; &lt;geographic&gt;{{jsonize(cells[""coverage_spatial""].value).replace('null', '')}} &lt;/geographic&gt;&lt;/subject&gt;"
-</dd>
+		<dd> <ins><font color="brown">Solr Field(s)</font></ins>
+			<ul>
+				<li>mods_subject_displayLabel_ms: mods_subject_displayLabel_ms(string)</li>
+				<li>mods_subject_geographic_ms: mods_subject_geographic_ms(string)</li>
+			</ul>
+		</dd>
 </dl>
 <dl>
-	<dt>IMI to RDF</dt>
-		<dd>&lt;dc:spatial&gt;{{jsonize(cells["coverage_spatial"].value).replace('null', '')}}&lt;/dc:spatial&gt;</dd>
+	<p><font color="red"><i>Last Updated: </i></font>2/1/2021</p>
 </dl>
+<dl>
+	<dd><b>Related Fields</b></dd>
+		<table>
+			<td><a href="mods.subject_geographic.html">MODS/subject/geographic</a></td>
+			<td><a href="rdf.spatial.html">RDF/dcterms:spatial</a></td>
+		</table>
 </dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/21/2020</p>
-</dl>
-
 </body>
 </html>
