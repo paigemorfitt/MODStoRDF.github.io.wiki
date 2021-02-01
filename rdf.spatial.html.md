@@ -13,25 +13,21 @@
 
 
 
-<h1>dc:spatial</h1>
+<h1>RDF/dc:spatial</h1>
 <dl>
   <dt><b>Description</b></dt>
   <dd><ins><font color="brown">Definition: </font></ins>Spatial characteristics of the resource.<a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/spatial">(reference)</a></dd>
   <dd><ins><font color="brown">Label: </font></ins> Spatial Coverage</dd>
   <dd><ins><font color="brown">Domain: </font></ins>N/A</dd>
   <dd><ins><font color="brown">Range: </font></ins> Location</dd>
-  <dd><ins><font color="brown">XPath:</font></ins>
-	<ul>
-		<li>/rdf:RDF/dc:spatial</li>
-	</ul>
-  </dd>
-  <dd><ins><font color="brown">IMI Columns: </font></ins>
-	<ul>
-		<li>coverage_spatial</li>
-		</ul>
-	</dd>
-	<p><font color="red"><i>Last Updated: </i></font>10/21/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>2/1/2021</p>
 </dl>
-
+<dl>
+	<dd><b>Related Fields</b></dd>
+		<table>
+			<td><a href="coverage_spatial.html">IMI/coverage_spatial</a></td>
+			<td><a href="mods.subject_geographic.html">MODS/subject/geographic</a></td>
+		</table>
+</dl>
 </body>
 </html>
