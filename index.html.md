@@ -8,9 +8,9 @@
 <table style="width:100%">
   <tr>
     <th>Main page</th>
-	<th><a href="IMI.html">IMI Columns</a></th>
-    <th><a href="MODS.html">MODS Fields</a></th>
-    <th><a href="RDF.html">RDF Fields</a></th>
+	<th><a href="IMI.html">IMI Column</a></th>
+    <th><a href="MODS.html">MODS Field</a></th>
+    <th><a href="RDF.html">RDF Field</a></th>
   </tr>
 <table>
 
@@ -51,7 +51,7 @@
     <td><a href="rdf.relators.ths.html">dcterms:contributor / relators:ths</a></td>
   </tr>
    <tr>
-    <td><a href="box.html">box</a></td>
+    <td><a href="box.html">box</a>(under review)</td>
     <td>N/A</td>
     <td>N/A</td>
   </tr>
@@ -78,11 +78,11 @@
   <tr>
     <td><a href="contributors.html">contributors</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td><a href="rdf.relators.ctb.html">foaf:name / relators:ctb</a></td>
+    <td><a href="rdf.relators.ctb.html">dcterms:contributor/ relators:ctb</a></td>
   </tr>
   <tr>
     <td><a href="coverage_spatial.html">coverage_spatial</a></td>
-    <td><a href="mods.subject-geographic.html">subject/geographic</a></td>
+    <td><a href="mods.subject_geographic.html">subject/geographic</a></td>
     <td><a href="rdf.spatial.html">dcterms:spatial</a></td>
   </tr>
    <tr>
