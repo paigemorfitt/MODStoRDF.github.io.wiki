@@ -39,12 +39,17 @@
 		<li>IMI/calc_url</li>
 		<li>IMI/campus_location</li>
 		<li>IMI/catalog_id</li>
-		<li>IMI/ciity</li>
+		<li>IMI/city</li>
 		<li>IMI/collection_name</li>
 		<li>IMI/comments</li>
+		<li>IMI/conference_track</li>
+		<li>MODS/city</li>
+		<li>IMI/copyright_notes</li>
+		<li>IMI/costume_design</li>
+		<li>IMI/cover_image_url</li>
 	</ul>
 </dd> 
-	<p><font color="red"><i>Last Updated: </i></font>1/21/2021</p>
+	<p><font color="red"><i>Last Updated: </i></font>2/1/2021</p>
 </dl>
 </body>
 </html>
