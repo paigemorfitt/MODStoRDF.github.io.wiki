@@ -86,7 +86,7 @@
     <td><a href="rdf.spatial.html">dcterms:spatial</a></td>
   </tr>
    <tr>
-    <td><a href="authors.html">creators</a></td>
+    <td><a href="creators.html">creators</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
     <td><a href="rdf.relators-aut.html">foaf:name / relators:aut</a></td>
   </tr>
