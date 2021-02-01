@@ -43,9 +43,15 @@
 <dl>
 	<dd><b>Related Fields</b></dd>
 		<table>
-			<td><a href="IMI.advisor.html">IMI/advisors</a></td>
-			<td><a href="rdf.relators.ths.html">RDF/dctemrs:contributor/relators:ths</a></td>
-		</table>
+			<tr>
+				<td><a href="IMI.advisor.html">IMI/advisors</a></td>
+				<td><a href="rdf.relators.ths.html">RDF/dctemrs:contributor/relators:ths</a></td>
+			</tr>
+			<tr>
+				<td><a href="contributors.html">IMI/contributors</a></td>
+				<td><a href="rdf.relators.ctb.html">RDF/dcterms:contributor/ relators:ctb</a></td>
+			</tr>
+	</table>
 </dl>
 </body>
 </html>
