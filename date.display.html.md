@@ -29,13 +29,14 @@
 	<dd> <ins><font color="brown">Solr Field(s)</font></ins>
 		<ul>
 			<li>mods_originInfo_dateOther_ms: mods_originInfo_dateOther_ms(string)</li>
+			<li>mods_originInfo_type_mods_display_date_dateOther_ms: mods_originInfo_type_mods_display_date_dateOther_ms(string)</li>
 			<li>mods_originInfo_displayLabel_ms: mods_originInfo_displayLabel_ms(string)</li>
 			<li>mods_originInfo_type_date_display_dateOther_ms: mods_originInfo_type_date_display_dateOther_ms(string)</li>
 		</ul>
 	</dd>
 </dl>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/21/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>2/3/2021</p>
 </dl>
 <dl>
 	<dd><b>Related Fields</b></dd>
