@@ -47,9 +47,14 @@
 		<li>IMI/copyright_notes</li>
 		<li>IMI/costume_design</li>
 		<li>IMI/cover_image_url</li>
+		<li>IMI/create_openurl</li>
+		<li>IMI/cultural_affiliation</li>
+		<li>IMI/custom_citation</li>
+		<li>IMI/date_created</li>
+
 	</ul>
 </dd> 
-	<p><font color="red"><i>Last Updated: </i></font>2/1/2021</p>
+	<p><font color="red"><i>Last Updated: </i></font>2/3/2021</p>
 </dl>
 </body>
 </html>
