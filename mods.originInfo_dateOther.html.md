@@ -36,7 +36,7 @@
 				<td><a href="rdf.dcterms.date.html">RDF/dcterms:date</a></td>
 			</tr>
 			<tr>
-				<td><a href="imi.date.encoded.html">IMI/date_encoded</a></td>
+				<td><a href="date.encoded.html">IMI/date_encoded</a></td>
 				<td><a href="imi.mods_oai_harvester_date.html">IMI/[MODS/oai_harvester_date]</a></td>
 				<td><a href="rdf.rdau.p60527.html">RDF/rdau:P60527</a></td>
 			</tr>
