@@ -42,34 +42,31 @@
 <dl>
     <dt><b>Location</b></dt>
 		<dd> <ins><font color="brown">MODS XPath </font></ins> /mods/name/@displayLabel="Creator(s)"</dd>
-		<dd> <ins><font color="brown">RDF XPath</font></ins>[foaf:name]/[relators:aut]</dd>
+		<dd> <ins><font color="brown">RDF XPath</font></ins>[dcterms:contributor]/[relators:aut]</dd>
 		<dd> <ins><font color="brown">Solr Fields</font></ins>
 			<ul>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
-				<li>mods_name_personal_author_authority_marcrelator_ms: mods_name_personal_author_authority_marcrelator_ms(string)</li>
+				<li>mods_name_personal_author_ms: mods_name_personal_author_ms(string)</li>
+				<li>mods_name_personal_author_role_roleTerm_text_ms: mods_name_personal_author_role_roleTerm_text_ms(string)</li>
+				<li>mods_name_personal_creator(s)_displayForm_ms: mods_name_personal_creator(s)_displayForm_ms(string)</li>
+				<li>mods_name_personal_creator(s)_displayLabel_ms: mods_name_personal_creator(s)_displayLabel_ms(string)</li>
+				<li>mods_name_personal_creator(s)_ms: mods_name_personal_creator(s)_ms(string)</li>
+				<li>mods_name_personal_creator(s)_role_roleTerm_ms: mods_name_personal_creator(s)_role_roleTerm_ms(string)</li>
+				<li>mods_name_personal_creator(s)_role_roleTerm_text_ms: mods_name_personal_creator(s)_role_roleTerm_text_ms(string)</li>
+				<li>mods_name_personal_displayLabel_ms: mods_name_personal_displayLabel_ms(string)</li>
+				<li>mods_name_personal_namePart_ms: mods_name_personal_namePart_ms(string)</li>
+				<li>mods_name_personal_role_roleTerm_ms: mods_name_personal_role_roleTerm_ms(string)</li>
 			</ul>
 	</dd>
 </dl>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>12/10/2020</p>
+	<p><font color="red"><i>Last Updated: </i></font>2/3/2021</p>
+</dl>
+<dl>
+	<dd><b>Related Fields</b></dd>
+		<table>
+			<td><a href="mods.name.html">MODS/name/namePart</a></td>
+			<td><a href="rdf.relators-aut.html">RDF/dcterms:contributor/ relators:aut</a></td>
+		</table>
 </dl>
 </body>
 </html>
