@@ -31,7 +31,7 @@
 	<dd><b>Related Fields</b></dd>
 		<table>
 			<tr>
-				<td><a href="imi.date.display.html">IMI/date_display</a></td>
+				<td><a href="date.display.html">IMI/date_display</a></td>
 				<td><a href="imi.mods_display_date.html">IMI/[MODS/mods_display_date]</a></td>
 				<td><a href="rdf.dcterms.date.html">RDF/dcterms:date</a></td>
 			</tr>
