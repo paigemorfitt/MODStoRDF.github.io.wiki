@@ -27,7 +27,7 @@
 	<dd><b>Related Fields</b></dd>
 		<table>
 			<td><a href="imi.mods_display_date.html">IMI/[MODS/mods_display_date]</a></td>
-			<td><a href="imi.date.display.html">IMI/date_display</a></td>
+			<td><a href="date.display.html">IMI/date_display</a></td>
 			<td><a href="mods.originInfo_dateOther.html">MODS/originInfo/dateOther</a></td>
 		</table>
 </dl>
