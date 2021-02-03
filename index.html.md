@@ -88,10 +88,10 @@
    <tr>
     <td><a href="creators.html">creators</a></td>
     <td><a href="mods.name.html">name/namePart</a></td>
-    <td><a href="rdf.relators-aut.html">foaf:name / relators:aut</a></td>
+    <td><a href="rdf.relators-aut.html">dcterms:contributor/ relators:aut</a></td>
   </tr>
     <tr>
-    <td><a href="imi.date.display.html">date_display</a></td>
+    <td><a href="date.display.html">date_display</a></td>
     <td><a href="mods.originInfo_dateOther.html">originInfo/dateOther</a></td>
     <td><a href="rdf.dcterms.date.html">dcterms:date</a></td>
   </tr>
