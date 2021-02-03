@@ -26,7 +26,7 @@
 	<dd><b>Related Fields</b></dd>
 		<table>
 			<td><a href="imi.mods_oai_harvester_date.html">IMI/[MODS/oai_harvester_date]</a></td>
-			<td><a href="imi.date.encoded.html">IMI/date_encoded</a></td>
+			<td><a href="date.encoded.html">IMI/date_encoded</a></td>
 			<td><a href="mods.originInfo_dateOther.html">MODS/originInfo/dateOther</a></td>
 		</table>
 </dl>
