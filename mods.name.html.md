@@ -11,47 +11,22 @@
   </tr>
 </table>
 
-<h1>MODS/name</h1>
+<h1>RDF/relators:aut</h1>
 <dl>
   <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">Definition</font></ins>The name of a person, organization, or event (conference, meeting, etc.) associated in some way with the resource <a href="https://www.loc.gov/standards/mods/userguide/name.html"> (resources)<a/></dd>
-  <dd><ins><font color="brown">Attributes</font></ins> type; authority; authorityURI; valueURI; usage; displayLabel; nameTitleGroup; altRepGroup; xlink; ID; lang; xml:lang; script; transliteration; etal</dd>
-  <dd><ins><font color="brown">Subelements:</font></ins>namePart,nameIdentifier,displayForm,affiliation,role,description,etal</dd>
+  <dd><font color="brown">A person, family, or organization responsible for creating a work that is primarily textual in content, regardless of media type (e.g., printed text, spoken word, electronic text, tactile text) or genre (e.g., poems, novels, screenplays, blogs). Use also for persons, etc., creating a new work by paraphrasing, rewriting, or adapting works by another creator such that the modification has substantially changed the nature and content of the original or changed the medium of expression <a href="http://id.loc.gov/vocabulary/relators/aut.html">(reference)</a></dd>
+  <dd><ins><font color="brown">Label:</font></ins>Author</dd>
+    <dd><ins><font color="brown">Domain: </font></ins>N/A</dd>
+  <dd><ins><font color="brown">Range: </font></ins>N/A</dd>
 <dl>
-<h2>MODS/name/namePart</h2>
-<dl>
-  <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">Definition</font></ins>The individual parsed parts that together make up the full name.<a href="https://www.loc.gov/standards/mods/userguide/name.html#namepart"> (resources)<a/></dd>
-  <dd><ins><font color="brown">Attributes</font></ins>lang; xml:lang; script; transliteration; altRepGroup; displayLabel; type</dd>
-  <dd><ins><font color="brown">Subelements:</font></ins>N/A</dd>
+	<p><font color="red"><i>Last Updated: </i></font>2/3/2021</p>
 </dl>
-<h2>MODS/name/role</h2>
-<dl>
-  <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">Definition</font></ins>Designates the relationship (role) of the entity recorded in name to the resource described in the record.<a href="https://www.loc.gov/standards/mods/userguide/name.html#role"> (resources)<a/></dd>
-  <dd><ins><font color="brown">Attributes</font></ins>N/A</dd>
-  <dd><ins><font color="brown">Subelements:</font></ins>roleTerm</dd>
-</dl>
-<h3>MODS/name/role/roleTerm</h3>
-<dl>
-  <dt><b>Description</b></dt>
-  <dd><ins><font color="brown">Definition</font></ins>Contains the textual or coded form of a relator/role.<a href="https://www.loc.gov/standards/mods/userguide/name.html#roleterm"> (resources)<a/></dd>
-  <dd><ins><font color="brown">Attributes</font></ins>authority; authorityURI; valueURI; lang; xml:lang; script; transliteration; type</dd>
-  <dd><ins><font color="brown">Subelements:</font></ins>N/A</dd>
-</dl>
-	<p><font color="red"><i>Last Updated: </i></font>1/19/2021</p>
 <dl>
 	<dd><b>Related Fields</b></dd>
 		<table>
-			<tr>
-				<td><a href="IMI.advisor.html">IMI/advisors</a></td>
-				<td><a href="rdf.relators.ths.html">RDF/dctemrs:contributor/relators:ths</a></td>
-			</tr>
-			<tr>
-				<td><a href="contributors.html">IMI/contributors</a></td>
-				<td><a href="rdf.relators.ctb.html">RDF/dcterms:contributor/ relators:ctb</a></td>
-			</tr>
-	</table>
+			<td><a href="creators.html">IMI/creators</a></td>
+			<td><a href="mods.name.html">MODS/name/namePart</a></td>
+		</table>
 </dl>
 </body>
 </html>
