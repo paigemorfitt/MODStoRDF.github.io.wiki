@@ -18,17 +18,6 @@
 </dd>
   <dd><ins><font color="brown">Attributes: </font></ins>lang; xml:lang; script; transliteration; altrepGroup;displayLabel; eventType</dd>
   <dd><ins><font color="brown">Subelements: </font></ins> place; publisher; dateIssued; dateCreated; dateCaptured; dateValid; dateModified; copyrightDate; dateOther; edition; issuance; frequency</dd>
-  <dd><ins><font color="brown">XPath</font></ins>
-		<ul>
-			<li>/mods/originInfo</li>
-		</ul>
-  </dd>
-  <dd><ins><font color="brown">SOLR</font></ins>
-		<ul>
-			<li>N/A</li>
-		</ul>
-  </dd>
-  
 <h2 id="dateOther">MODS/originInfo/dateIssued</h2>
 <dl>
   <dt><b>Description</b></dt>
@@ -36,26 +25,16 @@
 </dd>
   <dd><ins><font color="brown">Attributes</font></ins>encoding; point; keyDate; qualifier; lang; xml:lang; script; transliteration</dd>
   <dd><ins><font color="brown">Subelements:</font></ins>N/A</dd>
-  <dd><ins><font color="brown">XPath</font></ins></dd>
-	<ul>
-		<li>/mods/originInfo/dateIssued</li>
-		<li>/mods/originInfo/@displayLabel="Date Issued"</li>
-	</ul>
-  </dd>
-  <dd><ins><font color="brown">SOLR</font></ins>
-		<ul>
-			<li>mods_originInfo_dateIssued_ms</li>
-		</ul>
-  </dd> 
-  <dd><ins><font color="brown">IMI Columns</font></ins>
-	<ul>
-		<li>date_issued</li>
-		</ul>
-	</dd>
+<dl>
+	<p><font color="red"><i>Last Updated: </i></font>2/4/2021</p>
 </dl>
 <dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/12/2020</p>
+	<dd><b>Related Fields</b></dd>
+		<table>
+			<td><a href="date_issued.html">IMI/date_issued</a></td>
+			<td><a href="rdf.valid.html">RDF/dcterms:valid</a></td>
+		</table>
 </dl>
-
+</dl>
 </body>
 </html>
