@@ -20,35 +20,33 @@
   <dd><ins><font color="brown">Obligation:</font></ins> Required</dd>
   <dd><ins><font color="brown">Repeatable:</font></ins> No</dd>
   <dd><ins><font color="brown">Public Field:</font></ins>Yes</dd>
-  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>
-	<ul>
-		<li>DateFormattingGuidelinesARMINDA</li>
-	</ul>
-  </dd>
+  <dd><ins><font color="brown">Public-facing name:</font></ins>Publication Date</dd>
+  <dd><ins><font color="brown">Syntax/Formatting:</font></ins>DateFormattingGuidelinesARMINDA</dd>
   <dd><ins><font color="brown">Recommended Controlled Vocabulary:</font></ins>EDTF</dd>
-  <dd><ins><font color="brown">Notes: </font></ins>
-	<ul>
-		<li>Possibly required for newspaper module </li>
-		</ul>
-	</dd>
-  <dd><font color="blue"><i>Field Changes: </i></font>10/12/2020</dd>
+  <dd><ins><font color="brown">Notes: </font></ins>Possibly required for newspaper module</dd>
+  <dd><font color="blue"><i>Field Changes: </i></font>N/A</dd>
 </dl>
 <dl>
 <dl>
-    <dt><b>XPath</b></dt>
-	  <dd> <ins><font color="brown">MODS XPath </font></ins> /mods/originInfo/dateIssued</dd>
+    <dt><b>Location</b></dt>
+		<dd> <ins><font color="brown">MODS XPath </font></ins> /mods/originInfo/dateIssued</dd>
 		<dd> <ins><font color="brown">RDF XPath</font></ins>/rdf:RDF/rdf:Description/dc:valid</dd>
-<dl>
-	<dt>IMI to MODS</dt>
-		<dd>&lt;originInfo displayLabel="Date Issued"&gt;&lt;dateIssued&gt;{{jsonize(cells["publication_date"].value).replace('null', '')}}&lt;/dateIssued&gt;</dd>
+		<dd> <ins><font color="brown">Solr Field(s)</font></ins>
+			<ul>
+				<li>mods_originInfo_dateIssued_ms: mods_originInfo_dateIssued_ms(string)</li>
+				<li>mods_originInfo_displayLabel_ms: mods_originInfo_displayLabel_ms(string)</li>
+				<li>mods_originInfo_keyDate_yes_dateIssued_ms: mods_originInfo_keyDate_yes_dateIssued_ms(string)</li>
+			</ul>
+		</dd>
+	<p><font color="red"><i>Last Updated: </i></font>2/4/2021</p>
 </dl>
 <dl>
-	<dt>IMI to RDF</dt>
-		<dd>&lt;dc:valid&gt;{{jsonize(cells["date_issued"].value).replace('null', '')}}&lt;/dc:valid&gt;</dd>
+	<dd><b>Related Fields</b></dd>
+		<table>
+			<td><a href="date_issued.html">IMI/date_issued</a></td>
+			<td><a href="mods.originInfo_dateIssued.html">MODS/originInfo/dateIssued</a></td>
+			<td><a href="rdf.valid.html">RDF/dcterms:valid</a></td>
+		</table>
 </dl>
-</dl>
-	<p><font color="red"><i>Last Updated: </i></font>10/12/2020</p>
-</dl>
-
 </body>
 </html>
