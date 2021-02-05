@@ -5,26 +5,12 @@
 </head>
 <body>
 
-<table style="width:100%">
-  <tr>
-    <th>Main page</th>
-	<th><a href="IMI.html">IMI Column</a></th>
-    <th><a href="MODS.html">MODS Field</a></th>
-    <th><a href="RDF.html">RDF Field</a></th>
-  </tr>
-<table>
+<p>This wiki is no longer being updated as of 2/5/2021. See <a href="https://github.com/paigemorfitt/MODStoRDF.github.io/blob/master/index.md">here for updated documentation </a></p>
 
  <h1>Arminda information page</h1> 
   
 <p>Collections in Arminda. For information about IMI field content <a href="imi.field.content.html">click here</a> For a list of fields that have been removed <a href="fields.removed.html">click here</a></p>
-   <tr>
-    <th><a href="Archives.html">Archives</a></th>
-	<th><a href="Theses.html">Theses</a></th>
-    <th><a href="Scholarship.html">Scholarship</a></th>
-    <th><a href="Offices&Programs.html">Offices & Programs</a></th>
-	<th><a href="Newspapers.html">Newspapers</a></th>
-  </tr>
- </table>
+
   
 </table>
 <p>This is an explination of metadata that is in Arminda, Islandora repository for Whitman College; moving from IMI to MODS to RDF. Below are the fields moving from IMI to MODS to RDF, fields that have been through the review process. See link for  <a href="IMItoMODS.html">IMI to MODS</a> or <a href="IMItoRDF.html">IMI to RDF</a> (both untested).</p> 
