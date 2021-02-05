@@ -1,27 +1,12 @@
 <!DOCTYPE html>
 <html>
 <body>
+<p>This wiki is no longer being updated as of 2/5/2021. See <a href="https://github.com/paigemorfitt/MODStoRDF.github.io/blob/master/index.md">here for updated documentation </a></p>
 
-<table style="width:100%">
-  <tr>
-    <th><a href="index.html">Main page</a></th>
-	<th><a href="IMI.html">IMI Columns</a></th>
-    <th><a href="MODS.html">MODS Fields</a></th>
-    <th><a href="#">RDF Fields</a></th>
-  </tr>
-  <table>
  <h1>Arminda MODS information page</h1> 
   
 <p>Collections in Arminda.</p>
-   <tr>
-    <th>Archives</th>
-	<th><a href="Theses.html">Theses</a></th>
-    <th><a href="Scholarship.html">Scholarship</a></th>
-    <th><a href="Offices&Programs.html">Offices & Programs</a></th>
-	<th><a href="Newspapers.html">Newspapers</a></th>
-  </tr>
- </table>
-  
+
 </table>
 <p>Fields used in Archives Master Sheet</p>
 <table>
