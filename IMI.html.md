@@ -3,15 +3,7 @@
 <head>
 </head>
 <body>
-<table style="width:100%">
-  <tr>
-    <th><a href="index.html">Main page</a></th>
-	<th>IMI Columns</th>
-    <th><a href="MODS.html">MODS Fields</a></th>
-    <th><a href="#">RDF Fields</a></th>
-  </tr>
-</table>
-
+<p>This wiki is no longer being updated as of 2/5/2021. See <a href="https://github.com/paigemorfitt/MODStoRDF.github.io/blob/master/index.md">here for updated documentation </a></p>
 
 
 <h1 id="top">IMI Columns</h1>
